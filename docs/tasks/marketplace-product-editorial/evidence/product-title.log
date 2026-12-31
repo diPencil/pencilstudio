@@ -1,0 +1,98 @@
+1440 en [
+  1440,
+  'PENCIL Marketplace\n' +
+    'Online academy & course delivery\n' +
+    '4 sales\n' +
+    'Well Documented\n' +
+    '4.9 / 5\n' +
+    'Built with\n' +
+    'Next.js\n' +
+    'HLS / AWS S3\n' +
+    'PostgreSQL\n' +
+    'Tailwind CSS',
+  '37.44px',
+  'normal',
+  '500',
+  'rgb(32, 87, 255)',
+  '6px',
+  '700',
+  36,
+  18,
+  4,
+  1,
+  '50%'
+]
+390 ar [
+  390,
+  'متجر بنسل\n' +
+    'الأكاديمية الرقمية وإدارة الدورات\n' +
+    '4 مبيعات\n' +
+    'توثيق شامل\n' +
+    '4.9 / 5\n' +
+    'التقنيات المستخدمة\n' +
+    'Next.js\n' +
+    'HLS / AWS S3\n' +
+    'PostgreSQL\n' +
+    'Tailwind CSS',
+  '26.13px',
+  'normal',
+  '500',
+  'rgb(32, 87, 255)',
+  '6px',
+  '700',
+  32,
+  18,
+  4,
+  1,
+  '50%'
+]
+320 en [
+  320,
+  'PENCIL Marketplace\n' +
+    'Executive BMS Cockpit\n' +
+    '3 sales\n' +
+    'Well Documented\n' +
+    '5.0 / 5\n' +
+    'Built with\n' +
+    'React\n' +
+    'TypeScript\n' +
+    'Node.js / Express\n' +
+    'Supabase / Postgres\n' +
+    'Recharts',
+  '25px',
+  'normal',
+  '500',
+  'rgb(32, 87, 255)',
+  '6px',
+  '700',
+  32,
+  18,
+  5,
+  1,
+  '50%'
+]
+1024 ar [
+  1024,
+  'متجر بنسل\n' +
+    'سوبرفيليز للشركات\n' +
+    '12 مبيعات\n' +
+    'توثيق شامل\n' +
+    '5.0 / 5\n' +
+    'التقنيات المستخدمة\n' +
+    'Next.js\n' +
+    'FastAPI\n' +
+    'OpenAI / Claude API\n' +
+    'Vector DB\n' +
+    'Redis',
+  '30px',
+  'normal',
+  '500',
+  'rgb(32, 87, 255)',
+  '6px',
+  '700',
+  36,
+  18,
+  5,
+  1,
+  '50%'
+]

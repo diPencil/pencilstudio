@@ -1,0 +1,50 @@
+1440 {
+  total: 41,
+  hidden: [ 'MySQL' ],
+  height: 815,
+  dir: 'ltr',
+  missing: []
+}
+{
+  colors: [
+    'rgb(0, 0, 0)',
+    'rgb(221, 49, 38)',
+    'rgb(83, 171, 71)',
+    'rgb(52, 103, 174)'
+  ],
+  waves: [ 'running', 'running' ]
+}
+details open
+drag 750.1532592773438 627.3672485351562
+1024 { total: 41, hidden: [], height: 782, dir: 'ltr', missing: [] }
+{
+  colors: [
+    'rgb(0, 0, 0)',
+    'rgb(221, 49, 38)',
+    'rgb(83, 171, 71)',
+    'rgb(52, 103, 174)'
+  ],
+  waves: [ 'running', 'running' ]
+}
+390 { total: 41, hidden: [], height: 808.34375, dir: 'rtl', missing: [] }
+{
+  colors: [
+    'rgb(0, 0, 0)',
+    'rgb(221, 49, 38)',
+    'rgb(83, 171, 71)',
+    'rgb(52, 103, 174)'
+  ],
+  waves: [ 'running', 'running' ]
+}
+320 { total: 41, hidden: [], height: 891.09375, dir: 'rtl', missing: [] }
+{
+  colors: [
+    'rgb(0, 0, 0)',
+    'rgb(221, 49, 38)',
+    'rgb(83, 171, 71)',
+    'rgb(52, 103, 174)'
+  ],
+  waves: [ 'running', 'running' ]
+}
+reduced wave count 0
+static null 41

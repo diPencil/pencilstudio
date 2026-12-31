@@ -44,14 +44,14 @@ function ReferenceRotatingStamp({ isRtl = false }: { isRtl?: boolean }) {
         <text className="text-[8.5px] font-mono uppercase tracking-[0.24em] fill-neutral-900 font-bold">
           <textPath href="#stampCirclePath" startOffset="0%">
             {isRtl
-              ? "• استوديو بينسل • إدارة رقمية موحدة • 2026 •"
+              ? "• استوديو بنسل • إدارة رقمية موحدة • 2026 •"
               : "• PENCIL STUDIO • DIGITAL HQ • 2026 • ALL IN ONE •"}
           </textPath>
         </text>
       </svg>
       <Link
         href="/#contact"
-        aria-label={isRtl ? "تواصل مع بينسل" : "Contact PENCIL"}
+        aria-label={isRtl ? "تواصل مع بنسل" : "Contact PENCIL"}
         className="absolute inset-0 flex items-center justify-center group"
       >
         <div className="flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-neutral-900 shadow-sm group-hover:scale-110 group-hover:bg-[#2057FF] group-hover:text-white group-hover:border-[#2057FF] transition-all duration-300">
@@ -185,7 +185,7 @@ export function EnterpriseDigitalOpsSection() {
               <div className="mt-5 sm:mt-7">
                 <p className="text-[13px] sm:text-sm text-neutral-600 leading-relaxed max-w-[340px]">
                   {isRtl
-                    ? "منذ عام 2014، يقود استوديو بينسل تشغيل وتطوير المنظومات الرقمية والهويات البصرية الكبرى، الحملات الإعلانية والإنتاج السينمائي، وهندسة البرمجيات السحابية المعقدة في مصر والسعودية والخليج وأوروبا. نعمل كذراع تنفيذي مباشر لمجلس الإدارة لضمان سرعة التوسع وحماية استقرار أعمالك بعقود ملزمة وضمانات تشغيل رسمية."
+                    ? "منذ عام 2014، يقود استوديو بنسل تشغيل وتطوير المنظومات الرقمية والهويات البصرية الكبرى، الحملات الإعلانية والإنتاج السينمائي، وهندسة البرمجيات السحابية المعقدة في مصر والسعودية والخليج وأوروبا. نعمل كذراع تنفيذي مباشر لمجلس الإدارة لضمان سرعة التوسع وحماية استقرار أعمالك بعقود ملزمة وضمانات تشغيل رسمية."
                     : "Since 2014, PENCIL has engineered, scaled, and managed mission-critical software platforms, award-winning brand identities, cinema campaigns, and luxury print architectures across Egypt, Saudi Arabia, the GCC, and Europe. We operate as an embedded executive partner, aligning your commercial KPIs with end-to-end technical and creative excellence."}
                 </p>
               </div>
@@ -204,7 +204,14 @@ export function EnterpriseDigitalOpsSection() {
                   <span className="font-mono text-xs font-bold uppercase tracking-wider text-neutral-400">
                     {isRtl ? "منظومة رقمية شاملة" : "ALL-IN-ONE ENTERPRISE OPS"}
                   </span>
-                  <h2 className="mt-3 text-3xl sm:text-4xl md:text-5xl lg:text-[54px] font-normal tracking-tight text-neutral-900 leading-[1.12]">
+                  <h2
+                    className={cn(
+                      "mt-3 font-normal tracking-tight text-neutral-900 leading-[1.12]",
+                      isRtl
+                        ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl"
+                        : "text-3xl sm:text-4xl md:text-5xl lg:text-[54px]"
+                    )}
+                  >
                     {isRtl ? (
                       <>
                         <span className="font-normal text-neutral-900">كل ما تحتاجه مؤسستك</span>
@@ -242,7 +249,7 @@ export function EnterpriseDigitalOpsSection() {
               <div className="relative w-full h-[220px] sm:h-[260px] md:h-[290px] rounded-tl-[70px] sm:rounded-tl-[95px] md:rounded-tl-[120px] rounded-br-[70px] sm:rounded-br-[95px] md:rounded-br-[120px] rounded-tr-3xl rounded-bl-3xl overflow-hidden border border-neutral-200/90 bg-[#F5F5F7] shadow-md shadow-neutral-900/5">
                 <Image
                   src="/about/aboutcompany-2.jpg"
-                  alt={isRtl ? "منظومة بينسل الموحدة" : "PENCIL Digital HQ Architecture"}
+                  alt={isRtl ? "منظومة بنسل الموحدة" : "PENCIL Digital HQ Architecture"}
                   fill
                   className="object-cover object-center"
                   priority

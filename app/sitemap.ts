@@ -14,11 +14,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cloud-hosting",
     "/enterprise",
     "/pricing",
-    "/work",
+    ...(process.env.WORK_PREVIEW_PUBLIC === "true" ? ["/work"] : []),
     "/contact",
-    "/ask",
     "/superfeliz",
-    "/askfeliz",
+    ...(process.env.ASKFELIZ_PREVIEW_PUBLIC === "true" ? ["/ask", "/askfeliz"] : []),
     "/strategy-direction",
     "/design-experience",
     "/build-launch",
@@ -44,6 +43,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
+
+  if (process.env.WORK_PREVIEW_PUBLIC !== "true") return [...staticRoutes, ...serviceRoutes];
 
   const workCategoryRoutes = WORK_CATEGORIES.map((cat) => ({
     url: `${BASE}/work/${cat.slug}`,

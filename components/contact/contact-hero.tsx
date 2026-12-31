@@ -110,7 +110,14 @@ export function ContactHero({
 
           {/* Headline + subtitle */}
           <div className="relative z-10 space-y-4">
-            <h1 className="text-3xl font-bold leading-[1.08] tracking-tight text-neutral-950 sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5rem]">
+            <h1
+              className={cn(
+                "font-bold leading-[1.08] tracking-tight text-neutral-950",
+                isRtl
+                  ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
+                  : "text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5rem]"
+              )}
+            >
               {titleLine1 && titleLine2 ? (
                 <>
                   <span className="block font-bold text-neutral-950">

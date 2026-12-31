@@ -1,0 +1,2 @@
+# SuperFeliz viewport height
+Changed only hero CSS. Dynamic viewport minimum height with a viewport fallback and centered copy keeps the artwork at the bottom. Compact portrait screens use tighter spacing. Chrome measured exact viewport height and positive control clearance in all twelve cases across six sizes and two languages. See evidence/sfviewport.log and the captured screens. No production build was run for this CSS change.

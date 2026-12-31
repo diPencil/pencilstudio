@@ -1,0 +1,36 @@
+en [
+  'superfeliz-hero-module__eLCqNq__feliz-tilt',
+  'superfeliz-hero-module__eLCqNq__feliz-wobble',
+  'superfeliz-hero-module__eLCqNq__feliz-gaze',
+  'superfeliz-hero-module__eLCqNq__feliz-open',
+  'superfeliz-hero-module__eLCqNq__feliz-blink',
+  'superfeliz-hero-module__eLCqNq__feliz-joy'
+]
+[
+  [ 'oper', 3442, 'none' ],
+  [ 'tech', 3442, 'none' ],
+  [ 'gen', 3442, 'none' ],
+  [ 'oper', 3442, 'none' ],
+  [ 'tech', 3442, 'none' ],
+  [ 'gen', 3442, 'none' ]
+]
+matrix(1, 0, 0, 1, -3, -4)
+matrix(1, 0, 0, 1, 3.5, -4)
+ar [
+  'superfeliz-hero-module__eLCqNq__feliz-tilt',
+  'superfeliz-hero-module__eLCqNq__feliz-wobble',
+  'superfeliz-hero-module__eLCqNq__feliz-gaze',
+  'superfeliz-hero-module__eLCqNq__feliz-open',
+  'superfeliz-hero-module__eLCqNq__feliz-blink',
+  'superfeliz-hero-module__eLCqNq__feliz-joy'
+]
+[
+  [ 'oper', 3442, 'none' ],
+  [ 'tech', 3442, 'none' ],
+  [ 'gen', 3442, 'none' ],
+  [ 'oper', 3442, 'none' ],
+  [ 'tech', 3442, 'none' ],
+  [ 'gen', 3442, 'none' ]
+]
+matrix(1, 0, 0, 1, 3.5, -4)
+matrix(1, 0, 0, 1, -3, -4)

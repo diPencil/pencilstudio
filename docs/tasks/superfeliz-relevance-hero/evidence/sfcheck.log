@@ -1,0 +1,17 @@
+1440 en [ 624, 1440, 1200, 158, 48 ]
+dismissed true
+menu true
+http://127.0.0.1:3003/superfeliz?lang=en#models 2
+390 ar [ 616, 390, 390, 80, 72 ]
+390 en [ 608, 390, 390, 71, 48 ]
+mobile links 14
+RTL switch passed
+1440 ar [ 624, 1440, 1200, 159, 72 ]
+320 en [ 621, 320, 320, 59, 72 ]
+reduced motion 0
+selected Feliz Oper
+980 en [ 624, 980, 980, 108, 48 ]
+Chat http://127.0.0.1:3003/askfeliz
+320 ar [ 603, 320, 320, 67, 72 ]
+reduced motion 0
+selected فيليز أوبر

@@ -1,0 +1,4 @@
+components/home/hero-section.tsx:114:      { label: t("dock.pricing"), icon: "/macosdock/pricing.svg", href: "/pricing" },
+components/home/hero-section.tsx:115:      { label: t("dock.feliz"), icon: "/macosdock/superfeliz.svg", href: "/superfeliz" },
+components/layout/header.tsx:66:    { label: t("dock.pricing"), href: "/pricing" },
+components/layout/header.tsx:67:    { label: t("dock.feliz"), href: "/superfeliz" },

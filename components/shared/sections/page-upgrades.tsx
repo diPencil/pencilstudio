@@ -536,7 +536,7 @@ export function PricingDepth({
             }
             description={
               isRtl
-                ? "مصفوفة استثمار واضحة لكافة مخرجات استوديو بينسل: من المشاريع المستقلة حتى المنظومات المتكاملة والإدارة التشغيلية المستمرة."
+                ? "مصفوفة استثمار واضحة لكافة مخرجات استوديو بنسل: من المشاريع المستقلة حتى المنظومات المتكاملة والإدارة التشغيلية المستمرة."
                 : "A transparent investment matrix for all Pencil Studio capabilities: from standalone launches to turnkey solution suites and full company management."
             }
           />

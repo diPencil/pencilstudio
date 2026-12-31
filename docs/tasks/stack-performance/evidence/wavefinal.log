@@ -1,0 +1,12 @@
+{
+  visibleTags: 41,
+  width: 1530,
+  frames: 143,
+  elapsed: 6008.900000047684,
+  median: 27.700000000000728,
+  p95: 90.5,
+  wallCalls: 0,
+  wallTop: 916,
+  live: true
+}
+drag y 579.829345703125 397.2802429199219

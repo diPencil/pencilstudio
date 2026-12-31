@@ -219,13 +219,13 @@ const WHATSAPP_SCENARIOS: WhatsAppScenario[] = [
     chipLabelAr: "مشروع قائم",
     pathwayId: "customer",
     clientMessageEn: "Hello Pencil Studio, we'd like a quick status check on our ongoing project and roadmap deliverables.",
-    clientMessageAr: "مرحباً بينسل ستوديو، نود متابعة سريعة لحالة مشروعنا الجاري وتسليمات خطة العمل.",
+    clientMessageAr: "مرحباً بنسل ستوديو، نود متابعة سريعة لحالة مشروعنا الجاري وتسليمات خطة العمل.",
     clientTime: "10:42 AM",
     studioReplyEn: "Hello! Our operations desk is reviewing your account. Please share any specific milestone or task details here, and our team will follow up directly.",
     studioReplyAr: "أهلاً بك! يراجع مكتب العمليات حساب شركتك. شاركنا هنا أي تفاصيل محددة عن التسليمات وسنتابع معك مباشرة.",
     studioTime: "10:43 AM",
     prefillMessageEn: "Hello Pencil Studio, I have an inquiry regarding our ongoing project.",
-    prefillMessageAr: "مرحباً بينسل ستوديو، لدي استفسار بخصوص مشروعنا القائم.",
+    prefillMessageAr: "مرحباً بنسل ستوديو، لدي استفسار بخصوص مشروعنا القائم.",
   },
   {
     id: "technical_help",
@@ -239,7 +239,7 @@ const WHATSAPP_SCENARIOS: WhatsAppScenario[] = [
     studioReplyAr: "تم. يرجى تزويدنا برابط بيئة الاختبار أو سجل الخطأ هنا، وسيقوم فريق الهندسة بمراجعته.",
     studioTime: "11:16 AM",
     prefillMessageEn: "Hello Pencil Studio, I need technical assistance with our system.",
-    prefillMessageAr: "مرحباً بينسل ستوديو، أحتاج مساعدة تقنية تخص نظامنا.",
+    prefillMessageAr: "مرحباً بنسل ستوديو، أحتاج مساعدة تقنية تخص نظامنا.",
   },
   {
     id: "request_callback",
@@ -253,7 +253,7 @@ const WHATSAPP_SCENARIOS: WhatsAppScenario[] = [
     studioReplyAr: "بالتأكيد. شاركنا المواعيد المناسبة لك بين الأحد والخميس (10ص - 7م بتوقيت القاهرة)، أو استخدم بوابة طلب مكالمة.",
     studioTime: "01:21 PM",
     prefillMessageEn: "Hello Pencil Studio, I would like to schedule an advisory call.",
-    prefillMessageAr: "مرحباً بينسل ستوديو، أود ترتيب مكالمة استشارية.",
+    prefillMessageAr: "مرحباً بنسل ستوديو، أود ترتيب مكالمة استشارية.",
   },
   {
     id: "report_issue",
@@ -267,7 +267,7 @@ const WHATSAPP_SCENARIOS: WhatsAppScenario[] = [
     studioReplyAr: "تم استلام الأولوية. أرسل لنا لقطات الشاشة وتفاصيل الجهاز وخطوات التكرار لمباشرة الفحص الهندسي فوراً.",
     studioTime: "03:06 PM",
     prefillMessageEn: "Hello Pencil Studio, I am reporting an issue on our live system.",
-    prefillMessageAr: "مرحباً بينسل ستوديو، أبلغ عن مشكلة في نظامنا الحي.",
+    prefillMessageAr: "مرحباً بنسل ستوديو، أبلغ عن مشكلة في نظامنا الحي.",
   },
 ];
 
@@ -427,7 +427,7 @@ export function PencilSupportHub() {
                 {/* Concise Supporting Copy - Exact /help style & size */}
                 <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-blue-100 sm:text-lg">
                   {rtl
-                    ? "الهوية التي يستخدمها فريقك، والأنظمة الحية التي تعتمد عليها شركتك. تواصل بينسل العمل معكم في الإنتاج والصيانة والبنية التحتية والتطوير المستمر."
+                    ? "الهوية التي يستخدمها فريقك، والأنظمة الحية التي تعتمد عليها شركتك. تواصل بنسل العمل معكم في الإنتاج والصيانة والبنية التحتية والتطوير المستمر."
                     : "The brand your team uses, and the systems your company runs on. Pencil stays involved through production, maintenance, and deliberate evolution."}
                 </p>
 
@@ -654,7 +654,7 @@ export function PencilSupportHub() {
                             <>
                               ما الذي يضمنه لك
                               <br />
-                              دعم بينسل؟
+                              دعم بنسل؟
                             </>
                           ) : (
                             <>
@@ -1281,7 +1281,12 @@ export function PencilSupportHub() {
                           <span className="h-1.5 w-1.5 rounded-full bg-[#61d095]" />
                           <span>PENCIL CARE // 2026</span>
                         </span>
-                        <h3 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-white leading-[1.15]">
+                        <h3
+                          className={cn(
+                            "font-black tracking-tight text-white leading-[1.15]",
+                            rtl ? "text-3xl sm:text-4xl lg:text-4xl" : "text-3xl sm:text-4xl lg:text-[42px]"
+                          )}
+                        >
                           {rtl ? (
                             <>
                               جاهزون لدعمك{" "}

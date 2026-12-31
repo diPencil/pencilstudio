@@ -1,0 +1,60 @@
+logo clearance 472.421875
+en 1440 [
+  1240,
+  1619,
+  1440,
+  18,
+  [
+    '#contact-form',
+    'mailto:info@dipencil.com',
+    'tel:+201003778273',
+    'https://wa.me/201003778273',
+    '#contact-form'
+  ]
+]
+form http://127.0.0.1:3003/contact?lang=en#contact-form 64.109375
+logo clearance 6
+ar 390 [
+  1097,
+  1619,
+  390,
+  18,
+  [
+    '#contact-form',
+    'mailto:info@dipencil.com',
+    'tel:+201003778273',
+    'https://wa.me/201003778273',
+    '#contact-form'
+  ]
+]
+form http://127.0.0.1:3003/contact?lang=ar#contact-form 63.59375
+logo clearance 6
+en 360 [
+  1096,
+  1619,
+  360,
+  18,
+  [
+    '#contact-form',
+    'mailto:info@dipencil.com',
+    'tel:+201003778273',
+    'https://wa.me/201003778273',
+    '#contact-form'
+  ]
+]
+form http://127.0.0.1:3003/contact?lang=en#contact-form 64.328125
+logo clearance 328.421875
+ar 1152 [
+  1238,
+  1619,
+  1152,
+  18,
+  [
+    '#contact-form',
+    'mailto:info@dipencil.com',
+    'tel:+201003778273',
+    'https://wa.me/201003778273',
+    '#contact-form'
+  ]
+]
+form http://127.0.0.1:3003/contact?lang=ar#contact-form 64.296875

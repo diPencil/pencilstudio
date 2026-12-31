@@ -1268,7 +1268,7 @@ export function ServiceDetail({ service }: { service: Service }) {
 
               <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-white/80 sm:text-base">
                 {isRtl
-                  ? "احجز استشارة استراتيجية متخصصة مع فريق بينسل التنفيذي. نناقش أهدافك، نحلل الفرص غير المستغلة، ونقدم لك خطة معمارية مقترحة دون أي التزام مسبق."
+                  ? "احجز استشارة استراتيجية متخصصة مع فريق بنسل التنفيذي. نناقش أهدافك، نحلل الفرص غير المستغلة، ونقدم لك خطة معمارية مقترحة دون أي التزام مسبق."
                   : "Book a strategic consultation with Pencil's executive team. We review your commercial goals, identify bottlenecks, and present a clear solution roadmap with zero obligation."}
               </p>
 

@@ -111,7 +111,7 @@ export function PencilTechnicalCarePage() {
                 <div className="inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white/95 px-4 py-1.5 text-xs font-semibold text-neutral-700 shadow-xs backdrop-blur-md">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#2057FF]" />
                   <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-neutral-500">
-                    S / 02 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بينسل")}
+                    S / 02 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بنسل")}
                   </span>
                   <span className="text-neutral-300">•</span>
                   <span className="font-bold text-[#2057FF]">
@@ -148,7 +148,7 @@ export function PencilTechnicalCarePage() {
                 <p className="mx-auto mt-6 max-w-3xl text-base sm:text-lg leading-relaxed text-neutral-600">
                   {tx(
                     "A digital product brings together the screen, business logic, data flow, and infrastructure. At Pencil, we connect those layers throughout development and support, isolating root causes before touching production code.",
-                    "المنتج الرقمي يجمع بين واجهة المستخدم، ومنطق العمل، وتدفق البيانات، والبنية التحتية. في بينسل نربط كل هذه الطبقات معاً أثناء التطوير والدعم، ونشخص السبب الجذري قبل تعديل أي سطر في بيئة العمل الحية."
+                    "المنتج الرقمي يجمع بين واجهة المستخدم، ومنطق العمل، وتدفق البيانات، والبنية التحتية. في بنسل نربط كل هذه الطبقات معاً أثناء التطوير والدعم، ونشخص السبب الجذري قبل تعديل أي سطر في بيئة العمل الحية."
                   )}
                 </p>
               </Reveal>
@@ -565,7 +565,7 @@ export function PencilTechnicalCarePage() {
                     <p className="mt-4 text-xs sm:text-sm text-neutral-600 leading-relaxed max-w-xl">
                       {tx(
                         "Pencil technical infrastructure operates on a modular, unified aggregation model. We connect your custom backend, cloud servers, and user touchpoints through robust, monitored pipelines.",
-                        "تعمل البنية التقنية لبينسل وفق نموذج موحد وتكاملي، لربط قواعد البيانات، والخوادم السحابية، وواجهات الاستخدام عبر مسارات مراقبة ومحمية بالكامل."
+                        "تعمل البنية التقنية لبنسل وفق نموذج موحد وتكاملي، لربط قواعد البيانات، والخوادم السحابية، وواجهات الاستخدام عبر مسارات مراقبة ومحمية بالكامل."
                       )}
                     </p>
                   </div>

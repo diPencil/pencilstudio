@@ -29,13 +29,17 @@ import {
   Clock,
   Filter,
 } from "lucide-react"
+import { DeliveryPaths } from "./delivery-paths"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { Reveal } from "@/components/shared/motion/reveal"
 import { useLanguage } from "@/components/language-context"
-import { EditorialPageHero, StatStrip, DarkPanel, Eyebrow } from "@/components/editorial"
+import { Consultation } from "@/src/sections/revenueos-for-subscription/Consultation"
+import { StatStrip, Eyebrow } from "@/components/editorial"
 import { WhatsAppIcon } from "@/components/shared/ui/whatsapp-icon"
 import { PencilButton } from "@/components/ui/pencil-button"
+import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
 import { PENCIL } from "@/components/shared/ui/pencil-ui"
 import { cn } from "@/lib/utils"
 import {
@@ -45,9 +49,10 @@ import {
   type MarketplaceCategory,
 } from "@/lib/marketplace/marketplace-data"
 
-export function MarketplacePage() {
+export function MarketplacePage({ children }: { children?: React.ReactNode }) {
   const { locale } = useLanguage()
   const isRtl = locale === "ar"
+  const catalogRef = React.useRef<HTMLElement>(null)
 
   // Filter & Search states
   const [activeCategory, setActiveCategory] = React.useState<string>("all")
@@ -154,6 +159,24 @@ export function MarketplacePage() {
   }, [activeCategory, selectedTech, selectedDelivery, searchQuery, sortBy])
 
   const totalPages = Math.ceil(filteredProducts.length / ITEMS_PER_PAGE)
+  const scrollToCatalog = () => {
+    const behavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto"
+      : "smooth"
+    catalogRef.current?.scrollIntoView({ behavior, block: "start" })
+  }
+
+  const handleHeroSearch = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault()
+    scrollToCatalog()
+  }
+
+  const handleQuickCategory = (categoryId: MarketplaceCategory["id"]) => {
+    setActiveCategory(categoryId)
+    setSearchQuery("")
+    scrollToCatalog()
+  }
+
   const paginatedProducts = React.useMemo(() => {
     const start = (currentPage - 1) * ITEMS_PER_PAGE
     return filteredProducts.slice(start, start + ITEMS_PER_PAGE)
@@ -205,64 +228,102 @@ export function MarketplacePage() {
       {/* Light editorial header */}
       <Header light />
 
-      {/* Editorial Page Hero (matching /services, /solutions, /sectors) */}
-      <EditorialPageHero
-        isRtl={isRtl}
-        cards={[
-          {
-            letter: "P",
-            label: isRtl ? "المنصات" : "PLATFORMS",
-            index: "01",
-            src: "/signature-capabilities/business-systems-dashboards.mp4",
-          },
-          {
-            letter: "C",
-            label: isRtl ? "محرك التجارة" : "COMMERCE",
-            index: "02",
-            src: "/solutions/high-volume-digital-commerce-portals.mp4",
-          },
-          {
-            letter: "A",
-            label: isRtl ? "سوبر فيليز AI" : "SUPERFELIZ AI",
-            index: "03",
-            src: "/solutions/feliz-ai.mp4",
-          },
-        ]}
-        title={
-          isRtl ? (
-            <>
-              <span className="text-[#2057ff]">ماركت بليس</span> صُنعت بأيدي بنسل
-              <span className="text-[#2057ff]">.</span>
-            </>
-          ) : (
-            <>
-              <span className="text-[#2057ff]">MARKETPLACE</span> BUILT FOR SCALE
-              <span className="text-[#2057ff]">.</span>
-            </>
-          )
-        }
-        subtitle={
-          isRtl
-            ? "صُنعت بأيدي بنسل. جاهزة للاستخدام، التخصيص، أو التوسع. أنظمة أعمال رقمية، وكلاء ذكاء اصطناعي، ومحركات تجارة جاهزة للإطلاق الفوري."
-            : "Built by Pencil. Ready to use, customize, or scale. Production-ready digital systems, neural AI agents, and commerce engines."
-        }
-        leftMeta={
-          isRtl
-            ? ["أنظمة ومنصات", "محركات تجارة", "ذكاء اصطناعي"]
-            : ["PLATFORMS & BMS", "COMMERCE ENGINES", "NEURAL AI AGENTS"]
-        }
-        rightMeta={{
-          brand: "PENCIL STUDIO",
-          line: isRtl ? "الماركت بليس // 2026" : "MARKETPLACE // 2026",
-          accent: isRtl ? "كود نظيف وملكية كاملة" : "100% IP OWNERSHIP",
-        }}
-        ticker={{
-          status: isRtl
-            ? "منتجات ومنصات برمجية حقيقية صممتها وهندستها بنسل ستوديو لتسريع نمو الأعمال"
-            : "CURATED DIGITAL PRODUCTS ARCHITECTED & ENGINEERED BY PENCIL STUDIO FOR RAPID DEPLOYMENT",
-          locations: ["RIYADH", "DUBAI", "CAIRO", "BERLIN"],
-        }}
-      />
+      {children ?? (<>
+      <section className="relative overflow-hidden border-b border-neutral-200 bg-[#FBFBFB] pb-10 pt-28 sm:pb-12 sm:pt-32 lg:pt-36">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-y-0 end-0 hidden w-[26%] border-s border-neutral-200/80 bg-white/40 lg:block"
+        />
+        <div className="container-custom relative mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="grid gap-y-7 lg:grid-cols-12 lg:items-end">
+            <div className="lg:col-span-8">
+              <p className="inline-flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-neutral-500">
+                <span aria-hidden="true" className="h-2 w-2 rounded-full bg-[#2057ff]" />
+                {isRtl ? "متجر بنسل الرقمي" : "PENCIL DIGITAL MARKETPLACE"}
+              </p>
+              <h1 className="mt-4 max-w-4xl text-4xl font-black leading-[1.08] tracking-tight text-neutral-950 sm:text-5xl lg:text-6xl">
+                {isRtl ? (
+                  <>
+                    اكتشف <span className="text-[#2057ff]">نظامك القادم</span>
+                  </>
+                ) : (
+                  <>
+                    Find your next <span className="text-[#2057ff]">business system</span>
+                  </>
+                )}
+              </h1>
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-neutral-600 sm:text-base">
+                {isRtl
+                  ? "ابحث عن منصة أو أداة جاهزة، ثم اختر طريقة التخصيص أو التنفيذ المناسبة."
+                  : "Search ready-to-use platforms and tools, then choose the right path to customize or deploy."}
+              </p>
+            </div>
+
+            <div className="flex items-center gap-3 border-s border-neutral-200 ps-4 lg:col-span-4 lg:justify-self-end">
+              <span className="font-mono text-4xl font-semibold leading-none text-neutral-900">
+                {String(MARKETPLACE_PRODUCTS.length).padStart(2, "0")}
+              </span>
+              <span className="max-w-32 text-xs font-semibold uppercase leading-relaxed text-neutral-500">
+                {isRtl ? "نظامًا رقميًا جاهزًا للتطوير" : "Ready digital systems, built by Pencil"}
+              </span>
+            </div>
+          </div>
+
+          <div className="mt-7 border-t border-neutral-200 pt-6">
+            <form className="flex flex-col gap-3 sm:flex-row" onSubmit={handleHeroSearch}>
+              <div className="relative min-w-0 flex-1">
+                <label className="sr-only" htmlFor="marketplace-hero-search">
+                  {isRtl ? "ابحث في المنتجات" : "Search marketplace products"}
+                </label>
+                <Search
+                  aria-hidden="true"
+                  className="pointer-events-none absolute start-4 top-1/2 h-4 w-4 -translate-y-1/2 text-neutral-400"
+                />
+                <Input
+                  id="marketplace-hero-search"
+                  type="search"
+                  value={searchQuery}
+                  onChange={(event) => setSearchQuery(event.target.value)}
+                  placeholder={isRtl ? "ابحث عن نظام أو تقنية..." : "Search products or technology..."}
+                  className="h-14 rounded-xl border-neutral-300 bg-white ps-11 pe-4 text-sm shadow-none focus-visible:border-[#2057ff] focus-visible:ring-[#2057ff]/30"
+                />
+              </div>
+              <Button
+                type="submit"
+                variant="primary"
+                className="h-14 rounded-xl px-6 text-sm sm:min-w-44"
+              >
+                <span>{isRtl ? "ابحث في المنتجات" : "Search products"}</span>
+                <Search aria-hidden="true" className="h-4 w-4" />
+              </Button>
+            </form>
+
+            <div className="mt-4 flex flex-wrap items-center gap-2">
+              <span className="me-1 text-xs font-semibold text-neutral-500">
+                {isRtl ? "تصفح حسب الفئة" : "Browse categories"}
+              </span>
+              <div
+                role="group"
+                aria-label={isRtl ? "تصفية المنتجات حسب الفئة" : "Filter products by category"}
+                className="flex flex-wrap gap-2"
+              >
+                {MARKETPLACE_CATEGORIES.map((category) => (
+                  <Button
+                    key={category.id}
+                    type="button"
+                    variant={activeCategory === category.id ? "primary" : "outline"}
+                    aria-pressed={activeCategory === category.id}
+                    onClick={() => handleQuickCategory(category.id)}
+                    className="h-9 scroll-mt-24 rounded-full border-neutral-300 px-3 text-xs"
+                  >
+                    {isRtl ? category.labelAr : category.labelEn}
+                  </Button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Verified Stat Strip */}
       <StatStrip
@@ -287,7 +348,11 @@ export function MarketplacePage() {
       />
 
       {/* SHOP SECTION: Real Digital Shop Catalog with Sidebar Filter */}
-      <section id="shop-catalog" className="relative py-12 lg:py-20 border-b border-neutral-200">
+      <section
+        ref={catalogRef}
+        id="shop-catalog"
+        className="relative scroll-mt-24 py-12 border-b border-neutral-200 lg:py-20"
+      >
         <div className="container-custom">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 items-start">
             {/* ============================================================ */}
@@ -710,7 +775,11 @@ export function MarketplacePage() {
         </div>
       </section>
 
-      {/* SECTION: The Three Ways to Work with Marketplace Products */}
+      </>)}
+
+      {children ? (
+        <DeliveryPaths isRtl={isRtl} onCustomize={() => handleOpenProduct(selectedProduct || MARKETPLACE_PRODUCTS[0], "customized")} />
+      ) : (
       <section className="relative border-b border-neutral-200 bg-white py-16 lg:py-24">
         <div className="container-custom">
           <div className="max-w-3xl mb-12">
@@ -891,64 +960,9 @@ export function MarketplacePage() {
           </div>
         </div>
       </section>
+      )}
 
-      {/* SECTION: “Can’t find exactly what you need?” */}
-      <section className="relative py-14 lg:py-20 bg-[#F8F9FA] overflow-hidden">
-        <div className="container-custom">
-          <DarkPanel className="relative overflow-hidden p-8 sm:p-12 lg:p-14">
-            {/* Ambient glowing radial effects */}
-            <div className="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-blue-600/20 blur-[100px]" />
-            <div className="pointer-events-none absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-violet-600/20 blur-[100px]" />
-
-            <div className="relative z-10 max-w-3xl">
-              <span className="inline-block rounded-full border border-blue-400/30 bg-blue-500/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-blue-300 mb-5">
-                {isRtl ? "استشارة تقنية معمارية" : "CUSTOM ARCHITECTURE EVALUATION"}
-              </span>
-
-              <h2 className="text-3xl font-normal tracking-tight text-white sm:text-4xl md:text-5xl leading-[1.14]">
-                {isRtl ? (
-                  <>
-                    لم تجد بالضبط{" "}
-                    <span className="font-light italic text-neutral-400">ما تحتاجه؟</span>
-                  </>
-                ) : (
-                  <>
-                    Can’t find exactly{" "}
-                    <span className="font-light italic text-neutral-400">what you need?</span>
-                  </>
-                )}
-              </h2>
-
-              <p className="mt-4 text-sm sm:text-base leading-relaxed text-neutral-300">
-                {isRtl
-                  ? "لكل شركة مسارات تشغيلية فريدة وتحديات لا تغطيها القوالب الجاهزة. شارك فريق بنسل الهندسي مسار عملك، المشكلة التشغيلية، أو فكرة منتجك - وسنقوم بدراستها معمارياً لتحديد ما إذا كان بالإمكان تكييف أحد حلولنا القائمة لاختصار الوقت والتكلفة، أو تصميم وبناء نظام رقمي جديد كلياً يضمن لك الريادة."
-                  : "Every business operates with unique constraints and workflows. Bring Pencil your workflow, business bottleneck, or digital product concept. Our engineering leadership will evaluate your technical landscape to determine whether an existing product can be adapted to save you months of R&D, or whether building a ground-up bespoke solution is your optimal path."}
-              </p>
-
-              <div className="mt-8 flex flex-wrap items-center gap-3">
-                <PencilButton
-                  href="/contact"
-                  variant="primary"
-                  size="lg"
-                  hoverLabel={isRtl ? "احجز استشارتك ←" : "Book Architecture Call →"}
-                >
-                  {isRtl ? "حجز استشارة معمارية" : "Talk to Pencil"}
-                </PencilButton>
-
-                <a
-                  href="https://wa.me/201099905204?text=Hello%20Pencil%20Studio%2C%20I%20have%20a%20custom%20software%20workflow%20idea%20I%20would%20like%20to%20evaluate."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-6 py-3 text-xs sm:text-sm font-bold text-white transition hover:bg-white/10"
-                >
-                  <WhatsAppIcon className="h-4 w-4 text-emerald-400" />
-                  <span>{isRtl ? "محادثة فورية عبر الواتساب" : "Direct WhatsApp Evaluation"}</span>
-                </a>
-              </div>
-            </div>
-          </DarkPanel>
-        </div>
-      </section>
+      <Consultation isRtl={isRtl} />
 
       {/* FOOTER */}
       <Footer />

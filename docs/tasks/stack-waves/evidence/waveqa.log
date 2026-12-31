@@ -1,0 +1,24 @@
+1440 { total: 29, hidden: [], height: 815, dir: 'ltr', missing: [] }
+{
+  colors: [
+    'rgb(0, 0, 0)',
+    'rgb(221, 49, 38)',
+    'rgb(83, 171, 71)',
+    'rgb(52, 103, 174)'
+  ],
+  waves: [ 'running', 'running' ]
+}
+details open
+drag 836.2875366210938 695.4867553710938
+390 { total: 29, hidden: [], height: 728.34375, dir: 'rtl', missing: [] }
+{
+  colors: [
+    'rgb(0, 0, 0)',
+    'rgb(221, 49, 38)',
+    'rgb(83, 171, 71)',
+    'rgb(52, 103, 174)'
+  ],
+  waves: [ 'running', 'running' ]
+}
+reduced wave count 0
+static null 29

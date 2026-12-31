@@ -1,0 +1,18 @@
+
+D:\Development\pencil\dipencilcom\pencilstudio\components\superfeliz\superfeliz-page.tsx
+    9:3   warning  'ArrowUpRight' is defined but never used             @typescript-eslint/no-unused-vars
+   11:3   warning  'ChevronDown' is defined but never used              @typescript-eslint/no-unused-vars
+   12:3   warning  'PhoneCall' is defined but never used                @typescript-eslint/no-unused-vars
+   16:10  warning  'SectionHeading' is defined but never used           @typescript-eslint/no-unused-vars
+   17:10  warning  'WhatsAppIcon' is defined but never used             @typescript-eslint/no-unused-vars
+   26:23  warning  'felizJourney' is defined but never used             @typescript-eslint/no-unused-vars
+   26:37  warning  'felizFaqs' is defined but never used                @typescript-eslint/no-unused-vars
+   31:7   warning  'DOSSIER_STYLES' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   74:28  warning  'onDark' is assigned a value but never used          @typescript-eslint/no-unused-vars
+  124:10  warning  'FamilyShowcase' is defined but never used           @typescript-eslint/no-unused-vars
+  129:9   warning  'flagship' is assigned a value but never used        @typescript-eslint/no-unused-vars
+  322:10  warning  'openFaq' is assigned a value but never used         @typescript-eslint/no-unused-vars
+  322:19  warning  'setOpenFaq' is assigned a value but never used      @typescript-eslint/no-unused-vars
+
+✖ 13 problems (0 errors, 13 warnings)
+EXIT=0

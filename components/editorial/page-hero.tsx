@@ -22,6 +22,8 @@ export interface EditorialPageHeroProps {
   ticker?: { status?: string; locations?: string[] };
   children?: React.ReactNode;
   className?: string;
+  titleClassName?: string;
+  compactCards?: boolean;
 }
 
 /**
@@ -41,6 +43,8 @@ export function EditorialPageHero({
   ticker,
   children,
   className,
+  titleClassName,
+  compactCards = false,
 }: EditorialPageHeroProps) {
   return (
     <section
@@ -94,11 +98,19 @@ export function EditorialPageHero({
       {/* Centerpiece */}
       <div className="container-custom relative z-10 mx-auto my-auto flex w-full max-w-5xl flex-1 flex-col justify-center px-4 py-2 sm:px-6">
         {/* Three visual glyph cards */}
-        <div className="mx-auto mb-6 grid w-full max-w-2xl grid-cols-3 gap-3 sm:mb-8 sm:gap-5 md:gap-6">
+        <div
+          className={cn(
+            "mx-auto mb-6 grid w-full max-w-2xl grid-cols-3 gap-3 sm:mb-8 sm:gap-5 md:gap-6",
+            compactCards && "max-w-lg gap-3 sm:mb-6 sm:gap-4 md:gap-4"
+          )}
+        >
           {cards.map((card) => (
             <div
               key={card.index}
-              className="group relative aspect-[0.92] overflow-hidden rounded-2xl border border-neutral-900 bg-neutral-950 shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:border-blue-500 hover:shadow-blue-500/25 sm:aspect-square sm:rounded-3xl"
+              className={cn(
+                "group relative aspect-[0.92] overflow-hidden rounded-2xl border border-neutral-900 bg-neutral-950 shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:border-blue-500 hover:shadow-blue-500/25 sm:aspect-square sm:rounded-3xl",
+                compactCards && "rounded-xl border-neutral-700 shadow-none hover:scale-[1.01] hover:shadow-none sm:rounded-2xl"
+              )}
             >
               {card.src ? (
                 card.src.endsWith(".mp4") ? (
@@ -113,7 +125,9 @@ export function EditorialPageHero({
                       preload="auto"
                       className="h-full w-full object-cover brightness-95 contrast-105 saturate-[1.1] transition-transform duration-700 group-hover:scale-110"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
+                    {!compactCards && (
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
+                    )}
                   </>
                 ) : (
                   <>
@@ -124,7 +138,9 @@ export function EditorialPageHero({
                       className="object-cover brightness-95 contrast-105 transition-transform duration-700 group-hover:scale-110"
                       sizes="(max-width: 640px) 100px, 200px"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
+                    {!compactCards && (
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
+                    )}
                   </>
                 )
               ) : (
@@ -133,18 +149,24 @@ export function EditorialPageHero({
 
 
 
-              {/* Corner badge */}
-              <div className="absolute inset-x-3 bottom-3 flex items-end justify-between text-[10px] font-mono font-bold tracking-wider text-white sm:inset-x-4 sm:bottom-4 sm:text-xs">
-                <span className="uppercase tracking-widest">{card.label}</span>
-                <span className="font-bold text-[#3b82f6]">{card.index}</span>
-              </div>
+              {!compactCards && (
+                <div className="absolute inset-x-3 bottom-3 flex items-end justify-between text-[10px] font-mono font-bold tracking-wider text-white sm:inset-x-4 sm:bottom-4 sm:text-xs">
+                  <span className="uppercase tracking-widest">{card.label}</span>
+                  <span className="font-bold text-[#3b82f6]">{card.index}</span>
+                </div>
+              )}
             </div>
           ))}
         </div>
 
         {/* Headline + subtitle */}
         <div className="mx-auto max-w-4xl space-y-4 text-center">
-          <h1 className="text-4xl font-black uppercase leading-[0.98] tracking-tight text-neutral-950 sm:text-6xl md:text-7xl lg:text-[5.25rem]">
+          <h1
+            className={cn(
+              "text-4xl font-black uppercase leading-[0.98] tracking-tight text-neutral-950 sm:text-6xl md:text-7xl lg:text-[5.25rem]",
+              isRtl ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl" : titleClassName
+            )}
+          >
             {title}
           </h1>
           <p className="mx-auto max-w-2xl text-sm font-normal leading-relaxed text-neutral-600 sm:text-base md:text-lg">

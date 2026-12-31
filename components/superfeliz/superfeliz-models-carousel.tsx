@@ -47,7 +47,7 @@ export function SuperfelizModelsCarousel() {
     {
       id: isRtl ? "النموذج // 03" : "MODEL // 03",
       days: isRtl ? "محرك الإبداع" : "The Creation Engine",
-      stat: isRtl ? "فيليز جين (Feliz Gen)" : "Feliz Gen",
+      stat: isRtl ? "فيليز چين (Feliz Gen)" : "Feliz Gen",
       quote: isRtl
         ? "مرحلة الإنتاج الفعلي السريع: لا يكتفي بالنصائح، بل يسلّم مخرجات ملموسة جاهزة للعمل. يحوّل الأفكار إلى مفاهيم واضحة، تدفقات مستخدم، نصوص تسويقية مقنعة، عروض استثمارية، وشيفرات برمجية أولية."
         : "The production engine closing the gap between idea and execution. Gen delivers tangible assets: brand copy, user flows, investor decks, landing page architectures, and working starter code.",

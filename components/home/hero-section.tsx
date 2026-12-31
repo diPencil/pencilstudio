@@ -111,8 +111,8 @@ export function HeroSection() {
       { label: t("dock.sectors"), icon: "/macosdock/business-sectors.svg", href: "/sectors" },
       { label: t("dock.cloudHosting"), icon: "/macosdock/cloud-hosting.svg", href: "/cloud-hosting" },
       { label: t("dock.enterprise"), icon: "/macosdock/enterprise.svg", href: "/enterprise" },
-      { label: t("dock.feliz"), icon: "/macosdock/superfeliz.svg", href: "/superfeliz" },
       { label: t("dock.pricing"), icon: "/macosdock/pricing.svg", href: "/pricing" },
+      { label: t("dock.feliz"), icon: "/macosdock/superfeliz.svg", href: "/superfeliz" },
       { label: t("dock.about"), icon: "/macosdock/about.svg", href: "/about" },
       { label: t("dock.contact"), icon: "/macosdock/contact.svg", href: "/contact" },
     ],
@@ -140,7 +140,13 @@ export function HeroSection() {
       >
         <div className="container-custom text-center text-white">
           <Reveal>
-            <h1 className="text-[3.1rem] md:text-[4.2rem] lg:text-[5.3rem] xl:text-[6.4rem] font-bold leading-none tracking-tight mb-4">
+            <h1
+              className={`font-bold leading-none tracking-tight mb-4 ${
+                locale === "ar"
+                  ? "text-4xl md:text-5xl lg:text-6xl xl:text-7xl"
+                  : "text-[2.6rem] md:text-[3.5rem] lg:text-[4.4rem] xl:text-[5.3rem]"
+              }`}
+            >
               <TypewriterHeadline locale={locale} />
               <br />
               <span className="text-[0.74em] italic font-light">
@@ -151,7 +157,7 @@ export function HeroSection() {
 
           <Reveal delay={0.2}>
             <motion.p
-              className="text-lg md:text-xl text-white/90 mb-8 leading-relaxed"
+              className="text-base md:text-lg text-white/90 mb-8 leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.7, ease: [0.21, 0.47, 0.32, 0.98] }}

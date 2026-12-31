@@ -1,0 +1,4 @@
+$ python docs/scripts/verify-project.py
+...
+RESULT: GREEN — all 198 checks passed
+exit 0

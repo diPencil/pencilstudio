@@ -240,7 +240,7 @@ export function AboutSuperFeliz({ isRtl }: AboutSuperFelizProps) {
           backdropText="SUPERFELIZ"
           eyebrow={
             isRtl
-              ? "محرك الذكاء الاصطناعي المؤسسي لـ بينسل // V1.0 PRO"
+              ? "محرك الذكاء الاصطناعي المؤسسي لـ بنسل // V1.0 PRO"
               : "PENCIL ENTERPRISE AI ENGINE // V1.0 PRO"
           }
           headline={
@@ -310,7 +310,7 @@ export function AboutSuperFeliz({ isRtl }: AboutSuperFelizProps) {
               </h2>
               <p className="mt-5 text-base sm:text-lg text-neutral-600 leading-relaxed max-w-2xl">
                 {isRtl
-                  ? "محرك بينسل المعرفي الخاص، مدمج مباشرة داخل بنيتك التحتية لأتمتة التنفيذ، حماية الهوامش، وتسريع وتيرة التشغيل."
+                  ? "محرك بنسل المعرفي الخاص، مدمج مباشرة داخل بنيتك التحتية لأتمتة التنفيذ، حماية الهوامش، وتسريع وتيرة التشغيل."
                   : "PENCIL’s in-house cognitive engine, embedded directly inside your private infrastructure to automate execution, protect margins and scale operational velocity."}
               </p>
             </div>
@@ -399,7 +399,7 @@ export function AboutSuperFeliz({ isRtl }: AboutSuperFelizProps) {
             </span>
             <span>
               {isRtl
-                ? "مدمج تلقائياً في كل عقود بينسل المؤسسية"
+                ? "مدمج تلقائياً في كل عقود بنسل المؤسسية"
                 : "Natively integrated into all PENCIL enterprise contracts"}
             </span>
           </div>

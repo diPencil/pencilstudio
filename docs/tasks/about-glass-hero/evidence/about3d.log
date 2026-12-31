@@ -1,0 +1,4 @@
+canvas { x: 0, y: 0, width: 1120, height: 690 }
+loop [ 'Launch.', 'Design.', 'Build.' ]
+mobile { x: 0, y: 0, width: 390, height: 844 }
+reduced motion fallback

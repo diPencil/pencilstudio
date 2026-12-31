@@ -70,6 +70,21 @@ No ad-hoc hex values in components (Constitution Law 6.2).
 `animated-text.tsx` / `scroll-fill-text.tsx` — reuse these instead of hand-rolling
 heading styles.
 
+RTL pages use a more compact scale for larger text utilities to account for the
+visual weight of Alexandria while keeping body-size utilities unchanged:
+
+| Token | RTL value |
+| --- | --- |
+| `--text-xl` | 18px |
+| `--text-2xl` | 20px |
+| `--text-3xl` | 26px |
+| `--text-4xl` | 32px |
+| `--text-5xl` | 40px |
+| `--text-6xl` | 48px |
+| `--text-7xl` | 56px |
+| `--text-8xl` | 64px |
+| `--text-9xl` | 72px |
+
 ## 5. Radii & Elevation
 
 | Token | Value |

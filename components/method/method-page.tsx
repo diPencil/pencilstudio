@@ -225,7 +225,7 @@ const WORK_SHOWCASE_ITEMS: WorkShowcaseItem[] = [
     titleEn: "Omnichannel Luxury E-Commerce Engine",
     titleAr: "منصة تجارة إلكترونية متكاملة للعلامات الفاخرة",
     clientEn: "Pencil Retail Architecture",
-    clientAr: "بينسل للتجارة الرقمية",
+    clientAr: "بنسل للتجارة الرقمية",
     image: "/sectors/e-commerce.jpg",
   },
   {
@@ -258,7 +258,7 @@ const WORK_SHOWCASE_ITEMS: WorkShowcaseItem[] = [
     titleEn: "SuperFeliz Intelligent Business Automation Suite",
     titleAr: "منظومة سوبر فيليز للأتمتة والذكاء الاصطناعي",
     clientEn: "Pencil Ventures · Enterprise",
-    clientAr: "استوديو بينسل · قطاع الأعمال",
+    clientAr: "استوديو بنسل · قطاع الأعمال",
     image: "/portfolio/mobile-app-development/superfeilz/SuperFeliz.png",
   },
   {
@@ -1187,7 +1187,7 @@ export function MethodPage({ content }: { content: MethodContent }) {
 
               <p className="mx-auto mt-4 max-w-2xl text-xs sm:text-sm md:text-base leading-relaxed text-white/85">
                 {isRtl
-                  ? "احجز جلسة استشارية استراتيجية مع الفريق التنفيذي لبينسل. نراجع أهدافك التجارية، نحدد الاختناقات، ونرسم خارطة حلول واضحة دون أي التزام."
+                  ? "احجز جلسة استشارية استراتيجية مع الفريق التنفيذي لبنسل. نراجع أهدافك التجارية، نحدد الاختناقات، ونرسم خارطة حلول واضحة دون أي التزام."
                   : "Book a strategic consultation with Pencil's executive team. We review your commercial goals, identify bottlenecks, and present a clear solution roadmap with zero obligation."}
               </p>
 

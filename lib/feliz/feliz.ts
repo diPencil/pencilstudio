@@ -177,7 +177,7 @@ export const felizModels: FelizModel[] = [
   {
     slug: "gen",
     name: "Feliz Gen",
-    nameAr: "فيليز جين",
+    nameAr: "فيليز چين",
     version: "V1.0 Beta",
     tier: "PRO",
     accent: "#EAB308",
@@ -188,7 +188,7 @@ export const felizModels: FelizModel[] = [
     descEn:
       "A different stage: not advice, but usable output. Gen turns an idea into a concept, features, flows, content, and starter code, closing the distance between having an idea and having something to build.",
     descAr:
-      "مرحلة مختلفة: لا نصيحة فحسب، بل مخرجات قابلة للاستخدام. يحوّل جين الفكرة إلى مفهوم ومزايا وتدفقات ومحتوى وشيفرة أولية، مقرباً المسافة بين امتلاك الفكرة وامتلاك ما يُبنى.",
+      "مرحلة مختلفة: لا نصيحة فحسب، بل مخرجات قابلة للاستخدام. يحوّل چين الفكرة إلى مفهوم ومزايا وتدفقات ومحتوى وشيفرة أولية، مقرباً المسافة بين امتلاك الفكرة وامتلاك ما يُبنى.",
     formulaEn: ["Imagine", "Generate", "Produce"],
     formulaAr: ["تخيّل", "ولّد", "أنتج"],
     scopeEn: [
@@ -232,7 +232,7 @@ export const felizModels: FelizModel[] = [
     exampleAEn:
       "Gen does not reply with explanation only. It returns a blueprint you can start building tomorrow.",
     exampleAAr:
-      "لا يرد جين بشرح فقط. يعيد مخططاً يمكنك البدء ببنائه غداً.",
+      "لا يرد چين بشرح فقط. يعيد مخططاً يمكنك البدء ببنائه غداً.",
     positioningEn: "From advisory assistant to production engine. That is why it is PRO.",
     positioningAr: "من مساعد استشاري إلى محرك إنتاج. لهذا هو احترافي.",
   },
@@ -339,7 +339,7 @@ export const felizJourney: FelizJourneyStep[] = [
   },
   {
     modelEn: "Feliz Gen",
-    modelAr: "فيليز جين",
+    modelAr: "فيليز چين",
     mottoEn: "Create",
     mottoAr: "أنشئ",
     descEn: "It starts producing.",
@@ -386,7 +386,7 @@ export const felizFaqs: FelizFaq[] = [
       "PRO opens for companies subscribed with Pencil or executing a service with us. Talk to us and we activate Gen and SuperFeliz for your team.",
     qAr: "كيف أحصل على النسخة الاحترافية؟",
     aAr:
-      "يُفتح الاحترافي للشركات المشتركة مع بينسل أو المنفذة لخدمة لدينا. تحدث معنا ونفعّل جين وسوبر فيليز لفريقك.",
+      "يُفتح الاحترافي للشركات المشتركة مع بنسل أو المنفذة لخدمة لدينا. تحدث معنا ونفعّل چين وسوبر فيليز لفريقك.",
   },
   {
     qEn: "Does it support Arabic?",
@@ -400,8 +400,8 @@ export const felizFaqs: FelizFaq[] = [
     qEn: "What is the difference between Gen and SuperFeliz?",
     aEn:
       "Gen produces: content, brand, and MVP pieces. SuperFeliz leads: it treats your idea as one complete mission across business, technology, and creativity.",
-    qAr: "ما الفرق بين جين وسوبر فيليز؟",
+    qAr: "ما الفرق بين چين وسوبر فيليز؟",
     aAr:
-      "جين يُنتج: المحتوى والعلامة وقطع إم في بي. أما سوبر فيليز فيقود: يعامل فكرتك رسالة واحدة متكاملة عبر الأعمال والتقنية والإبداع.",
+      "چين يُنتج: المحتوى والعلامة وقطع إم في بي. أما سوبر فيليز فيقود: يعامل فكرتك رسالة واحدة متكاملة عبر الأعمال والتقنية والإبداع.",
   },
 ];

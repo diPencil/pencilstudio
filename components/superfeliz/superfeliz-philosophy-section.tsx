@@ -215,7 +215,7 @@ export function SuperfelizPhilosophySection() {
 
                       {/* Title */}
                       <h3 className="mt-5 text-xl sm:text-2xl font-black tracking-tight text-neutral-950">
-                        {isRtl ? "جين + سوبر فيليز" : "Gen + SuperFeliz"}
+                        {isRtl ? "چين + سوبر فيليز" : "Gen + SuperFeliz"}
                       </h3>
 
                       {/* Body */}

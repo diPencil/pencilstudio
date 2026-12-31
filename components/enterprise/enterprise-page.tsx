@@ -23,6 +23,8 @@ export function EnterprisePage() {
       {/* ============================================================ */}
       <EditorialPageHero
         isRtl={isRtl}
+        titleClassName="sm:text-[2.75rem] md:text-[3.25rem] lg:text-6xl"
+        compactCards
         cards={[
           {
             label: "SLA 99",

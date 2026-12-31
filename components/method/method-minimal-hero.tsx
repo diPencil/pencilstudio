@@ -157,7 +157,14 @@ export function MethodMinimalHero({
           {/* ============================================================ */}
           <div className="order-2 lg:order-3 lg:col-span-4 flex flex-col justify-center py-4 text-start z-10 self-center">
             <Reveal delay={0.08}>
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[66px] xl:text-[76px] 2xl:text-[84px] font-black tracking-tight leading-[0.92] text-neutral-950 select-none">
+              <h1
+                className={cn(
+                  "font-black tracking-tight leading-[0.92] text-neutral-950 select-none",
+                  isRtl
+                    ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl"
+                    : "text-4xl sm:text-5xl md:text-6xl lg:text-[66px] xl:text-[76px] 2xl:text-[84px]"
+                )}
+              >
                 {(isRtl ? bigWordsAr : bigWordsEn).map((line, i) => (
                   <span key={i} className="block">
                     {line}
@@ -168,7 +175,7 @@ export function MethodMinimalHero({
               <div className="mt-5 flex items-center gap-2">
                 <span className="size-2 rounded-full bg-[#2057FF]" />
                 <span className="text-xs font-mono font-bold uppercase tracking-wider text-neutral-400">
-                  {isRtl ? "منهجية بينسل التنفيذية" : "PENCIL Production Method"}
+                  {isRtl ? "منهجية بنسل التنفيذية" : "PENCIL Production Method"}
                 </span>
               </div>
             </Reveal>

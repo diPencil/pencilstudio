@@ -1,0 +1,86 @@
+SuperFeliz hero — rendered measurements after the exact-replica revision.
+
+Page: http://127.0.0.1:3003/superfeliz
+Reference measured on the 21st archive preview at the same 1000px viewport.
+
+Reference values (1000px viewport)
+  hero height            624px
+  gradient               linear-gradient(rgb(26,20,80), rgb(47,37,146), rgb(77,64,236) 40%,
+                         rgb(134,130,255), rgb(185,180,255) 76%, rgb(220,217,255) 90%, rgb(242,239,255))
+  h1                     50px / 55px, weight 500, letter-spacing -2.25px, max-width 960px
+  lede                   20px / 30px, rgba(255,255,255,0.88), max-width 600px
+  buttons                min-height 48px, radius 99px, 15px, gap 10px;
+                         primary rgb(255,255,255) + rgb(26,20,80);
+                         secondary rgba(255,255,255,0.14) + inset ring rgba(255,255,255,0.4) + blur(8px), text white
+  waves                  280px tall, viewBox 0 0 1440 380; back 2 paths, front 3 paths
+  sparks                 8, bottom 124px, rise 5.6s steps(14)
+  mascot                 128x128, left 50%, bottom 14px
+
+Ours — desktop 1000 x 700, English (dir=ltr)
+  hero                   height 624px (min-height 624px), x=0 y=0, 994 wide, no horizontal overflow
+  gradient               identical to the reference (same 7 stops and positions)
+  scrim (::before)       none
+  h1                     y=116, 50px / 55px, weight 500, letter-spacing -2.25px, stroke 0px,
+                         box 256 x 110 (two explicit lines: "One family." / "Four minds.")
+  lede                   y=246, 20px / 30px, rgba(255,255,255,0.88), max-width 600px, 326 x 30
+  primary button         "Ask Feliz" href=/askfeliz, 109 x 48, y=302, bg rgb(255,255,255),
+                         color rgb(26,20,80), weight 600, 15px, radius 99px
+  secondary button       "Meet the family" href=#models, 155 x 48, y=302,
+                         bg rgba(255,255,255,0.14), color rgb(255,255,255), weight 500, 15px, radius 99px
+  waves                  y=344 (624-280), 994 x 280, back 2 paths / front 3 paths,
+                         path data copied from the reference SVG
+  sparks                 8; e.g. first: left calc(50% - 46px), 6px, delay 0s,
+                         5.6s steps(14); sizes 6,4,8,4,4,6,4,6; delays 0,-.7,-1.4,-2.1,-2.8,-3.5,-4.2,-4.9s
+  mascot                 wrapper 128 x 128 at x=433 y=482 (= bottom 14px), tilt 11s
+                         cubic-bezier(.45,0,.25,1), wobble 7.5s ease-in-out
+  console errors         none from the hero (one pre-existing error from footer.tsx line 66:
+                         its inline <style> @import of Plus Jakarta Sans is refused)
+
+Ours — desktop 1000 x 700, Arabic (data-dir=rtl, html dir=rtl)
+  hero                   994 x 624, no horizontal overflow
+  h1                     50px / 64px (line-height 1.28), Alexandria, 273 x 128, y=116
+                         text "عائلة واحدة. أربعة عقول."
+  lede                   y=264, 214 x 30
+  buttons                primary 116 x 48, secondary 124 x 48, y=320, mirrored order
+
+Ours — mobile 340 x 672, English
+  hero                   height 569px (min-height 0), width 334
+  copy                   padding 116px 20px 196px, gap 18px
+  h1                     40px / 41.6px (clamp(40px,11vw,48px) / 1.04), y=116
+  lede                   17px
+  buttons                column, stacked, each 294 x 48; primary white, secondary white text
+  mascot                 y=425, 128 x 128 wrapper (bottom 14px)
+  overflow               none
+
+Ours — mobile 340 x 672, Arabic
+  hero                   height 588px, dir rtl
+  h1                     40px / 51.2px, y=116
+  buttons                stacked 294 x 48
+  overflow               none
+
+Picker strip (below the hero, PENCIL-only content)
+  desktop                #f2efff, y=624, 994 x 299, padding 36px 40px 52px;
+                         crumbs y=660, badges y=693 (390 x 30), console y=739 (517 x 56, radius 99px,
+                         white, inset ring rgba(26,20,80,0.08)), active tab rgb(26,20,80) bg + white text,
+                         tagline y=811, stats y=848; no overflow
+  mobile                 y=569, 334 wide; console 294 x 102 radius 24px, tabs 2 x 2 rows;
+                         no overflow
+  interaction            clicking Feliz Oper / Tech / Gen / SuperFeliz updates the tagline
+                         and aria-pressed for every model; links /askfeliz and #models intact
+
+Screenshots (headless Edge against the same dev server)
+  evidence/desktop-1440.png   1440x1000 — hero at 624px, headline 72px two lines, pills,
+                              waves, sparks, mascot, picker strip
+  evidence/tablet-768.png     768x900  — desktop rules apply above 767px
+  evidence/mobile-500.png     500x900  — mobile rules: 40px headline, stacked pills,
+                              2x2 model tabs
+  The 390px headless window is cropped to 390 while Edge lays out at its ~500px minimum
+  width, so 500 is the narrowest trustworthy visual capture; 340px was measured in the
+  browser tab instead.
+
+Not verified
+  Animations (spark rise, mascot tilt/wobble) do not advance in the hidden tab, so only
+  their computed animation values and keyframes are evidenced; the screenshots catch
+  their initial frames.
+  Widths between 768px and 999px follow the desktop rules (the h1 clamps with viewport
+  width); only 768 and 1000 are measured.

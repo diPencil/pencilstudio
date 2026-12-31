@@ -125,6 +125,8 @@ export function CloudHostingPage() {
       {/* ============================================================ */}
       <EditorialPageHero
         isRtl={isRtl}
+        titleClassName="sm:text-[2.75rem] md:text-[3.25rem] lg:text-6xl"
+        compactCards
         cards={[
           { label: isRtl ? "سيرفرات VPS" : "VPS", index: "01", src: "/cloud-hosting/vps.mp4" },
           { label: isRtl ? "دومينات" : "DOMAINS", index: "02", src: "/cloud-hosting/domains.mp4" },
@@ -341,11 +343,17 @@ export function CloudHostingPage() {
                 { en: "Free SSL & DDoS", ar: "حماية وSSL مجاني", subEn: "Enterprise Security", subAr: "أمان متواصل وشهادات معتمدة" },
                 { en: "Unified Panel", ar: "لوحة تحكم موحدة", subEn: "Domains, VPS & Emails", subAr: "إدارة شاملة لجميع أصولك" },
               ].map((m, idx) => (
-                <div key={idx} className="flex flex-col items-center text-center">
-                  <span className="font-mono text-xl font-black text-neutral-950 sm:text-2xl" dir="ltr">
+                <div key={idx} className="flex min-w-0 flex-col items-center px-1 text-center">
+                  <span
+                    className={cn(
+                      "flex min-h-12 w-full items-center justify-center text-balance font-black leading-snug text-neutral-950",
+                      isRtl ? "text-base sm:text-lg" : "font-mono text-xl tracking-tight sm:text-2xl"
+                    )}
+                    dir={isRtl ? "rtl" : "ltr"}
+                  >
                     {isRtl ? m.ar : m.en}
                   </span>
-                  <span className="mt-1 text-xs font-semibold text-neutral-500">
+                  <span className="mt-1 block max-w-full text-balance text-xs font-semibold leading-relaxed text-neutral-500">
                     {isRtl ? m.subAr : m.subEn}
                   </span>
                 </div>

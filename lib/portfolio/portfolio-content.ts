@@ -141,9 +141,9 @@ export const WORK_CATEGORIES: WorkCategory[] = [
       {
         id: "dipencil",
         titleEn: "DiPencil Parent Company Brand System",
-        titleAr: "دي بينسل - المنظومة الأم للعلامات التجارية",
+        titleAr: "دي بنسل - المنظومة الأم للعلامات التجارية",
         clientEn: "DiPencil Holding, MENA",
-        clientAr: "مجموعة دي بينسل القابضة",
+        clientAr: "مجموعة دي بنسل القابضة",
         year: "2025",
         height: 920,
         tagsEn: ["Holding", "Masterbrand", "Digital Guidelines"],

@@ -1,0 +1,26 @@
+
+> pencil-studio@0.1.0 verify D:\Development\pencil\dipencilcom\pencilstudio
+> set NEXT_DIST_DIR=.next-verify&& next build
+
+   ▲ Next.js 15.5.28
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 54s
+   Skipping linting
+   Checking validity of types ...
+Failed to compile.
+
+./docs/archive/scratch/backups/business-features-section.tsx:8:24
+Type error: Cannot find module './reveal' or its corresponding type declarations.
+
+   6 | import { cn } from "@/lib/utils"
+   7 | import { useLanguage } from "@/components/language-context"
+>  8 | import { Reveal } from "./reveal"
+     |                        ^
+   9 |
+  10 | type FeatureCard = {
+  11 |   titleKey: string
+Next.js build worker exited with code: 1 and signal: null
+ ELIFECYCLE  Command failed with exit code 1.

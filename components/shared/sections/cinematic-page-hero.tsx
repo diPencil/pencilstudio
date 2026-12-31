@@ -78,7 +78,13 @@ export function CinematicPageHero({
 
         {/* Big Headline (Centered + Solid line 1 + Outlined scroll-fill line 2, Strict 2 lines like SuperFeliz) */}
         <Reveal delay={0.1}>
-          <h1 className="mx-auto max-w-6xl text-3xl font-black leading-[1.1] tracking-tight sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.85rem] 2xl:text-[4.25rem]">
+          <h1
+            className={
+              isRtl
+                ? "mx-auto max-w-6xl text-3xl font-black leading-[1.1] tracking-tight sm:text-4xl md:text-5xl lg:text-6xl 2xl:text-7xl"
+                : "mx-auto max-w-6xl text-3xl font-black leading-[1.1] tracking-tight sm:text-4xl md:text-5xl lg:text-[3.25rem] xl:text-[3.85rem] 2xl:text-[4.25rem]"
+            }
+          >
             <span className="block whitespace-normal sm:whitespace-nowrap">{titleSolid}</span>
             <span className="block whitespace-normal sm:whitespace-nowrap mt-1 sm:mt-2">
               <ScrollFillText text={titleOutline} isRtl={isRtl} />

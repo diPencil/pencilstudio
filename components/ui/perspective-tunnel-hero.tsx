@@ -53,7 +53,7 @@ export const DEFAULT_SUPERFELIZ_ITEMS: TunnelItem[] = [
   {
     src: "/meet-feliz/felizgen.jpg",
     title: "Feliz Gen",
-    titleAr: "فيليز جين",
+    titleAr: "فيليز چين",
     badge: "Creative Mind",
     badgeAr: "العقل الإبداعي",
     category: "Branding & Content",
@@ -116,7 +116,7 @@ export const DEFAULT_SUPERFELIZ_ITEMS: TunnelItem[] = [
   {
     src: "/meet-feliz/pencil-expertise.jpg",
     title: "Pencil Expertise",
-    titleAr: "خبرة بينسل المتكاملة",
+    titleAr: "خبرة بنسل المتكاملة",
     badge: "Our Expertise",
     badgeAr: "خبراتنا المتراكمة",
     category: "Design & Tech Mastery",

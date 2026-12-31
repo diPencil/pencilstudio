@@ -63,7 +63,7 @@ export function StudioCareNav({
       <div className="container-custom flex min-h-16 items-center gap-2 overflow-x-auto py-2.5 [scrollbar-width:none]">
         <div className="me-3 hidden shrink-0 items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-widest text-neutral-400 md:flex">
           <span className="h-2 w-2 rounded-full bg-[#2057ff] animate-pulse" />
-          <span>{family === "support" ? (rtl ? "منظومة الدعم / بينسل" : "PENCIL / SUPPORT") : (rtl ? "مركز المساعدة / PENCIL" : "PENCIL / HELP CENTER")}</span>
+          <span>{family === "support" ? (rtl ? "منظومة الدعم / بنسل" : "PENCIL / SUPPORT") : (rtl ? "مركز المساعدة / بنسل" : "PENCIL / HELP CENTER")}</span>
         </div>
         {routes.map((route) => {
           const active = pathname === route.href;
@@ -132,7 +132,12 @@ export function BrandHero({
             <span className={cn("h-px w-14", dark ? "bg-white/25" : "bg-neutral-300")} />
             <span className={cn("text-xs font-bold uppercase tracking-[0.18em]", dark ? "text-white/55" : "text-neutral-500")}>{eyebrow}</span>
           </div>
-          <h1 className="mt-8 max-w-5xl text-5xl font-black leading-[0.98] tracking-normal sm:text-6xl lg:text-[88px]">
+          <h1
+            className={cn(
+              "mt-8 max-w-5xl font-black leading-[0.98] tracking-normal",
+              rtl ? "text-4xl sm:text-5xl lg:text-7xl" : "text-5xl sm:text-6xl lg:text-[88px]"
+            )}
+          >
             {title} {accent && <span className={cn("font-light italic", dark ? "text-white/45" : "text-neutral-400")}>{accent}</span>}
           </h1>
           <p className={cn("mt-7 max-w-2xl text-lg leading-8", dark ? "text-white/62" : "text-neutral-600")}>{description}</p>
@@ -246,7 +251,7 @@ export function FamilyFooterCTA({ family }: { family: "help" | "support" }) {
       <StudioCTA
         title={family === "help" ? (rtl ? "لديك فكرة لم تجد لها اسمًا بعد؟" : "Have an idea you cannot name yet?") : (rtl ? "اختر المسار الذي يقرّب المشكلة من الحل." : "Choose the route that moves the issue toward resolution.")}
         body={family === "help" ? (rtl ? "أرسل السياق كما هو. نستطيع مساعدتك في تحويله إلى سؤال أو موجز أو مشروع قابل للتنفيذ." : "Send the context as it is. We can turn it into a question, a brief, or a project that can be built.") : (rtl ? "استخدم الدعم الفني للعطل، ودعم العملاء للعمل المستمر، والبلاغ للحالة القابلة للتكرار." : "Use technical support for faults, customer support for ongoing work, and reporting for a repeatable issue.")}
-        primary={{ label: family === "help" ? (rtl ? "تواصل مع بينسل" : "Contact Pencil") : (rtl ? "أبلغ عن مشكلة" : "Report an issue"), href: family === "help" ? "/help/contact" : "/support/report" }}
+        primary={{ label: family === "help" ? (rtl ? "تواصل مع بنسل" : "Contact Pencil") : (rtl ? "أبلغ عن مشكلة" : "Report an issue"), href: family === "help" ? "/help/contact" : "/support/report" }}
         secondary={{ label: family === "help" ? (rtl ? "اطلب مكالمة" : "Request a callback") : (rtl ? "اطلب اتصالًا" : "Request callback"), href: "/support/callback" }}
       />
     </section>

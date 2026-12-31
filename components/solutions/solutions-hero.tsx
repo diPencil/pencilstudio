@@ -184,12 +184,19 @@ export function SolutionsHero() {
                   {isRtl ? "حلول الأعمال المتكاملة للمؤسسات" : "Full-Stack Enterprise Solutions"}
                 </span>
                 <span className="rounded-full border border-neutral-200 bg-white px-3 py-1.5 text-xs font-bold text-neutral-500">
-                  {isRtl ? "بينسل ستوديو · تسليم مفتاح جاهز للعمل" : "Pencil Studio · Turnkey Partner"}
+                  {isRtl ? "بنسل ستوديو · تسليم مفتاح جاهز للعمل" : "Pencil Studio · Turnkey Partner"}
                 </span>
               </div>
 
               {/* Main Headline */}
-              <h1 className="mt-4 text-3xl font-black tracking-tight text-neutral-900 sm:text-5xl lg:text-[46px] xl:text-[54px] lg:leading-[1.12]">
+              <h1
+                className={cn(
+                  "mt-4 font-black tracking-tight text-neutral-900 lg:leading-[1.12]",
+                  isRtl
+                    ? "text-3xl sm:text-4xl lg:text-5xl xl:text-6xl"
+                    : "text-3xl sm:text-5xl lg:text-[46px] xl:text-[54px]"
+                )}
+              >
                 {isRtl ? (
                   <>
                     حلول أعمال رقمية للمؤسسات.. تُبنى لتُدير وتُوسّع نشاطك{" "}
@@ -206,7 +213,7 @@ export function SolutionsHero() {
               {/* Pitch */}
               <p className="mt-5 max-w-2xl text-base leading-relaxed text-neutral-600 sm:text-lg">
                 {isRtl
-                  ? "مش مجرد خدمات متفرقة بتطلبها بالقطعة وتتشتت بين خمس أطراف. بينسل بتبنيلك ماكينة أعمال رقمية متكاملة تضمن هيبة البراند، استقرار البرمجة، سرعة المبيعات، وأتمتة العمليات اليومية مع ذكاء فيليز المؤسسي الذي يربط المنظومة كلها."
+                  ? "مش مجرد خدمات متفرقة بتطلبها بالقطعة وتتشتت بين خمس أطراف. بنسل بتبنيلك ماكينة أعمال رقمية متكاملة تضمن هيبة البراند، استقرار البرمجة، سرعة المبيعات، وأتمتة العمليات اليومية مع ذكاء فيليز المؤسسي الذي يربط المنظومة كلها."
                   : "Not piecemeal services scattered across five different freelancers. We deliver integrated digital business engines: from brand authority and custom software to operational automation and SuperFeliz enterprise AI intelligence."}
               </p>
 

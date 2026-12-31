@@ -1,0 +1,12 @@
+
+components\home\technology-tags.module.css:134:  --bg: #000;
+components\home\technology-tags.module.css:135:  --ink: white;
+components\home\technology-tags.module.css:138:  --bg: #dd3126;
+components\home\technology-tags.module.css:141:  --bg: #53ab47;
+components\home\technology-tags.module.css:144:  --bg: #3467ae;
+components\home\technology-tags.module.css:147:.tag .pill:hover {
+components\home\technology-tags.module.css:148:  background: var(--bg);
+components\home\technology-tags.module.css:149:  color: var(--ink);
+components\home\technology-tags.module.css:210:  .tag .pill:hover {
+components\home\technology-tags.module.css:225:  .tag .pill:hover {
+

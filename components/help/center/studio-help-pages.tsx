@@ -63,10 +63,10 @@ export function NewHelpCenter() {
       <BrandHero
         family="help"
         code="H/01"
-        eyebrow={rtl ? "مدخل إلى عالم بينسل" : "An entrance to Pencil"}
+        eyebrow={rtl ? "مدخل إلى عالم بنسل" : "An entrance to Pencil"}
         title={rtl ? "لا نبدأ بالخدمة." : "We do not start with the service."}
         accent={rtl ? "نبدأ بما يجب أن يتغير." : "We start with what must change."}
-        description={rtl ? "تعرّف إلى بينسل وPencil Studio وSuperFeliz، وإلى الطريقة التي نجمع بها الاستراتيجية والتصميم والتطوير والتشغيل في مشروع واحد متماسك." : "Meet Pencil, Pencil Studio and SuperFeliz, and see how strategy, design, development and operations become one coherent engagement."}
+        description={rtl ? "تعرّف إلى بنسل وPencil Studio وSuperFeliz، وإلى الطريقة التي نجمع بها الاستراتيجية والتصميم والتطوير والتشغيل في مشروع واحد متماسك." : "Meet Pencil, Pencil Studio and SuperFeliz, and see how strategy, design, development and operations become one coherent engagement."}
         image="/hero-section.jpg"
         video
       >
@@ -83,9 +83,9 @@ export function NewHelpCenter() {
       <section className="border-b border-neutral-200 bg-white">
         <div className="container-custom grid gap-px bg-neutral-200 md:grid-cols-2 lg:grid-cols-4">
           {[
-            { code: "01", title: "Pencil", ar: "بينسل", body: "The brand, point of view and long-term digital direction.", bodyAr: "العلامة والرؤية والاتجاه الرقمي طويل الأمد." },
-            { code: "02", title: "Pencil Studio", ar: "بينسل ستوديو", body: "The multidisciplinary team that makes and operates the work.", bodyAr: "الفريق متعدد التخصصات الذي يصنع العمل ويشغّله." },
-            { code: "03", title: "SuperFeliz", ar: "سوبر فيليز", body: "بينسل's AI model and central intelligence layer.", bodyAr: "نموذج الذكاء الاصطناعي لدى بينسل وطبقة الذكاء المركزية." },
+            { code: "01", title: "Pencil", ar: "بنسل", body: "The brand, point of view and long-term digital direction.", bodyAr: "العلامة والرؤية والاتجاه الرقمي طويل الأمد." },
+            { code: "02", title: "Pencil Studio", ar: "بنسل ستوديو", body: "The multidisciplinary team that makes and operates the work.", bodyAr: "الفريق متعدد التخصصات الذي يصنع العمل ويشغّله." },
+            { code: "03", title: "SuperFeliz", ar: "سوبر فيليز", body: "بنسل's AI model and central intelligence layer.", bodyAr: "نموذج الذكاء الاصطناعي لدى بنسل وطبقة الذكاء المركزية." },
             { code: "04", title: "Feliz family", ar: "عائلة فيليز", body: "Focused model voices organised around different kinds of work.", bodyAr: "أصوات نماذج متخصصة منظّمة حول أنواع مختلفة من العمل." },
           ].map((item) => (
             <div key={item.code} className="bg-white p-7 md:min-h-60 md:p-9">
@@ -160,7 +160,7 @@ export function NewHelpCenter() {
 
       <section className="border-y border-neutral-200 bg-white py-16">
         <div className="container-custom">
-          <p className="text-center text-xs font-black uppercase tracking-[0.2em] text-neutral-400">{rtl ? "علامات موجودة في أرشيف أعمال بينسل" : "Brands present in the Pencil project archive"}</p>
+          <p className="text-center text-xs font-black uppercase tracking-[0.2em] text-neutral-400">{rtl ? "علامات موجودة في أرشيف أعمال بنسل" : "Brands present in the Pencil project archive"}</p>
           <div className="mt-10 grid grid-cols-2 gap-8 sm:grid-cols-4 lg:grid-cols-8">
             {BRANDS.map((src) => <div key={src} className="relative h-12 grayscale transition hover:grayscale-0"><Image src={src} alt="" fill className="object-contain" sizes="140px" /></div>)}
           </div>
@@ -172,7 +172,7 @@ export function NewHelpCenter() {
           dark={false}
           title={rtl ? "من القاهرة عام 2014 إلى أعمال عبر مصر والمنطقة والخليج وأوروبا." : "From Cairo in 2014 to work across Egypt, the region, the Gulf and Europe."}
           body={rtl ? "لا نستخدم التاريخ كرقم تسويقي؛ نستخدمه كذاكرة مهنية. كل مشروع جديد يستفيد من قرارات صحيحة وأخطاء تعلّمنا منها وسياقات عمل مختلفة." : "We do not use history as a marketing number. We use it as professional memory: decisions that worked, mistakes we learned from, and different operating contexts."}
-          primary={{ label: rtl ? "قصة بينسل" : "The Pencil story", href: "/about" }}
+          primary={{ label: rtl ? "قصة بنسل" : "The Pencil story", href: "/about" }}
           secondary={{ label: rtl ? "تصفح الأعمال" : "Browse work", href: "/work" }}
         />
       </section>
@@ -183,7 +183,7 @@ export function NewHelpCenter() {
 
 const FAQ_CATEGORIES = [
   { id: "all", en: "All", ar: "الكل" },
-  { id: "studio", en: "Pencil", ar: "Pencil" },
+  { id: "studio", en: "Pencil", ar: "بنسل" },
   { id: "services", en: "What we create", ar: "ما نصنعه" },
   { id: "process", en: "How we work", ar: "طريقة العمل" },
   { id: "technology", en: "Technology", ar: "التقنية" },
@@ -204,7 +204,7 @@ export function NewHelpFaqs() {
   return (
     <StudioCareShell>
       <StudioCareNav family="help" />
-      <BrandHero family="help" code="H/02" eyebrow={rtl ? "أسئلة جادة، وإجابات كاملة" : "Serious questions, complete answers"} title={rtl ? "قبل أن تسأل عن السعر،" : "Before you ask for the price,"} accent={rtl ? "افهم كيف نفكر." : "understand how we think."} description={rtl ? "إجابات عميقة عن Pencil وما نصنعه وكيف نعمل والتقنية وSuperFeliz وشكل التعاون طويل الأمد." : "Deep answers about Pencil, what we make, how we work, technology, SuperFeliz and long-term collaboration."} image="/business-sectors/education-lms.jpg">
+      <BrandHero family="help" code="H/02" eyebrow={rtl ? "أسئلة جادة، وإجابات كاملة" : "Serious questions, complete answers"} title={rtl ? "قبل أن تسأل عن السعر،" : "Before you ask for the price,"} accent={rtl ? "افهم كيف نفكر." : "understand how we think."} description={rtl ? "إجابات عميقة عن بنسل وما نصنعه وكيف نعمل والتقنية وSuperFeliz وشكل التعاون طويل الأمد." : "Deep answers about Pencil, what we make, how we work, technology, SuperFeliz and long-term collaboration."} image="/business-sectors/education-lms.jpg">
         <div className="flex max-w-xl items-center gap-3 border-b-2 border-neutral-950 bg-white/80 py-3">
           <Search size={18} className="text-neutral-500" />
           <input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={rtl ? "ابحث بكلمة من سؤالك" : "Search with a word from your question"} className="w-full bg-transparent text-sm outline-none placeholder:text-neutral-400" />
@@ -266,7 +266,7 @@ export function NewHelpGuides() {
   return (
     <StudioCareShell>
       <StudioCareNav family="help" />
-      <BrandHero family="help" code="H/03" eyebrow={rtl ? "دفاتر عمل بينسل" : "Pencil playbooks"} title={rtl ? "لا تحتاج إلى معرفة كل شيء." : "You do not need to know everything."} accent={rtl ? "تحتاج إلى السؤال التالي." : "You need the next question."} description={rtl ? "أدلة عملية للتخطيط للعلامات والمواقع والأنظمة والمحتوى وUX والإطلاق والذكاء الاصطناعي والعمل معنا بكفاءة." : "Practical playbooks for brands, websites, systems, content, UX, launch, AI and working effectively with us."} image="/business-sectors/real-estate.jpg" />
+      <BrandHero family="help" code="H/03" eyebrow={rtl ? "دفاتر عمل بنسل" : "Pencil playbooks"} title={rtl ? "لا تحتاج إلى معرفة كل شيء." : "You do not need to know everything."} accent={rtl ? "تحتاج إلى السؤال التالي." : "You need the next question."} description={rtl ? "أدلة عملية للتخطيط للعلامات والمواقع والأنظمة والمحتوى وUX والإطلاق والذكاء الاصطناعي والعمل معنا بكفاءة." : "Practical playbooks for brands, websites, systems, content, UX, launch, AI and working effectively with us."} image="/business-sectors/real-estate.jpg" />
 
       <section className="container-custom py-20 md:py-28">
         <SectionIntro number="01" eyebrow={rtl ? "اختر دفتر العمل" : "Choose a playbook"} title={rtl ? <>اعمل على القرار، <span className="font-light italic text-neutral-400">لا على الحشو.</span></> : <>Work on the decision, <span className="font-light italic text-neutral-400">not the filler.</span></>} />

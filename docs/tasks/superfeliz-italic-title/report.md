@@ -1,0 +1,1 @@
+Only the second hero line uses light italic type at 80% white in English and Arabic. Browser checks across six viewport sizes per locale confirmed the first line stayed normal at weight 500, the second italic at 300, and the next section below the fold. See evidence/sfitalic.log, screenshots and lint.log.

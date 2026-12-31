@@ -31,6 +31,8 @@ export interface MarketplaceProduct {
   readyToDeploy: boolean
   version: string
   rating: string
+  salesCount?: number
+  wellDocumented?: boolean
   deliveryDaysEn: string
   deliveryDaysAr: string
 }
@@ -54,6 +56,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "superfeliz-suite",
     slug: "superfeliz-suite",
+    salesCount: 12,
+    wellDocumented: true,
     badgeEn: "Flagship AI",
     badgeAr: "الذكاء الاصطناعي الرائد",
     typeEn: "Autonomous Neural Agent Suite",
@@ -118,6 +122,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "omnichannel-commerce",
     slug: "omnichannel-commerce",
+    salesCount: 9,
+    wellDocumented: true,
     badgeEn: "Enterprise Core",
     badgeAr: "بنية مؤسسية",
     typeEn: "Headless Commerce Platform",
@@ -182,6 +188,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "enterprise-bms-cockpit",
     slug: "enterprise-bms-cockpit",
+    salesCount: 3,
+    wellDocumented: true,
     badgeEn: "Operations Suite",
     badgeAr: "إدارة العمليات",
     typeEn: "Business Management System (BMS)",
@@ -246,6 +254,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "real-estate-showcase",
     slug: "real-estate-showcase",
+    salesCount: 7,
+    wellDocumented: true,
     badgeEn: "Industry Vertical",
     badgeAr: "حل قطاعي مخصص",
     typeEn: "Property Portal & Broker Lead Hub",
@@ -316,6 +326,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "restaurant-pos-dispatch",
     slug: "restaurant-pos-dispatch",
+    salesCount: 6,
+    wellDocumented: true,
     badgeEn: "Hospitality",
     badgeAr: "الضيافة والمطاعم",
     typeEn: "Cloud POS & Kitchen Management Engine",
@@ -380,6 +392,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "clinic-patient-flow",
     slug: "clinic-patient-flow",
+    salesCount: 5,
+    wellDocumented: true,
     badgeEn: "Healthcare",
     badgeAr: "الرعاية والعيادات",
     typeEn: "Clinic EHR & Smart Booking Engine",
@@ -444,6 +458,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "tourism-itinerary-platform",
     slug: "tourism-itinerary-platform",
+    salesCount: 8,
+    wellDocumented: true,
     badgeEn: "Travel & Tours",
     badgeAr: "السياحة والرحلات",
     typeEn: "Travel Booking & Custom Itinerary Engine",
@@ -508,6 +524,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "mobile-saas-framework",
     slug: "mobile-saas-framework",
+    salesCount: 11,
+    wellDocumented: true,
     badgeEn: "Mobile First",
     badgeAr: "تطبيقات جوال",
     typeEn: "Cross-Platform React Native SaaS Shell",
@@ -572,6 +590,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "edtech-lms-academy",
     slug: "edtech-lms-academy",
+    salesCount: 4,
+    wellDocumented: true,
     badgeEn: "EdTech Suite",
     badgeAr: "التعليم الرقمي",
     typeEn: "Online Academy & Video LMS Engine",
@@ -636,6 +656,8 @@ export const MARKETPLACE_PRODUCTS: MarketplaceProduct[] = [
   {
     id: "crm-workflow-automation",
     slug: "crm-workflow-automation",
+    salesCount: 10,
+    wellDocumented: true,
     badgeEn: "Automation Engine",
     badgeAr: "محرك الأتمتة",
     typeEn: "Automated Lead Pipeline & CRM Sync",

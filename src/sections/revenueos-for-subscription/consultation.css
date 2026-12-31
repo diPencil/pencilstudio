@@ -1,0 +1,259 @@
+@scope (.marketplace-consultation) {
+  :scope {
+    padding-block: 60px;
+    container-type: inline-size;
+  }
+  .pricing-card {
+    /* Normalize the original 1080px wave to the full section width. */
+    --chart-scale: tan(atan2(100cqw, 1080px));
+    --chart-scale-y: 1;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 431px;
+    margin: auto;
+    padding: 48px 24px;
+    overflow: clip;
+    background: linear-gradient(to bottom, #103cc9, #2057ff);
+  }
+  .pricing-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 980px;
+  }
+  .pricing-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .pricing-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .fine-print {
+    font-size: 14px;
+    line-height: 21px;
+    font-weight: 500;
+    text-align: center;
+    color: #f2f2ef;
+  }
+  .fine-print a {
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: #fff6;
+    text-underline-offset: 2px;
+    transition: text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .fine-print a:hover {
+    text-decoration-color: #fff;
+  }
+  .chart-frame {
+    position: absolute;
+    right: calc(-335.605px * var(--chart-scale));
+    bottom: calc(-57.207px * var(--chart-scale-y));
+    width: 1573.61px;
+    height: 530.417px;
+    transform-origin: 100% 100%;
+    scale: var(--chart-scale) var(--chart-scale-y);
+    pointer-events: none;
+  }
+  .chart-wave {
+    position: absolute;
+    inset: 0;
+    mask: url("/revenueos/wave-mask.svg") 143.918px 127.076px / 1287.76px
+      426.336px no-repeat;
+  }
+
+  .glow-a-position {
+    position: absolute;
+    top: 244.73px;
+    left: 689.4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 337.086px;
+    height: 194.372px;
+  }
+  .glow-a-transform {
+    flex: none;
+    transform: rotate(-120.09deg) scaleY(0.97) skewX(-15.2deg);
+  }
+  .glow-a-size {
+    position: relative;
+    width: 143.1px;
+    height: 274.556px;
+  }
+  .glow-a-inset {
+    position: absolute;
+    inset: -61.92% -118.8%;
+  }
+  .glow-b-position {
+    position: absolute;
+    top: 59.26px;
+    left: 911.21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 359.553px;
+    height: 309.205px;
+  }
+  .glow-b-transform {
+    flex: none;
+    transform: rotate(-90deg);
+  }
+  .glow-b-size {
+    position: relative;
+    width: 309.205px;
+    height: 359.553px;
+  }
+  .glow-b-inset {
+    position: absolute;
+    inset: -70.92% -82.47%;
+  }
+  .chart-rays {
+    width: 1080px;
+    transform-origin: top left;
+    transform: scaleX(var(--chart-scale));
+    direction: ltr;
+    position: absolute;
+    inset: 0 auto 0 0;
+    opacity: 0.4;
+    mix-blend-mode: overlay;
+    pointer-events: none;
+  }
+  .chart-rays span {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-right: 5.785px solid #fff3;
+    background: linear-gradient(90deg, #fff3, #0003 31.127%, #fff3 110.67%);
+  }
+  .chart-sky {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(to bottom, #103cc9, #2057ff) #103cc9;
+    mask-image: linear-gradient(#000, #000), url("/revenueos/wave-mask.svg");
+    mask-repeat: no-repeat;
+    mask-size:
+      100% 100%,
+      calc(1287.76px * var(--chart-scale))
+        calc(426.336px * var(--chart-scale-y));
+    mask-position:
+      0 0,
+      right calc(-193.68px * var(--chart-scale)) bottom
+        calc(-80.209px * var(--chart-scale-y));
+    mask-composite: exclude;
+  }
+  .chart-line {
+    position: absolute;
+    top: 127.07px;
+    left: calc(50% + 1px);
+    width: 1285.211px;
+    height: 322.706px;
+    max-width: none;
+    transform: translateX(-50%);
+  }
+  .chart-dot {
+    position: absolute;
+    top: 106.59px;
+    left: 1015.55px;
+    width: 43.514px;
+    height: 43.514px;
+    transform: scale(
+      calc(1 / var(--chart-scale)),
+      calc(1 / var(--chart-scale-y))
+    );
+  }
+
+  .dot-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: 30.716px;
+    background: #fafafa;
+    opacity: 0.5;
+    mix-blend-mode: plus-lighter;
+    filter: blur(60.152px);
+  }
+  .fine-print {
+    letter-spacing: -0.28px;
+  }
+  :scope {
+    color: white;
+    background: #fafaf9;
+  }
+  .chart-wave,
+  .chart-dot {
+    filter: hue-rotate(-37deg);
+  }
+  .chart-line {
+    background: url("/revenueos/line.svg") center/100% 100% no-repeat;
+  }
+  .chart-dot:after {
+    content: "";
+    position: absolute;
+    inset: 2.558px 0 0;
+    width: 100%;
+    height: 100%;
+    background: url("/revenueos/dot.svg") center/contain no-repeat;
+  }
+  .glow-a-inset {
+    background: url("/revenueos/glow-a.svg") center/100% 100% no-repeat;
+  }
+  .glow-b-inset {
+    background: url("/revenueos/glow-b.svg") center/100% 100% no-repeat;
+  }
+  .pricing-copy {
+    text-align: center;
+  }
+  .pricing-copy p {
+    max-width: 480px;
+    line-height: 1.55;
+    font-size: 16px;
+    color: #f2f6ff;
+  }
+  @media (max-width: 900px) {
+    .pricing-card {
+      --chart-scale-y: 0.82;
+    }
+  }
+  @media (max-width: 639px) {
+    :scope {
+      padding-block: 32px;
+    }
+    .pricing-card {
+      padding: 40px 18px 110px;
+      --chart-scale-y: 0.29;
+      min-height: 0;
+    }
+    .chart-dot {
+      display: none;
+    }
+    .pricing-copy h2 {
+      font-size: clamp(27px, 7vw, 35px);
+    }
+    .pricing-copy p {
+      font-size: 14px;
+    }
+    .fine-print {
+      font-size: 12px;
+    }
+  }
+}

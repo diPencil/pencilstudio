@@ -1,0 +1,81 @@
+geometry 1440 en [ 1440, 1440, 147 ]
+1440 en 1 /services/marketing-growth [
+  1440,
+  [
+    [ 223, 219, 263, 475 ],
+    [ 336, 309, 526, 475 ],
+    [ 223, 177, 263, 475 ]
+  ]
+]
+1440 en 2 /services/hosting-cloud [
+  1440,
+  [
+    [ 223, 219, 263, 475 ],
+    [ 223, 205, 263, 475 ],
+    [ 336, 268, 526, 475 ]
+  ]
+]
+1440 en 0 /services/brand-identity [
+  1440,
+  [
+    [ 336, 331, 526, 475 ],
+    [ 223, 205, 263, 475 ],
+    [ 223, 177, 263, 475 ]
+  ]
+]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]
+geometry 390 ar [ 390, 390, 147 ]
+390 ar 1 /services/marketing-growth [ 390, [ [ 299, 275, 358, 359 ] ] ]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]
+geometry 390 en [ 390, 390, 147 ]
+390 en 1 /services/marketing-growth [ 390, [ [ 299, 275, 358, 359 ] ] ]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]
+geometry 1440 ar [ 1440, 1440, 147 ]
+1440 ar 1 /services/marketing-growth [
+  1440,
+  [
+    [ 223, 219, 263, 475 ],
+    [ 336, 309, 526, 475 ],
+    [ 223, 177, 263, 475 ]
+  ]
+]
+1440 ar 2 /services/hosting-cloud [
+  1440,
+  [
+    [ 223, 219, 263, 475 ],
+    [ 223, 205, 263, 475 ],
+    [ 336, 268, 526, 475 ]
+  ]
+]
+1440 ar 0 /services/brand-identity [
+  1440,
+  [
+    [ 336, 331, 526, 475 ],
+    [ 223, 205, 263, 475 ],
+    [ 223, 177, 263, 475 ]
+  ]
+]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]
+geometry 320 en [ 320, 320, 147 ]
+320 en 1 /services/marketing-growth [ 320, [ [ 241, 221, 288, 300 ] ] ]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]
+geometry 960 en [ 960, 960, 147 ]
+960 en 1 /services/marketing-growth [
+  960,
+  [
+    [ 187, 184, 221, 317 ],
+    [ 224, 206, 442, 317 ],
+    [ 187, 149, 221, 317 ]
+  ]
+]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]
+geometry 1920 en [ 1920, 1920, 147 ]
+1920 en 1 /services/marketing-growth [
+  1920,
+  [
+    [ 223, 219, 263, 480 ],
+    [ 352, 323, 526, 480 ],
+    [ 223, 177, 263, 480 ]
+  ]
+]
+[ '/contact', 'https://wa.me/201099905204', '#shop-catalog' ]

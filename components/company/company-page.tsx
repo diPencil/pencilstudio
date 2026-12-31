@@ -614,7 +614,7 @@ export function CompanyPage() {
           <div className="relative z-10 -mt-24 sm:-mt-28 lg:-mt-32 w-full h-[260px] sm:h-[320px] md:h-[380px] lg:h-[440px] overflow-hidden">
             <Image
               src="/about/aboutcompany-2.jpg"
-              alt={isRtl ? "قيم ومبادئ استوديو بينسل" : "Pencil Core Values & Principles"}
+              alt={isRtl ? "قيم ومبادئ استوديو بنسل" : "Pencil Core Values & Principles"}
               fill
               className="object-cover object-center"
               sizes="100vw"
@@ -672,7 +672,7 @@ export function CompanyPage() {
             >
               <Image
                 src="/about/aboutcompany-3.png"
-                alt={isRtl ? "فريق استوديو بينسل الاستشاري" : "Pencil Executive Advisory Team"}
+                alt={isRtl ? "فريق استوديو بنسل الاستشاري" : "Pencil Executive Advisory Team"}
                 fill
                 className="object-contain object-bottom"
                 priority
@@ -692,7 +692,12 @@ export function CompanyPage() {
                   </Reveal>
 
                   <Reveal delay={0.05}>
-                    <h2 className="mt-3 text-3xl sm:text-4xl lg:text-[42px] font-normal text-white tracking-tight leading-[1.15]">
+                    <h2
+                      className={cn(
+                        "mt-3 font-normal text-white tracking-tight leading-[1.15]",
+                        isRtl ? "text-3xl sm:text-4xl lg:text-4xl" : "text-3xl sm:text-4xl lg:text-[42px]"
+                      )}
+                    >
                       {isRtl ? (
                         <>
                           فريق محلي متخصص{" "}
@@ -847,7 +852,14 @@ export function CompanyPage() {
                 </Reveal>
 
                 <Reveal delay={0.05}>
-                  <h2 className="mt-5 text-2xl sm:text-3xl md:text-4xl lg:text-[40px] font-normal tracking-tight text-neutral-900 leading-[1.15]">
+                  <h2
+                    className={cn(
+                      "mt-5 font-normal tracking-tight text-neutral-900 leading-[1.15]",
+                      isRtl
+                        ? "text-2xl sm:text-3xl md:text-4xl lg:text-4xl"
+                        : "text-2xl sm:text-3xl md:text-4xl lg:text-[40px]"
+                    )}
+                  >
                     {isRtl ? (
                       <>
                         <span>استكشف خدماتنا، </span>

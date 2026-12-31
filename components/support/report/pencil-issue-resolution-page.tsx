@@ -108,7 +108,7 @@ export function PencilIssueResolutionPage() {
                 <div className="inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white/95 px-4 py-1.5 text-xs font-semibold text-neutral-700 shadow-xs backdrop-blur-md">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#2057FF]" />
                   <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-neutral-500">
-                    S / 05 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بينسل")}
+                    S / 05 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بنسل")}
                   </span>
                   <span className="text-neutral-300">•</span>
                   <span className="font-bold text-[#2057FF]">
@@ -536,7 +536,7 @@ export function PencilIssueResolutionPage() {
                     {/* Twin Badges matching Reference Slide 3 */}
                     <div className="flex items-center gap-3 pt-3">
                       <div className="rounded-full border border-neutral-300 bg-white px-4 py-1 text-xs font-mono font-bold text-neutral-800 shadow-2xs">
-                        {tx("Pencil Support Desk", "مكتب دعم بينسل")}
+                        {tx("Pencil Support Desk", "مكتب دعم بنسل")}
                       </div>
                       <div className="rounded-full bg-[#2057FF] px-3.5 py-1 text-xs font-mono font-bold text-white shadow-2xs">
                         2026 // SLA
@@ -823,7 +823,7 @@ export function PencilIssueResolutionPage() {
                     {/* Twin Badges */}
                     <div className="flex items-center gap-3">
                       <div className="rounded-full border border-neutral-300 bg-neutral-100 px-3.5 py-1 text-xs font-mono font-bold text-neutral-800">
-                        {tx("Pencil Protocol", "بروتوكول بينسل")}
+                        {tx("Pencil Protocol", "بروتوكول بنسل")}
                       </div>
                       <div className="rounded-full bg-[#2057FF] px-3.5 py-1 text-xs font-mono font-bold text-white shadow-2xs">
                         2026 // RESOLUTION

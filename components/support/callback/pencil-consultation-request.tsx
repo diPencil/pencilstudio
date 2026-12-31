@@ -198,7 +198,7 @@ export function ConsultationRequest({
   // Compile full formatted plaintext brief
   const draft = [
     "==================================================",
-    tx("PENCIL STUDIO • CONSULTATION & CALLBACK REQUEST", "استوديو بينسل • طلب استشارة أو مكالمة"),
+    tx("PENCIL STUDIO • CONSULTATION & CALLBACK REQUEST", "استوديو بنسل • طلب استشارة أو مكالمة"),
     "==================================================",
     "",
     tx("--- CONSULTATION FOCUS ---", "--- موضوع الحوار ---"),
@@ -414,7 +414,7 @@ export function ConsultationRequest({
 
                   <div className="mt-4 pt-3 border-t border-blue-200/50 text-xs text-neutral-700">
                     <span className="font-bold text-[#2057ff]">
-                      {tx("What Pencil prepares: ", "ما يجهزه فريق بينسل: ")}
+                      {tx("What Pencil prepares: ", "ما يجهزه فريق بنسل: ")}
                     </span>
                     <span>{callText(selectedRequest.prepare, rtl)}</span>
                   </div>

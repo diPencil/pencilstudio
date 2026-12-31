@@ -1,0 +1,45 @@
+.lanes {
+  background-image: radial-gradient(rgb(0 0 0 / 2.4%) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.track {
+  display: flex;
+  width: max-content;
+  animation: slide 70s linear infinite;
+}
+.group {
+  min-width: 100vw;
+  justify-content: space-around;
+}
+.track:nth-child(even) {
+  animation-direction: reverse;
+}
+.track:nth-child(2) {
+  animation-duration: 78s;
+}
+.track:nth-child(3) {
+  animation-duration: 65s;
+}
+.track:hover {
+  animation-play-state: paused;
+}
+@keyframes slide {
+  to {
+    transform: translateX(calc(-100% / 3));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+    width: 100%;
+    overflow-x: auto;
+  }
+  .group {
+    padding-inline: 12px;
+    justify-content: center;
+  }
+  .group[aria-hidden="true"],
+  .group > div[aria-hidden="true"] {
+    display: none;
+  }
+}

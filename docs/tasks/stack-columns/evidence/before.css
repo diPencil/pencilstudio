@@ -1,0 +1,170 @@
+@font-face {
+  font-family: StackHost;
+  src: url("/fonts/host-grotesk.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+.stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: white;
+  border-top: 1px solid #e5e5e5;
+  padding: 64px 0;
+}
+.waves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  fill: none;
+  stroke: #3467ae;
+  stroke-width: 1;
+}
+.waves::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 46% 48% at center, white 25%, transparent 100%);
+}
+.waves svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  will-change: transform;
+  opacity: 0.25;
+  transform-origin: center;
+  animation: stackWave 14s ease-in-out infinite alternate;
+}
+.waves svg:last-child {
+  opacity: 0.14;
+  animation: stackWave 19s ease-in-out -7s infinite alternate-reverse;
+  scale: 1 -1;
+}
+@keyframes stackWave {
+  from { transform: translate(-12%, -4%) rotate(-4deg); }
+  to { transform: translate(12%, 5%) rotate(5deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .waves svg { animation: none; }
+}
+.copy {
+  position: relative;
+  margin: auto;
+  width: min(92%, 36rem);
+  text-align: center;
+  text-wrap: balance;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 0 3%;
+  margin: 40px auto 0;
+  list-style: none;
+}
+.tag {
+  position: relative;
+  width: max-content;
+  --bg: #000;
+  --ink: white;
+}
+.tag:nth-child(4n + 2) {
+  --bg: #dd3126;
+}
+.tag:nth-child(4n + 3) {
+  --bg: #53ab47;
+  --ink: #000;
+}
+.tag:nth-child(4n) {
+  --bg: #3467ae;
+}
+.tag .pill,
+.tag .pill:hover {
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0 clamp(12px, 1.2vw, 20px);
+  height: clamp(36px, 3.15vw, 50px);
+  font:
+    500 clamp(15px, 1.32vw, 20px)/1 StackHost,
+    sans-serif;
+  letter-spacing: -0.025em;
+  gap: 8px;
+  vertical-align: top;
+  user-select: none;
+}
+.pill img {
+  width: 1.24em;
+  height: 1.24em;
+  padding: 0.16em;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.stage[data-live] {
+  padding: clamp(185px, 25svh, 300px) 0 clamp(230px, 30svh, 350px);
+}
+.stage[data-live] .tags {
+  display: contents;
+}
+.stage[data-live] .tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: grab;
+  touch-action: none;
+  visibility: hidden;
+}
+.stage[data-live] .pill {
+  cursor: inherit;
+  touch-action: none;
+}
+.stage[data-live] .tag:active {
+  cursor: grabbing;
+}
+.tag:focus-within {
+  z-index: 1;
+}
+@media (max-width: 950px) {
+  .stage[data-live] {
+    padding: 195px 0 310px;
+  }
+  .copy {
+    width: min(90%, 480px);
+  }
+}
+@media (max-width: 640px) {
+  .waves::after {
+    background: radial-gradient(ellipse 75% 30% at center, white 32%, transparent 100%);
+  }
+  .stage[data-live] {
+    padding: 190px 0 390px;
+  }
+  .tag .pill,
+  .tag .pill:hover {
+    height: 33px;
+    font-size: 13px;
+    gap: 5px;
+    padding: 0 9px;
+  }
+  .copy a {
+    max-width: 260px;
+  }
+}
+@media (max-width: 380px) {
+  .stage[data-live] {
+    padding: 210px 0 430px;
+  }
+  .tag .pill,
+  .tag .pill:hover {
+    height: 31px;
+    font-size: 12px;
+    padding: 0 9px;
+  }
+}

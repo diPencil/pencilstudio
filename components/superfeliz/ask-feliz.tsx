@@ -5,20 +5,20 @@ import { useSearchParams } from "next/navigation";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
-import { ArrowLeft, ArrowRight, Check, Crown, Lock, Plus, SendHorizontal } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowLeft, ArrowRight, Check, Lock, Plus, SendHorizontal } from "lucide-react";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { Reveal } from "@/components/shared/motion/reveal";
 import { useLanguage } from "@/components/language-context";
 import { LazyDotLottie } from "@/components/shared/media/lazy-dot-lottie";
 import { felizModels } from "@/lib/feliz/feliz";
-import { getDemoReply, MODEL_SUGGESTIONS, type DemoModel } from "@/lib/feliz/feliz-demo";
+import { getDemoReply, MODEL_SUGGESTIONS, type FelizTopic } from "@/lib/feliz/feliz-demo";
 import { IndustryIcon } from "@/components/shared/ui/industry-icons";
 import { cn } from "@/lib/utils";
 import { PencilButton } from "@/components/ui/pencil-button";
 
-type ChatModel = DemoModel | "gen" | "superfeliz";
+import { FelizComposer, modelArt, type ChatModel } from "./feliz-composer";
 
 const ProAuthModal = dynamic(() => import("@/components/auth/pro-auth-modal").then((mod) => mod.ProAuthModal), {
   ssr: false,
@@ -194,22 +194,6 @@ const INDUSTRIES: Industry[] = [
   },
 ];
 
-/* PRO avatar: static Feliz icon only (no flip) */
-function ProMorphIcon({ fill = false, size = 18 }: { size?: number; fill?: boolean }) {
-  return (
-    <span
-      className="relative inline-flex items-center justify-center overflow-hidden"
-      style={fill ? { position: "relative", width: "100%", height: "100%" } : { position: "relative", width: size, height: size }}
-    >
-      {fill ? (
-        <Image src={FELIZ_ICON} alt="" fill className="object-contain" />
-      ) : (
-        <Image src={FELIZ_ICON} alt="" width={size} height={size} className="object-contain" />
-      )}
-    </span>
-  );
-}
-
 /* Small crown Lottie for PRO board - shape only, no PRO word - uses iframe to avoid ImageData error, sized bigger to be visible */
 function ProCrownIcon({ size = 24 }: { size?: number }) {
   return (
@@ -225,37 +209,10 @@ function ProCrownIcon({ size = 24 }: { size?: number }) {
   );
 }
 
-/* Every model wears the Feliz mark itself. Small pills (landing) have white board */
-function ModelAvatar({
-  slug,
-  boxClass = "h-10 w-10 rounded-xl",
-}: {
-  slug: ChatModel;
-  boxClass?: string;
-}) {
-  const meta = felizModels.find((m) => m.slug === slug);
-  const pro = meta?.tier === "PRO";
-  const accent = meta?.accent ?? "#2563EB";
-  const isSmallPill = boxClass.includes("h-6");
+function ModelAvatar({slug,boxClass="h-10 w-10 rounded-xl"}:{slug:ChatModel;boxClass?:string}) {
   return (
-    <span
-      className={cn("flex shrink-0 items-center justify-center overflow-hidden", boxClass, isSmallPill && "border border-black/5 shadow-sm")}
-      style={{ backgroundColor: isSmallPill ? "#FFFFFF" : `${accent}26`, color: isSmallPill ? accent : slug === "superfeliz" ? "#FFFFFF" : accent }}
-    >
-      <span className="inline-flex items-center justify-center" style={{ width: "72%", height: "72%" }}>
-        {pro ? (
-          <ProMorphIcon fill />
-        ) : (
-          <Image
-            src={FELIZ_ICON}
-            alt=""
-            width={64}
-            height={64}
-            style={{ width: "100%", height: "100%" }}
-            className="object-contain"
-          />
-        )}
-      </span>
+    <span className={cn("flex shrink-0 items-center justify-center bg-white/10",boxClass)}>
+      <Image draggable={false} src={modelArt(slug)} alt="" width={32} height={32} className="h-[72%] w-[72%] object-contain" />
     </span>
   );
 }
@@ -280,7 +237,7 @@ function greetingFor(model: ChatModel, isRtl: boolean): string {
 
 function lockTextFor(isRtl: boolean): string {
   return isRtl
-    ? "هذا النموذج احترافي. يُفتح جين وسوبر فيليز للشركات المشتركة مع بينسل أو المنفذة لخدمة لدينا."
+    ? "هذا النموذج احترافي. يُفتح چين وسوبر فيليز للشركات المشتركة مع بنسل أو المنفذة لخدمة لدينا."
     : "This model is PRO. Gen and SuperFeliz open for companies subscribed with Pencil or executing a service with us.";
 }
 
@@ -294,13 +251,13 @@ function AskLanding({
 }: {
   model: ChatModel;
   setModel: (m: ChatModel) => void;
-  onStart: (text: string) => void;
+  onStart: (text: string, plan?: boolean, topic?: FelizTopic) => void;
   onRequireAuth: (m: ChatModel) => void;
 }) {
   const { locale } = useLanguage();
   const isRtl = locale === "ar";
+  const [topic, setTopic] = useState<FelizTopic>();
   const [text, setText] = useState("");
-  const [focused, setFocused] = useState(false);
   const [typed, setTyped] = useState("");
   const [mounted, setMounted] = useState(false);
   const boxRef = useRef<HTMLDivElement>(null);
@@ -348,17 +305,7 @@ function AskLanding({
   }, [model, locale]);
   const suggestions = locked
     ? []
-    : isRtl
-      ? MODEL_SUGGESTIONS[model].ar
-      : MODEL_SUGGESTIONS[model].en;
-
-  const submit = () => {
-    if (locked) {
-      onRequireAuth(model);
-      return;
-    }
-    if (text.trim()) onStart(text.trim());
-  };
+    : (topic?.suggestions ?? MODEL_SUGGESTIONS[model])[locale];
 
   const pickIndustry = (ind: Industry) => {
     setText(isRtl ? ind.promptAr : ind.promptEn);
@@ -373,7 +320,7 @@ function AskLanding({
       <div className="container-custom relative z-10 pb-16 pt-28 text-center md:pb-20 md:pt-40">
         <Reveal>
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-1.5 text-[11px] font-bold text-white/75 backdrop-blur-md">
-            <Image src={FELIZ_ICON} alt="" width={16} height={16} className="object-contain brightness-0 invert" />
+            <Image draggable={false} src={FELIZ_ICON} alt="" width={16} height={16} className="object-contain brightness-0 invert" />
             {isRtl ? "اسأل فيليز" : "Ask Feliz"}
           </span>
         </Reveal>
@@ -404,76 +351,19 @@ function AskLanding({
         {/* Prompt box */}
         <Reveal delay={0.15}>
           <div ref={boxRef} className="glow-runner mx-auto mt-9 max-w-3xl rounded-[1.75rem] border border-white/10 bg-[#0B0B0F]/90 p-4 text-start shadow-[0_40px_90px_-30px_rgba(0,0,0,0.8)] backdrop-blur-md sm:p-5">
-            <div className="relative">
-              <textarea
-                ref={inputRef}
-                value={text}
-                onChange={(e) => setText(e.target.value)}
-                onFocus={() => setFocused(true)}
-                onBlur={() => setFocused(false)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" && !e.shiftKey) {
-                    e.preventDefault();
-                    submit();
-                  }
-                }}
-                rows={3}
-                placeholder=""
-                aria-label={isRtl ? "اسأل فيليز" : "Ask Feliz"}
-                className="relative z-10 w-full resize-none bg-transparent text-[15px] leading-7 text-white focus:outline-none"
-              />
-              {!text && !focused && (
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 text-[15px] leading-7 text-white/35"
-                >
-                  {typed}
-                  <span className="ms-1 inline-block h-4 w-[2px] animate-pulse bg-white/60 align-middle" />
-                </div>
-              )}
-            </div>
-            <div className="mt-3 flex flex-wrap items-center gap-2">
-              <div className="flex flex-1 flex-wrap items-center gap-2">
-                {felizModels.map((m) => {
-                  const selected = m.slug === model;
-                  const isPro = m.tier === "PRO";
-                  return (
-                    <button
-                      key={m.slug}
-                      onClick={() => {
-                        if (isPro) {
-                          onRequireAuth(m.slug as ChatModel);
-                        } else {
-                          setModel(m.slug as ChatModel);
-                        }
-                      }}
-                      className={cn(
-                        "flex cursor-pointer items-center gap-2 rounded-full border px-3 py-2 text-xs font-bold transition",
-                        selected
-                          ? "border-white bg-white text-neutral-900"
-                          : "border-white/12 text-white/65 hover:border-white/25 hover:text-white"
-                      )}
-                    >
-                      <ModelAvatar slug={m.slug as ChatModel} boxClass="h-6 w-6 rounded-lg" />
-                      <span dir={isRtl ? "rtl" : "ltr"}>{isRtl ? m.nameAr : m.name}</span>
-                      {m.tier === "PRO" && (
-                        <span className="flex shrink-0 items-center justify-center" aria-label="PRO">
-                          <ProCrownIcon size={28} />
-                        </span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
-              <button
-                onClick={submit}
-                disabled={!text.trim()}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#2563EB] px-5 py-2.5 text-sm font-bold text-white shadow-[0_8px_20px_-6px_rgba(37,99,235,0.7)] transition hover:bg-[#1D4ED8] disabled:cursor-default disabled:opacity-40"
-              >
-                {isRtl ? "اسأل الآن" : "Ask now"}
-                <SendHorizontal size={15} className={cn(isRtl && "-scale-x-100")} />
-              </button>
-            </div>
+            <FelizComposer
+              ar={isRtl}
+              model={model}
+              setModel={setModel}
+              topic={topic}
+              setTopic={setTopic}
+              onRequireAuth={onRequireAuth}
+              text={text}
+              setText={setText}
+              inputRef={inputRef}
+              typed={typed}
+              onStart={(message, plan) => onStart(message, plan, topic)}
+            />
           </div>
         </Reveal>
 
@@ -488,8 +378,8 @@ function AskLanding({
             suggestions.map((s) => (
               <button
                 key={s}
-                onClick={() => onStart(s)}
-                className="cursor-pointer whitespace-nowrap rounded-full border border-white/10 bg-white/[0.05] px-4 py-2 text-xs font-semibold text-white/75 transition hover:border-white/25 hover:text-white"
+                onClick={() => onStart(s, false, topic)}
+                className="cursor-pointer max-w-full whitespace-normal rounded-full border border-white/10 bg-white/[0.05] px-4 py-2 text-xs font-semibold text-white/75 transition hover:border-white/25 hover:text-white"
               >
                 {s}
               </button>
@@ -514,7 +404,7 @@ function AskLanding({
                 >
                   {ind.lottie && mounted ? (
                     <span
-                      className="h-full w-full"
+                      className="block h-full w-full"
                       style={{
                         filter: ind.iconFilter,
                         transform: ind.iconScale ? `scale(${ind.iconScale})` : undefined,
@@ -524,7 +414,12 @@ function AskLanding({
                         src={ind.lottie}
                         loop
                         autoplay
-                        className="h-full w-full"
+                        className="block h-full w-full"
+                        fallback={
+                          <span className="flex h-full w-full items-center justify-center">
+                            <IndustryIcon id={ind.id} size={21} />
+                          </span>
+                        }
                       />
                     </span>
                   ) : (
@@ -560,11 +455,15 @@ function AskLanding({
 function AskChat({
   initialModel,
   initialMessage,
+  initialPlan,
+  initialTopic,
   onBack,
   onRequireAuth,
 }: {
   initialModel: ChatModel;
   initialMessage: string;
+  initialPlan: boolean;
+  initialTopic?: FelizTopic;
   onBack: () => void;
   onRequireAuth: (m: ChatModel) => void;
 }) {
@@ -589,7 +488,7 @@ function AskChat({
   const idRef = useRef(2);
   const scrollRef = useRef<HTMLDivElement>(null);
   const timersRef = useRef<number[]>([]);
-  const startedRef = useRef(false);
+  const previousLocale = useRef(locale);
   const BackIcon = isRtl ? ArrowRight : ArrowLeft;
 
   const locked = model === "gen" || model === "superfeliz";
@@ -610,7 +509,7 @@ function AskChat({
     };
   }, []);
 
-  const scheduleReply = (userText: string, forModel: ChatModel) => {
+  const scheduleReply = (userText: string, forModel: ChatModel, plan = false, topic?: FelizTopic) => {
     const timer = window.setTimeout(() => {
       if (forModel === "gen" || forModel === "superfeliz") {
         setTyping(false);
@@ -618,7 +517,7 @@ function AskChat({
         setMessages((prev) => [...prev, { id: sysId, from: "system", text: lockTextFor(isRtl) }]);
         return;
       }
-      const answer = getDemoReply(forModel, userText);
+      const answer = getDemoReply(forModel, userText, plan, topic);
       const aid = ++idRef.current;
       setTyping(false);
       setMessages((prev) => [...prev, { id: aid, from: "agent", text: answer.text }]);
@@ -646,15 +545,16 @@ function AskChat({
 
   /* Auto-answer the landing message once */
   useEffect(() => {
-    if (!initialMessage || startedRef.current) return;
-    startedRef.current = true;
+    if (!initialMessage) return;
     setTyping(true);
-    scheduleReply(initialMessage, initialModel);
+    scheduleReply(initialMessage, initialModel, initialPlan, initialTopic);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
-    setMessages([{ id: 0, from: "agent", text: greetingFor("oper", isRtl) }]);
+    if (previousLocale.current === locale) return;
+    previousLocale.current = locale;
+    setMessages([{ id: 0, from: "agent", text: greetingFor(model, isRtl) }]);
     setSuggestions(isRtl ? MODEL_SUGGESTIONS.oper.ar : MODEL_SUGGESTIONS.oper.en);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [locale]);
@@ -802,7 +702,7 @@ function AskChat({
                             )
                       )}
                     >
-                      <p className="text-start text-sm leading-6">{shown}</p>
+                      <p className="whitespace-pre-wrap break-words text-start text-sm leading-6">{shown}</p>
                       {mine && (
                         <div className="mt-1 flex items-center justify-end gap-1 text-[10px] font-semibold text-white/70">
                           <span dir="ltr">{timeNow()}</span>
@@ -839,7 +739,7 @@ function AskChat({
                     key={s}
                     onClick={() => send(s)}
                     disabled={typing || !!stream}
-                    className="shrink-0 cursor-pointer whitespace-nowrap rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-2 text-xs font-semibold text-white/75 transition hover:border-white/25 hover:text-white disabled:cursor-default disabled:opacity-50"
+                    className="shrink-0 cursor-pointer max-w-full whitespace-normal rounded-full border border-white/10 bg-white/[0.05] px-3.5 py-2 text-xs font-semibold text-white/75 transition hover:border-white/25 hover:text-white disabled:cursor-default disabled:opacity-50"
                   >
                     {s}
                   </button>
@@ -895,6 +795,8 @@ export function AskFelizPage() {
     params.get("q") || params.get("model") ? "chat" : "landing"
   );
   const [model, setModel] = useState<ChatModel>(() => validModel(params.get("model")));
+  const [firstTopic, setFirstTopic] = useState<FelizTopic>();
+  const [firstPlan, setFirstPlan] = useState(false);
   const [firstMessage, setFirstMessage] = useState(() => params.get("q") ?? "");
   const [session, setSession] = useState(0);
   const [authOpen, setAuthOpen] = useState(false);
@@ -1017,7 +919,9 @@ export function AskFelizPage() {
         ))}
         <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-b from-transparent to-neutral-900" />
       </div>
-      <Header />
+      <div className="max-sm:[&_header_a[href='/']_img]:max-w-[calc(100vw-288px)] max-[375px]:[&_header_button]:p-1.5 max-[375px]:[&_header_a[href='/']_img]:max-w-[calc(100vw-262px)]">
+        <Header />
+      </div>
       <ProAuthModal open={authOpen} onOpenChange={setAuthOpen} proModelName={pendingProLabel} />
       {phase === "landing" ? (
         <>
@@ -1025,7 +929,9 @@ export function AskFelizPage() {
             model={model}
             setModel={setModel}
             onRequireAuth={handleRequireAuth}
-            onStart={(text) => {
+            onStart={(text, plan = false, topic) => {
+              setFirstTopic(topic);
+              setFirstPlan(plan);
               setFirstMessage(text);
               setSession((s) => s + 1);
               setPhase("chat");
@@ -1039,6 +945,8 @@ export function AskFelizPage() {
             key={session}
             initialModel={model}
             initialMessage={firstMessage}
+            initialPlan={firstPlan}
+            initialTopic={firstTopic}
             onBack={() => setPhase("landing")}
             onRequireAuth={handleRequireAuth}
           />

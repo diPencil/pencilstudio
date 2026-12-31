@@ -101,15 +101,15 @@
   --text-sm: 0.875rem;
   --text-base: 1rem;
   --text-lg: 1.125rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 1.875rem;
-  --text-4xl: 2.25rem;
-  --text-5xl: 3rem;
-  --text-6xl: 3.75rem;
-  --text-7xl: 4.5rem;
-  --text-8xl: 6rem;
-  --text-9xl: 8rem;
+  --text-xl: var(--rtl-font-size-xl, 1.25rem);
+  --text-2xl: var(--rtl-font-size-2xl, 1.5rem);
+  --text-3xl: var(--rtl-font-size-3xl, 1.875rem);
+  --text-4xl: var(--rtl-font-size-4xl, 2.25rem);
+  --text-5xl: var(--rtl-font-size-5xl, 3rem);
+  --text-6xl: var(--rtl-font-size-6xl, 3.75rem);
+  --text-7xl: var(--rtl-font-size-7xl, 4.5rem);
+  --text-8xl: var(--rtl-font-size-8xl, 6rem);
+  --text-9xl: var(--rtl-font-size-9xl, 8rem);
 
   /* Shadcn color mappings */
   --color-background: var(--background);
@@ -153,6 +153,31 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
+  }
+
+  html[dir="rtl"] {
+    --rtl-font-size-xl: 1.125rem;
+    --rtl-font-size-2xl: 1.25rem;
+    --rtl-font-size-3xl: 1.625rem;
+    --rtl-font-size-4xl: 2rem;
+    --rtl-font-size-5xl: 2.5rem;
+    --rtl-font-size-6xl: 3rem;
+    --rtl-font-size-7xl: 3.5rem;
+    --rtl-font-size-8xl: 4rem;
+    --rtl-font-size-9xl: 4.5rem;
+  }
+
+  /* English section headings use the same reduced scale as Arabic. */
+  html[dir="ltr"] h2 {
+    --rtl-font-size-xl: 1.125rem;
+    --rtl-font-size-2xl: 1.25rem;
+    --rtl-font-size-3xl: 1.625rem;
+    --rtl-font-size-4xl: 2rem;
+    --rtl-font-size-5xl: 2.5rem;
+    --rtl-font-size-6xl: 3rem;
+    --rtl-font-size-7xl: 3.5rem;
+    --rtl-font-size-8xl: 4rem;
+    --rtl-font-size-9xl: 4.5rem;
   }
 
   body {

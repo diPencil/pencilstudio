@@ -84,6 +84,8 @@ export function SectorsPage() {
 
       <EditorialPageHero
         isRtl={isRtl}
+        titleClassName="sm:text-[2.75rem] md:text-[3.25rem] lg:text-6xl"
+        compactCards
         cards={[
           { label: isRtl ? "ديزاين" : "DESIGN", index: "01", src: "/sectors/design.mp4" },
           { label: isRtl ? "برمجة" : "DEVELOPMENT", index: "02", src: "/sectors/development.mp4" },

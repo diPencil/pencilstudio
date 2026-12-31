@@ -1,0 +1,589 @@
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    #031435,
+    #092d90 26%,
+    #1649da 49%,
+    #2057ff 64%,
+    #75b0ff 79%,
+    #d7eeff 94%,
+    #f2f8ff
+  );
+}
+
+.copy {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 116px 40px 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+
+.title {
+  margin: 0;
+  max-width: 960px;
+  font-family: inherit;
+  font-size: clamp(48px, 5vw, 72px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.titleLine {
+  display: block;
+}
+
+[data-dir="rtl"] .title {
+  font-size: clamp(38px, 4.5vw, 62px);
+  line-height: 1.28;
+  letter-spacing: 0;
+}
+
+.lede {
+  max-width: 600px;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #ffffffe0;
+  text-wrap: balance;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.buttons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 99px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  transition: background 0.2s;
+  color: #082a7b;
+}
+
+.buttons .primary {
+  background: #fff;
+}
+
+.buttons .primary:hover {
+  background: #e2eeff;
+}
+
+.buttons .secondary {
+  color: #fff;
+  font-weight: 500;
+  background: #073ba552;
+  box-shadow: inset 0 0 0 1px #fff6;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.buttons .secondary:hover {
+  background: #08339580;
+}
+
+.art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 280px;
+  pointer-events: none;
+}
+
+.spark {
+  position: absolute;
+  bottom: 124px;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px #2057ff33,
+    0 0 8px #2057ff8c;
+  animation: feliz-rise 5.6s steps(14) infinite;
+}
+
+@keyframes feliz-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  20% {
+    opacity: 0.95;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-48px);
+  }
+}
+
+.mascot {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  width: 128px;
+  height: 128px;
+  transform: translateX(-50%);
+  pointer-events: auto;
+}
+
+.mascotBody {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 100%;
+  animation: feliz-tilt 11s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+
+.mascotWobble {
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: feliz-wobble 7.5s ease-in-out infinite;
+}
+
+.mascotWobble > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.mascot:hover .mascotWobble > svg {
+  transform: translateY(-14%) scale(1.04);
+}
+
+@keyframes feliz-wobble {
+  0%,
+  to {
+    transform: rotate(-1.5deg);
+  }
+  50% {
+    transform: rotate(1.5deg);
+  }
+}
+
+@keyframes feliz-tilt {
+  0%,
+  8% {
+    transform: none;
+  }
+  13%,
+  20% {
+    transform: translateY(-6px) rotate(-3deg);
+  }
+  32%,
+  38% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+  44%,
+  52% {
+    transform: rotate(-2deg);
+  }
+  58%,
+  66% {
+    transform: rotate(2deg);
+  }
+  72%,
+  to {
+    transform: none;
+  }
+}
+
+/* ---------- Mascot hover card (reference `.invent-tooltip`) ---------- */
+
+.mascotHit {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 40%;
+}
+
+.mascotHit:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Hovering a hero button makes the mascot hop, as in the reference. */
+.hero:has(.buttons a:hover) .mascotBody {
+  animation: none;
+  transform: translateY(-8px);
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.tooltip {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  left: 50%;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  transform: translate(-50%, 6px) scale(0.97);
+  transform-origin: center bottom;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 0.18s,
+    transform 0.18s,
+    visibility 0.18s;
+}
+
+/* Invisible bridge so the card stays open while the pointer travels to it. */
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: 16px;
+}
+
+.mascot[data-dismissed="false"]:is(:hover, :focus-within) .tooltip {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%) scale(1);
+}
+
+.tooltip > a {
+  display: block;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  color: #061637;
+  text-align: start;
+  box-shadow:
+    0 24px 48px -16px #0426678c,
+    inset 0 0 0 1px #0616370f;
+}
+
+.tipArt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px 12px 20px;
+  background: linear-gradient(#f4f9ff, #e2eeff);
+}
+
+.processChip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 8px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px -12px #2057ff73;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.docTile {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #edf5ff;
+  color: #2057ff;
+}
+
+.wire {
+  width: 1.5px;
+  height: 11px;
+  background: #a7c6ff;
+}
+
+.miniInvent {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.faces {
+  display: flex;
+}
+
+.faces img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.faces img + img {
+  margin-left: -3px;
+}
+
+.tested {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #12a150;
+}
+
+.tested svg {
+  box-sizing: content-box;
+  width: 6px;
+  height: 6px;
+  padding: 2px;
+  border-radius: 50%;
+  background: #12a150;
+  color: #fff;
+}
+
+.tipCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px 18px 16px;
+}
+
+.tipCopy b {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.tipCopy p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #06163799;
+}
+
+.tipCopy > span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 3px;
+  color: #2057ff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tipCopy > span svg {
+  transition: transform 0.2s;
+}
+
+.tooltip a:hover .tipCopy > span svg {
+  transform: translate(2px);
+}
+
+[data-dir="rtl"] .tooltip > a {
+  text-align: right;
+}
+
+[data-dir="rtl"] .tipCopy b {
+  letter-spacing: 0;
+}
+
+[data-dir="rtl"] .faces img + img {
+  margin-left: 0;
+  margin-right: -3px;
+}
+
+[data-dir="rtl"] .tested {
+  margin-left: 0;
+  margin-inline-start: 2px;
+}
+
+@media (max-width: 767px) {
+  .copy {
+    padding: 116px 20px 196px;
+    gap: 18px;
+  }
+  .title {
+    font-size: clamp(28px, 8.8vw, 48px);
+    line-height: 1.04;
+  }
+  [data-dir="rtl"] .title {
+    font-size: clamp(26px, 8vw, 44px);
+  }
+  .lede {
+    font-size: 17px;
+  }
+  .buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 767px) and (max-height: 640px) {
+  .copy {
+    padding-block: 76px 184px;
+    gap: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero *,
+  .hero *::before,
+  .hero *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .spark {
+    display: none;
+  }
+}
+
+.gaze {
+  animation: feliz-gaze 11s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+.blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: feliz-blink 4.2s ease-in-out infinite;
+}
+.joy {
+  opacity: 0;
+  animation: feliz-joy 11s ease infinite;
+}
+.openEyes {
+  animation: feliz-open 11s ease infinite;
+}
+@keyframes feliz-gaze {
+  0%,
+  8%,
+  72%,
+  100% {
+    transform: translate(0);
+  }
+  13%,
+  20% {
+    transform: translate(-4.5px, -6px);
+  }
+  32%,
+  38% {
+    transform: translate(4.5px, -6px);
+  }
+  44%,
+  52% {
+    transform: translate(-3px, -4px);
+  }
+  58%,
+  66% {
+    transform: translate(3.5px, -4px);
+  }
+}
+@keyframes feliz-blink {
+  0%,
+  91%,
+  100% {
+    transform: scaleY(1);
+  }
+  94.5% {
+    transform: scaleY(0.12);
+  }
+}
+@keyframes feliz-joy {
+  0%,
+  76%,
+  92%,
+  100% {
+    opacity: 0;
+  }
+  78%,
+  90% {
+    opacity: 1;
+  }
+}
+@keyframes feliz-open {
+  0%,
+  76%,
+  92%,
+  100% {
+    opacity: 1;
+  }
+  78%,
+  90% {
+    opacity: 0;
+  }
+}
+@keyframes feliz-greet {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  6%,
+  90% {
+    opacity: 1;
+  }
+}
+@keyframes feliz-eyes {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  6%,
+  90% {
+    opacity: 0;
+  }
+}
+.mascot:is(:hover, :focus-within) :is(.gaze, .mascotBody),
+.hero:has(.buttons a:is(:hover, :focus-visible)) .gaze {
+  animation: none;
+  transition: transform 0.35s;
+}
+.mascot:hover .joy {
+  animation: feliz-greet 2.6s ease both;
+}
+.mascot:hover .openEyes {
+  animation: feliz-eyes 2.6s ease both;
+}
+.mascot:focus-within .joy {
+  animation: none;
+  opacity: 1;
+}
+.mascot:focus-within .openEyes {
+  animation: none;
+  opacity: 0;
+}
+.hero:has(.primary:is(:hover, :focus-visible)) .gaze,
+.hero[data-dir="rtl"]:has(.secondary:is(:hover, :focus-visible)) .gaze {
+  transform: translate(-3px, -4px);
+}
+.hero:has(.secondary:is(:hover, :focus-visible)) .gaze,
+.hero[data-dir="rtl"]:has(.primary:is(:hover, :focus-visible)) .gaze {
+  transform: translate(3.5px, -4px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero .mascot :is(.mascotBody, .mascotWobble > svg, .gaze) {
+    transform: none !important;
+  }
+}

@@ -1,0 +1,23 @@
+/work 307 /?workPreview=%2Fwork
+/works 307 /?workPreview=%2Fworks
+/work/corporate-identity 307 /?workPreview=%2Fwork%2Fcorporate-identity
+/work/corporate-identity/24etb 307 /?workPreview=%2Fwork%2Fcorporate-identity%2F24etb
+internal work link stayed on page
+timer closed automatically with simulated 61 seconds
+three digits held
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+locator.waitFor: Timeout 50000ms exceeded.
+Call log:
+  - waiting for locator('#work-error:not(:empty)') to be visible
+
+    at D:\Development\pencil\dipencilcom\pencilstudio\docs\tasks\work-preview\evidence\check.cjs:31:45 {
+  log: [
+    "  - waiting for locator('#work-error:not(:empty)') to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.13.0

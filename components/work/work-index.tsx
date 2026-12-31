@@ -77,7 +77,7 @@ export function WorkIndex() {
         <div className="container-custom text-center">
           <Reveal>
             <span className="inline-block rounded-full border border-neutral-200 bg-neutral-100 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-neutral-800 mb-4">
-              {isRtl ? "أعمال بينسل" : "Pencil work"}
+              {isRtl ? "أعمال بنسل" : "Pencil work"}
             </span>
             <h1 className={cn("mx-auto max-w-3xl text-4xl lg:text-6xl", isRtl ? "font-normal tracking-normal" : "font-bold leading-tight")}>
               {isRtl ? (

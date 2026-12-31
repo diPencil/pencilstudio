@@ -28,7 +28,7 @@ export const HELP_PROJECT_STORIES = [
     titleEn: "The operating foundation behind the public-facing product.",
     titleAr: "أساس التشغيل خلف المنتج الذي يراه الجمهور.",
     bodyEn: "Hosting, domains, deployment and ownership need to be planned alongside the interface. This view of Pencil Cloud & Hosting introduces the services that keep the work accessible after launch.",
-    bodyAr: "نخطط للاستضافة والنطاقات والنشر والملكية بالتوازي مع الواجهة. تعرض هذه اللقطة من صفحة السحابة والاستضافة لدى بينسل الخدمات التي تحافظ على إتاحة العمل بعد الإطلاق.",
+    bodyAr: "نخطط للاستضافة والنطاقات والنشر والملكية بالتوازي مع الواجهة. تعرض هذه اللقطة من صفحة السحابة والاستضافة لدى بنسل الخدمات التي تحافظ على إتاحة العمل بعد الإطلاق.",
     labelsEn: ["Hosting", "Domains", "Deployment", "Continuity"],
     labelsAr: ["الاستضافة", "النطاقات", "النشر", "الاستمرارية"],
   },

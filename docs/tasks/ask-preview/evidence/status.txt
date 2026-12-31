@@ -1,0 +1,8 @@
+ M app/askfeliz/page.tsx
+ M app/sitemap.ts
+ M app/work/[slug]/[project]/page.tsx
+ M app/work/[slug]/page.tsx
+ M app/work/page.tsx
+?? app/work/actions.ts
+?? app/work/work-gate.tsx
+?? lib/portfolio/work-access.ts

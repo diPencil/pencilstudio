@@ -357,7 +357,7 @@ const testimonialsData: LocaleTestimonial[] = [
       initials: "RW",
     },
     ar: {
-      text: "حسنت بينسل ستوديو هيكلة طلبات الخدمة وجعلت المتابعة أقل اعتمادًا على العمل اليدوي.",
+      text: "حسنت بنسل ستوديو هيكلة طلبات الخدمة وجعلت المتابعة أقل اعتمادًا على العمل اليدوي.",
       name: "رامي و.",
       role: "مؤسس منصة خدمات",
       sector: "أنظمة العمل",
@@ -1553,7 +1553,7 @@ export function TestimonialsSection() {
                     </div>
                     <p className="text-xs text-neutral-500 mt-1 font-medium">
                       {locale === "ar"
-                        ? "تقييمات بينسل ستوديو • كن أول من يكتب تقييماً على dipencil.com"
+                        ? "تقييمات بنسل ستوديو • كن أول من يكتب تقييماً على dipencil.com"
                         : "Pencil Studio Reviews • Be the first to review dipencil.com"}
                     </p>
                   </div>

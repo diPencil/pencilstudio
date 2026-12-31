@@ -1,0 +1,41 @@
+Hero headline sizing — measured in the running homepage.
+
+Page: http://127.0.0.1:3003/  (browser viewport 1000px wide, so the `md:` step applies)
+
+Before
+  h1            67.2px / 67.2px line, box 930 x 134
+  italic line   49.728px  (0.74em of the h1)
+  description   20px / 32.5px line
+
+After
+  h1            56px / 56px line, box 930 x 112
+  italic line   41.44px   (0.74em of the h1 -> scales with it automatically)
+  description   18px / 29.25px line
+
+Class change in components/home/hero-section.tsx (English branch only):
+
+  h1          text-[3.1rem] md:text-[4.2rem] lg:text-[5.3rem] xl:text-[6.4rem]
+           -> text-[2.6rem] md:text-[3.5rem] lg:text-[4.4rem] xl:text-[5.3rem]
+
+  description text-lg md:text-xl -> text-base md:text-lg
+
+Resolved sizes per breakpoint (rem -> px at 16px root):
+
+              before                          after
+  base        49.6px                          41.6px
+  md  (>=768) 67.2px                          56.0px
+  lg  (>=1024) 84.8px                         70.4px
+  xl  (>=1280) 102.4px                        84.8px
+
+Only the md step was measured (the session cannot resize the browser viewport); the
+other rows are the class values converted to px.
+
+Arabic branch: still `text-4xl md:text-5xl lg:text-6xl xl:text-7xl` for the h1 and
+`text-base md:text-lg` for the description — the edit touched only the `else` branch of
+the locale ternary, so Arabic sizes are unchanged by construction. The `?lang=ar` query
+parameter does not switch the homepage locale in this build (the language context keeps
+its own state), so Arabic was not re-measured at runtime.
+
+Console: no errors. The only console output on the page is the pre-existing Next.js
+warning about `images.qualities` for the brand logos (`quality 60`), which is unrelated
+to this change and present before it.

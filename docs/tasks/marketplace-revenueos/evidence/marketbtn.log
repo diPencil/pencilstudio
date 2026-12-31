@@ -1,0 +1,81 @@
+1536 en 1.25 [
+  1536,
+  [ '/marketplace', 188, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/marketplace', 173, 44, 'rgb(255, 255, 255)', 2 ],
+  [
+    '/marketplace/enterprise-bms-cockpit',
+    179,
+    44,
+    'rgb(32, 87, 255)',
+    2
+  ],
+  [ '/services/brand-identity', 180, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 173, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 173, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/201099905204', 159, 44, 'rgb(255, 255, 255)', 2 ]
+]
+delivery anchor http://127.0.0.1:3003/marketplace?lang=en#delivery 104.203125
+390 ar 1 [
+  390,
+  [ '/marketplace', 195, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/marketplace', 171, 44, 'rgb(255, 255, 255)', 2 ],
+  [
+    '/marketplace/enterprise-bms-cockpit',
+    197,
+    44,
+    'rgb(32, 87, 255)',
+    2
+  ],
+  [ '/services/brand-identity', 190, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 184, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 184, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/201099905204', 179, 44, 'rgb(255, 255, 255)', 2 ]
+]
+320 en 1 [
+  320,
+  [ '/marketplace', 188, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/marketplace', 173, 44, 'rgb(255, 255, 255)', 2 ],
+  [
+    '/marketplace/enterprise-bms-cockpit',
+    179,
+    44,
+    'rgb(32, 87, 255)',
+    2
+  ],
+  [ '/services/brand-identity', 180, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 173, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 173, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/201099905204', 159, 44, 'rgb(255, 255, 255)', 2 ]
+]
+1440 ar 1 [
+  1440,
+  [ '/marketplace', 195, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/marketplace', 171, 44, 'rgb(255, 255, 255)', 2 ],
+  [
+    '/marketplace/enterprise-bms-cockpit',
+    197,
+    44,
+    'rgb(32, 87, 255)',
+    2
+  ],
+  [ '/services/brand-identity', 190, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 184, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 184, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/201099905204', 179, 44, 'rgb(255, 255, 255)', 2 ]
+]
+960 en 1 [
+  960,
+  [ '/marketplace', 188, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/marketplace', 173, 44, 'rgb(255, 255, 255)', 2 ],
+  [
+    '/marketplace/enterprise-bms-cockpit',
+    179,
+    44,
+    'rgb(32, 87, 255)',
+    2
+  ],
+  [ '/services/brand-identity', 180, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 173, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/contact', 173, 44, 'rgb(32, 87, 255)', 2 ],
+  [ '/201099905204', 159, 44, 'rgb(255, 255, 255)', 2 ]
+]

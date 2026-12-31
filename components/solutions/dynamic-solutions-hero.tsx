@@ -148,7 +148,7 @@ export function DynamicSolutionsHero() {
             <span>{isRtl ? "منظومات الأعمال الرقمية للمؤسسات" : "Full-Stack Enterprise Solutions"}</span>
             <span className="text-neutral-300">|</span>
             <span className="font-semibold text-neutral-500">
-              {isRtl ? "تسليم مفتاح معتمد · بينسل ستوديو" : "Turnkey Partner · Pencil Studio"}
+              {isRtl ? "تسليم مفتاح معتمد · بنسل ستوديو" : "Turnkey Partner · Pencil Studio"}
             </span>
           </motion.div>
 
@@ -157,7 +157,10 @@ export function DynamicSolutionsHero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
-            className="mt-6 text-4xl font-black tracking-tight text-neutral-900 sm:text-6xl lg:text-[68px] lg:leading-[1.08]"
+            className={cn(
+              "mt-6 font-black tracking-tight text-neutral-900 lg:leading-[1.08]",
+              isRtl ? "text-3xl sm:text-4xl lg:text-6xl" : "text-4xl sm:text-6xl lg:text-[68px]"
+            )}
           >
             {isRtl ? (
               <>
@@ -207,7 +210,7 @@ export function DynamicSolutionsHero() {
             className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-neutral-600 sm:text-lg"
           >
             {isRtl
-              ? "مش مجرد خدمات متفرقة بتطلبها بالقطعة وتتشتت بين خمس أطراف. بينسل بتبنيلك ماكينة أعمال رقمية متكاملة تضمن هيبة البراند، استقرار البرمجة، سرعة المبيعات، وأتمتة العمليات اليومية مع ذكاء فيليز المؤسسي الذي يربط المنظومة كلها."
+              ? "مش مجرد خدمات متفرقة بتطلبها بالقطعة وتتشتت بين خمس أطراف. بنسل بتبنيلك ماكينة أعمال رقمية متكاملة تضمن هيبة البراند، استقرار البرمجة، سرعة المبيعات، وأتمتة العمليات اليومية مع ذكاء فيليز المؤسسي الذي يربط المنظومة كلها."
               : "Not fragmented services scattered across five different freelancers. We engineer turnkey digital engines: brand authority, custom Next.js software, operational automation, and SuperFeliz enterprise AI."}
           </motion.p>
 

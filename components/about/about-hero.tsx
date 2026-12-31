@@ -55,10 +55,10 @@ export function AboutHero({ isRtl }: AboutHeroProps) {
       <div className="container-custom relative z-10 mx-auto px-4 sm:px-6 w-full max-w-5xl flex-1 flex flex-col justify-center my-auto py-2">
         
         {/* The 3 Showcase Letter Cards with /about Videos (identity, systems, scale) */}
-        <div className="grid grid-cols-3 gap-3 sm:gap-5 md:gap-6 max-w-2xl mx-auto w-full mb-6 sm:mb-8">
+        <div className="grid grid-cols-3 gap-3 sm:gap-4 md:gap-4 max-w-lg mx-auto w-full mb-6 sm:mb-6">
           
           {/* Card 1: 'P' - identity.mp4 */}
-          <div className="group relative aspect-[0.92] sm:aspect-square overflow-hidden rounded-2xl sm:rounded-3xl border border-neutral-900 bg-neutral-950 shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:border-blue-500 hover:shadow-blue-500/25">
+          <div className="group relative aspect-[0.92] sm:aspect-square overflow-hidden rounded-xl sm:rounded-2xl border border-neutral-700 bg-neutral-950 transition-all duration-500 hover:scale-[1.03] hover:border-blue-500">
             <video
               src="/about/identity.mp4"
               autoPlay
@@ -68,19 +68,10 @@ export function AboutHero({ isRtl }: AboutHeroProps) {
               preload="auto"
               className="h-full w-full object-cover brightness-95 contrast-105 saturate-[1.1] transition-transform duration-700 group-hover:scale-110"
             />
-            {/* Subtle Gradient overlay */}
-            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
-            
-
-            {/* Corner Badge with Video Name */}
-            <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 right-3 sm:right-4 flex justify-between items-end text-[10px] sm:text-xs font-mono font-bold tracking-wider text-white">
-              <span className="uppercase tracking-widest">{isRtl ? "الهوية" : "IDENTITY"}</span>
-              <span className="text-[#3b82f6] font-bold">01</span>
-            </div>
           </div>
 
           {/* Card 2: 'C' - systems.mp4 */}
-          <div className="group relative aspect-[0.92] sm:aspect-square overflow-hidden rounded-2xl sm:rounded-3xl border border-neutral-900 bg-neutral-950 shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:border-blue-500 hover:shadow-blue-500/25">
+          <div className="group relative aspect-[0.92] sm:aspect-square overflow-hidden rounded-xl sm:rounded-2xl border border-neutral-700 bg-neutral-950 transition-all duration-500 hover:scale-[1.03] hover:border-blue-500">
             <video
               src="/about/systems.mp4"
               autoPlay
@@ -90,18 +81,10 @@ export function AboutHero({ isRtl }: AboutHeroProps) {
               preload="auto"
               className="h-full w-full object-cover brightness-95 contrast-105 saturate-[1.1] transition-transform duration-700 group-hover:scale-110"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
-
-
-            {/* Corner Badge with Video Name */}
-            <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 right-3 sm:right-4 flex justify-between items-end text-[10px] sm:text-xs font-mono font-bold tracking-wider text-white">
-              <span className="uppercase tracking-widest">{isRtl ? "الأنظمة" : "SYSTEMS"}</span>
-              <span className="text-[#3b82f6] font-bold">02</span>
-            </div>
           </div>
 
           {/* Card 3: 'L' - scale.mp4 */}
-          <div className="group relative aspect-[0.92] sm:aspect-square overflow-hidden rounded-2xl sm:rounded-3xl border border-neutral-900 bg-neutral-950 shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:border-blue-500 hover:shadow-blue-500/25">
+          <div className="group relative aspect-[0.92] sm:aspect-square overflow-hidden rounded-xl sm:rounded-2xl border border-neutral-700 bg-neutral-950 transition-all duration-500 hover:scale-[1.03] hover:border-blue-500">
             <video
               src="/about/scale.mp4"
               autoPlay
@@ -111,14 +94,6 @@ export function AboutHero({ isRtl }: AboutHeroProps) {
               preload="auto"
               className="h-full w-full object-cover brightness-95 contrast-105 saturate-[1.1] transition-transform duration-700 group-hover:scale-110"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-black/25" />
-
-
-            {/* Corner Badge with Video Name */}
-            <div className="absolute bottom-3 left-3 sm:bottom-4 sm:left-4 right-3 sm:right-4 flex justify-between items-end text-[10px] sm:text-xs font-mono font-bold tracking-wider text-white">
-              <span className="uppercase tracking-widest">{isRtl ? "التوسع" : "SCALE"}</span>
-              <span className="text-[#3b82f6] font-bold">03</span>
-            </div>
           </div>
 
         </div>
@@ -126,7 +101,13 @@ export function AboutHero({ isRtl }: AboutHeroProps) {
         {/* 4. Massive Punchy Headline (High-Contrast Black & Electric Blue) */}
         <div className="text-center space-y-4 max-w-4xl mx-auto">
           
-          <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-black uppercase tracking-tight leading-[0.98] text-neutral-950">
+          <h1
+            className={`font-black uppercase tracking-tight leading-[0.98] text-neutral-950 ${
+              isRtl
+                ? "text-4xl sm:text-5xl md:text-6xl lg:text-7xl"
+                : "text-4xl sm:text-[2.75rem] md:text-[3.25rem] lg:text-6xl"
+            }`}
+          >
             {isRtl ? (
               <>
                 <span className="text-[#2057ff]">

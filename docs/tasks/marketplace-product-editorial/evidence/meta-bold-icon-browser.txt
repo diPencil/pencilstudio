@@ -1,0 +1,40 @@
+Browser verification for the product meta row (sales bold + document icon).
+
+Method: each product detail route opened in a fresh browser tab against the local dev
+server (http://127.0.0.1:3003), then the meta row was read from the DOM.
+
+English routes, meta row text and icon count per row:
+
+superfeliz-suite            -> "12 sales Well Documented"  (3 svg)
+omnichannel-commerce        -> "9 sales Well Documented"   (3 svg)
+enterprise-bms-cockpit      -> "3 sales Well Documented"   (3 svg)
+real-estate-showcase        -> "7 sales Well Documented"   (3 svg)
+restaurant-pos-dispatch     -> "6 sales Well Documented"   (3 svg)
+clinic-patient-flow         -> "5 sales Well Documented"   (3 svg)
+tourism-itinerary-platform  -> "8 sales Well Documented"   (3 svg)
+mobile-saas-framework       -> "11 sales Well Documented"  (3 svg)
+edtech-lms-academy          -> "4 sales Well Documented"   (3 svg)
+crm-workflow-automation     -> "10 sales Well Documented"  (3 svg)
+
+Console errors on these ten loads: 0.
+
+Computed styles on /marketplace/edtech-lms-academy:
+
+bText            = "4 sales"          (the number and the word share one <b>)
+bWeight          = 700
+metaText         = "4 sales Well Documented"
+salesSvgCount    = 1                  (ShoppingBag, outline, #171717)
+strongSvgCount   = 2                  (FileCheck2 leading icon + CheckCircle2 badge)
+leadIconFill     = none
+leadIconStroke   = rgb(23, 23, 23)
+badgeFill        = rgb(32, 87, 255)   (blue badge unchanged)
+
+Arabic route /marketplace/edtech-lms-academy?lang=ar:
+
+html dir         = rtl
+html lang        = ar
+metaText         = "4 مبيعات توثيق شامل"
+
+Note: screenshots could not be captured in this session (the browser pane reported
+"needs a visible tab"); the values above were read directly from the rendered DOM and
+computed styles.

@@ -17,7 +17,7 @@ const ecosystem = [
     id: "pencil",
     icon: Boxes,
     en: "Pencil",
-    ar: "Pencil",
+    ar: "بنسل",
     roleEn: "The wider company and ecosystem",
     roleAr: "الشركة والمنظومة الأوسع",
     bodyEn: "The point of view connecting strategy, creative work, digital products, technology, AI and the operating relationships around them.",
@@ -28,7 +28,7 @@ const ecosystem = [
     id: "studio",
     icon: PencilRuler,
     en: "Pencil Studio",
-    ar: "Pencil Studio",
+    ar: "ستوديو بنسل",
     roleEn: "The multidisciplinary making practice",
     roleAr: "ممارسة التنفيذ متعددة التخصصات",
     bodyEn: "The people who frame, write, direct, design, build, release and continue the work across brand, product and business systems.",
@@ -43,7 +43,7 @@ const ecosystem = [
     roleEn: "The complete AI in the Feliz family",
     roleAr: "الذكاء الشامل في عائلة فيليز",
     bodyEn: "Pencil's all-domain AI layer: built to understand a complete mission, connect business, technology and creation, then lead the journey between them.",
-    bodyAr: "طبقة الذكاء الاصطناعي الشاملة لدى بينسل؛ تفهم المهمة كاملة، وتربط العمل والتقنية والإبداع، ثم تقود الرحلة بينها.",
+    bodyAr: "طبقة الذكاء الاصطناعي الشاملة لدى بنسل؛ تفهم المهمة كاملة، وتربط العمل والتقنية والإبداع، ثم تقود الرحلة بينها.",
     color: "#2057ff",
   },
   {
@@ -115,7 +115,7 @@ export function ProjectStorySlider() {
           <motion.div key={story.id} initial={{ opacity: 0, scale: 1.03 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: reduce ? 0 : 0.55 }} className="absolute inset-0">
             <Image src={story.image} alt="" fill className="object-cover" sizes="(max-width:1024px) 100vw, 68vw" priority={index === 0} />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-            <p className="absolute bottom-6 start-6 rounded-full bg-white px-3 py-1 text-[11px] font-bold text-neutral-900">{rtl ? "تصميم وإنتاج من منظومة بينسل" : "Design and production from the Pencil ecosystem"}</p>
+            <p className="absolute bottom-6 start-6 rounded-full bg-white px-3 py-1 text-[11px] font-bold text-neutral-900">{rtl ? "تصميم وإنتاج من منظومة بنسل" : "Design and production from the Pencil ecosystem"}</p>
           </motion.div>
         </AnimatePresence>
       </div>

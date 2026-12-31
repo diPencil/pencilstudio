@@ -4,7 +4,7 @@ import { practiceQuestions } from "@/lib/help/faqs/pencil-faq-practice";
 export type PencilQuestion = { id: string; category: string; question: LocalText; answer: { en: string[]; ar: string[] } };
 export const FAQ_CHAPTERS = [
   { id: "all", en: "All questions", ar: "جميع الأسئلة" },
-  { id: "pencil", en: "Pencil, explained", ar: "التعرّف إلى بينسل" },
+  { id: "pencil", en: "Pencil, explained", ar: "التعرّف إلى بنسل" },
   { id: "creative", en: "Brand & creative", ar: "الهوية والإبداع" },
   { id: "digital", en: "Products & technology", ar: "المنتجات والتقنية" },
   { id: "ai", en: "SuperFeliz & AI", ar: "سوبر فيليز والذكاء الاصطناعي" },
@@ -15,15 +15,15 @@ export const FAQ_CHAPTERS = [
 const introductionQuestions: PencilQuestion[] = [
   {
     id: "who", category: "pencil",
-    question: { en: "What is Pencil, beyond the studio name?", ar: "ما هي بينسل، بعيدًا عن اسم الاستوديو؟" },
+    question: { en: "What is Pencil, beyond the studio name?", ar: "ما هي بنسل، بعيدًا عن اسم الاستوديو؟" },
     answer: {
       en: [
         "Pencil is the wider company and ecosystem. Pencil Studio is its multidisciplinary making practice: the people who turn business questions into identities, websites, products, systems and creative work. SuperFeliz and the Feliz family are the AI side of that ecosystem, with their own defined roles.",
         "The distinction matters when a project crosses disciplines. A company may need a stronger identity, a clearer sales journey and an internal system at the same time. Those should not become three unrelated projects with three competing assumptions. Pencil connects the thinking; the studio makes it tangible; the relevant technology supports the work."
       ],
       ar: [
-        "بينسل هي الشركة والمنظومة الأوسع. أما بينسل ستوديو فهو ممارسة التنفيذ متعددة التخصصات؛ الفريق الذي يحوّل أسئلة الأعمال إلى هويات ومواقع ومنتجات وأنظمة وعمل إبداعي. ويمثل سوبر فيليز وعائلة فيليز الجانب الخاص بالذكاء الاصطناعي، بأدوار محددة لكل منتج.",
-        "يصبح هذا الفرق مهمًا عندما يعبر المشروع أكثر من تخصص. قد تحتاج المؤسسة إلى هوية أقوى ورحلة مبيعات أوضح ونظام داخلي في الوقت نفسه. لا ينبغي أن تتحول هذه الاحتياجات إلى ثلاثة مشروعات منفصلة بافتراضات متعارضة. تربط بينسل التفكير، ويجعله الاستوديو ملموسًا، وتخدمه التقنية المناسبة."
+        "بنسل هي الشركة والمنظومة الأوسع. أما بنسل ستوديو فهو ممارسة التنفيذ متعددة التخصصات؛ الفريق الذي يحوّل أسئلة الأعمال إلى هويات ومواقع ومنتجات وأنظمة وعمل إبداعي. ويمثل سوبر فيليز وعائلة فيليز الجانب الخاص بالذكاء الاصطناعي، بأدوار محددة لكل منتج.",
+        "يصبح هذا الفرق مهمًا عندما يعبر المشروع أكثر من تخصص. قد تحتاج المؤسسة إلى هوية أقوى ورحلة مبيعات أوضح ونظام داخلي في الوقت نفسه. لا ينبغي أن تتحول هذه الاحتياجات إلى ثلاثة مشروعات منفصلة بافتراضات متعارضة. تربط بنسل التفكير، ويجعله الاستوديو ملموسًا، وتخدمه التقنية المناسبة."
       ]
     }
   },
@@ -50,14 +50,14 @@ const introductionQuestions: PencilQuestion[] = [
         "Our brand archive includes DirectTrip, Taxidia Hotels, Core School, Aqarawii and Sphinx Academy. Those are useful starting points for a conversation about relevant work, not a licence to attach unverified outcomes to a logo. For a serious engagement, ask us to walk you through the work closest to your brief and the decisions behind it."
       ],
       ar: [
-        "بدأت بينسل في القاهرة عام 2014، ونعمل عبر مصر والشرق الأوسط والخليج وأوروبا. وتشمل الممارسة الهوية والمواقع والمنصات وتطبيقات الهاتف ومنتجات SaaS وأنظمة الأعمال والنمو وعمليات السحابة.",
+        "بدأت بنسل في القاهرة عام 2014، ونعمل عبر مصر والشرق الأوسط والخليج وأوروبا. وتشمل الممارسة الهوية والمواقع والمنصات وتطبيقات الهاتف ومنتجات SaaS وأنظمة الأعمال والنمو وعمليات السحابة.",
         "يتضمن أرشيف علاماتنا DirectTrip وTaxidia Hotels وCore School وAqarawii وSphinx Academy. هذه الأسماء مدخل مفيد لمناقشة العمل المناسب، وليست مبررًا لنسب نتائج غير موثقة إلى شعار. عند التفكير في تعاون جاد، اطلب استعراض العمل الأقرب إلى موجزك والقرارات التي صنعته."
       ]
     }
   },
   {
     id: "proof", category: "pencil",
-    question: { en: "What can we review before choosing Pencil?", ar: "ما الذي يمكننا مراجعته قبل اختيار بينسل؟" },
+    question: { en: "What can we review before choosing Pencil?", ar: "ما الذي يمكننا مراجعته قبل اختيار بنسل؟" },
     answer: {
       en: [
         "Start with work relevant to your needs. Ask what the brief required, what we delivered and why the team made those decisions. A logo alone cannot tell you how a project worked or what changed for the business.",
@@ -106,7 +106,7 @@ const introductionQuestions: PencilQuestion[] = [
         "The brief should separate the message from the production requirements: what the audience must understand, what they should do, which formats are needed, who supplies source material and who approves. That keeps a large creative rollout consistent without turning every adaptation into a new direction."
       ],
       ar: [
-        "تقع هذه الأعمال ضمن ممارسة بينسل الإبداعية وممارسة النمو: إخراج الحملات والأنظمة الجرافيكية ومحتوى التواصل وصفحات الهبوط والحركة وإبداع الأداء. الحملة المفيدة ليست مجلدًا من مقاسات منفصلة؛ بل يجب أن يحمل النص والتسلسل البصري ووجهة الزائر العرض نفسه.",
+        "تقع هذه الأعمال ضمن ممارسة بنسل الإبداعية وممارسة النمو: إخراج الحملات والأنظمة الجرافيكية ومحتوى التواصل وصفحات الهبوط والحركة وإبداع الأداء. الحملة المفيدة ليست مجلدًا من مقاسات منفصلة؛ بل يجب أن يحمل النص والتسلسل البصري ووجهة الزائر العرض نفسه.",
         "يفصل الموجز بين الرسالة ومتطلبات الإنتاج: ما الذي يجب أن يفهمه الجمهور، وما الإجراء المطلوب، وما الصيغ اللازمة، ومن يوفّر المواد، ومن يعتمدها. يحافظ ذلك على تماسك التنفيذ الواسع من دون تحويل كل تكييف إلى اتجاه جديد."
       ]
     }
@@ -135,7 +135,7 @@ const introductionQuestions: PencilQuestion[] = [
         "The public Ask Feliz experience is an introductory demo with prepared replies, not evidence that every connected workflow is already live. A professional use case should be discussed in terms of data, integrations, controls and the actual product scope."
       ],
       ar: [
-        "سوبر فيليز هو نموذج بينسل الشامل ضمن عائلة فيليز. تصفه بيانات المنتج الحالية بأنه الطبقة التي تفهم المهمة وتربط أجزاءها وتحدد نوع التفكير الذي يحتاجه كل جزء.",
+        "سوبر فيليز هو نموذج بنسل الشامل ضمن عائلة فيليز. تصفه بيانات المنتج الحالية بأنه الطبقة التي تفهم المهمة وتربط أجزاءها وتحدد نوع التفكير الذي يحتاجه كل جزء.",
         "للعائلة أدوار متخصصة: يعالج فيليز Oper التفكير التجاري مثل التخطيط والتسعير والأولويات، ويرسم فيليز Tech البنية التقنية ومسار التنفيذ، وينتج فيليز Gen مفاهيم وتدفقات ومحتوى ومخرجات أولية قابلة للاستخدام. ويجمع سوبر فيليز المهمة الأوسع. تحمل النماذج في البيانات الحالية وصف V1.0 Beta ومستويات مجانية وPRO.",
         "تجربة Ask فيليز العامة عرض تعريفي بإجابات معدة، وليست دليلًا على أن كل مسار متصل يعمل بالفعل. يجب مناقشة الاستخدام المهني وفق البيانات والتكاملات والضوابط والنطاق الحقيقي للمنتج."
       ]
@@ -150,7 +150,7 @@ const introductionQuestions: PencilQuestion[] = [
         "Before recommending an AI feature, we need to understand the available data, the user, the acceptable failure and the human decision point. A deterministic automation may be the better answer for a strict approval rule. AI may be useful where information needs interpretation or generation. The choice should follow the work, not the label."
       ],
       ar: [
-        "المهمة المتكررة أو القرار المتكرر أو اختناق المعلومات بداية أفضل من طلب إضافة الذكاء الاصطناعي في كل مكان. تتضمن ممارسة الأنظمة لدى بينسل مسارات العمل والتكاملات، وتضيف منتجات فيليز التفكير التجاري والتقني والتوليدي.",
+        "المهمة المتكررة أو القرار المتكرر أو اختناق المعلومات بداية أفضل من طلب إضافة الذكاء الاصطناعي في كل مكان. تتضمن ممارسة الأنظمة لدى بنسل مسارات العمل والتكاملات، وتضيف منتجات فيليز التفكير التجاري والتقني والتوليدي.",
         "قبل اقتراح خاصية ذكية، نحتاج إلى فهم البيانات المتاحة والمستخدم والفشل المقبول ونقطة القرار البشري. قد تكون الأتمتة المحددة القواعد أفضل لاعتماد صارم، بينما يفيد الذكاء الاصطناعي عندما تحتاج المعلومات إلى تفسير أو توليد. يتبع الاختيار طبيعة العمل لا اسم التقنية."
       ]
     }

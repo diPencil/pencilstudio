@@ -10,7 +10,7 @@ export const practiceQuestions: PencilQuestion[] = [
         "We define the smallest useful product around a real journey, not a collection of screens. The administration side matters too: who manages users, content, billing and support? For mobile, publishing and store accounts are release dependencies. For SaaS, the service model and ongoing operations need to be planned alongside the interface."
       ],
       ar: [
-        "للمنتج علاقة مستمرة مع مستخدميه. تؤثر الحسابات والبدء والأدوار والاشتراكات والإشعارات والمهام المتكررة في تصميمه بقدر الانطباع الأول. تربط ممارسة الهاتف وSaaS لدى بينسل استراتيجية المنتج وبنية UX ونظام الواجهة والتطوير ودعم النشر.",
+        "للمنتج علاقة مستمرة مع مستخدميه. تؤثر الحسابات والبدء والأدوار والاشتراكات والإشعارات والمهام المتكررة في تصميمه بقدر الانطباع الأول. تربط ممارسة الهاتف وSaaS لدى بنسل استراتيجية المنتج وبنية UX ونظام الواجهة والتطوير ودعم النشر.",
         "نحدد أصغر منتج مفيد حول رحلة حقيقية لا مجموعة شاشات. ويهم الجانب الإداري أيضًا: من يدير المستخدمين والمحتوى والفوترة والدعم؟ في الهاتف، يعد النشر وحسابات المتاجر من متطلبات الإطلاق. وفي SaaS، يجب تخطيط نموذج الخدمة والتشغيل المستمر بجوار الواجهة."
       ]
     }
@@ -52,7 +52,7 @@ export const practiceQuestions: PencilQuestion[] = [
         "The design has to include permissions, history, exception handling and the reports people use to manage the operation. We also consider the transition: existing data, training and a sensible first scope. A smaller system the team can operate is often a better first release than an enormous one they cannot adopt."
       ],
       ar: [
-        "تشمل ممارسة أنظمة الأعمال لدى بينسل إدارة العملاء والحجز والتشغيل والمخزون ومسارات الموظفين والاعتمادات والتقارير والأتمتة. لكن استبدال الجدول ليس هدفًا بحد ذاته؛ نحتاج أولًا إلى فهم من يدخل المعلومات ومن يقرر وما الخطوة التالية وأين يضيع العمل.",
+        "تشمل ممارسة أنظمة الأعمال لدى بنسل إدارة العملاء والحجز والتشغيل والمخزون ومسارات الموظفين والاعتمادات والتقارير والأتمتة. لكن استبدال الجدول ليس هدفًا بحد ذاته؛ نحتاج أولًا إلى فهم من يدخل المعلومات ومن يقرر وما الخطوة التالية وأين يضيع العمل.",
         "يجب أن يشمل التصميم الصلاحيات والسجل ومعالجة الاستثناءات والتقارير التي تدير العملية. ونراجع الانتقال أيضًا: البيانات القائمة والتدريب ونطاقًا أوليًا مناسبًا. يكون النظام الأصغر الذي يستطيع الفريق تشغيله إطلاقًا أول أفضل من نظام ضخم يصعب تبنيه."
       ]
     }
@@ -94,7 +94,7 @@ export const practiceQuestions: PencilQuestion[] = [
         "A connection is not complete because one happy-path request succeeds. Ownership, authentication, duplicate events, failed requests, logs and recovery all matter. We define which system is the source of truth and who is responsible when an external provider changes or becomes unavailable."
       ],
       ar: [
-        "التكاملات جزء من ممارسة التطوير لدى بينسل. قد تشمل المدفوعات والخرائط والبريد والرسائل والتحليلات والمصادقة وأنظمة الأعمال القائمة. المهمة الأولى هي فهم واجهة المزود الفعلية والبيانات التي يجب أن تتحرك.",
+        "التكاملات جزء من ممارسة التطوير لدى بنسل. قد تشمل المدفوعات والخرائط والبريد والرسائل والتحليلات والمصادقة وأنظمة الأعمال القائمة. المهمة الأولى هي فهم واجهة المزود الفعلية والبيانات التي يجب أن تتحرك.",
         "لا يكتمل الربط بمجرد نجاح طلب واحد. تهم الملكية والمصادقة والأحداث المكررة والطلبات الفاشلة والسجلات والتعافي. نحدد النظام المرجعي للبيانات ومن يتحمل المسؤولية عندما يتغير مزود خارجي أو يصبح غير متاح."
       ]
     }
@@ -178,14 +178,14 @@ export const practiceQuestions: PencilQuestion[] = [
         "We distinguish a fault from a planned improvement or a new feature. They need different priorities and approvals. Support scope, service windows and response commitments belong in the agreement; this page does not make a blanket promise of unlimited changes or a guaranteed resolution time."
       ],
       ar: [
-        "قد تشمل ممارسة الدعم لدى بينسل الصيانة والاستضافة والمراقبة والتحسينات والعمل الإبداعي المتكرر وتشغيل المحتوى وتطوير المنتج. لذلك يجب أن يحدد الإطلاق ما سيستمر ومن يملكه ونموذج الخدمة الذي يدعمه.",
+        "قد تشمل ممارسة الدعم لدى بنسل الصيانة والاستضافة والمراقبة والتحسينات والعمل الإبداعي المتكرر وتشغيل المحتوى وتطوير المنتج. لذلك يجب أن يحدد الإطلاق ما سيستمر ومن يملكه ونموذج الخدمة الذي يدعمه.",
         "نفرق بين العطل والتحسين المخطط والخاصية الجديدة؛ لكل منها أولوية واعتمادات مختلفة. ينتمي نطاق الدعم ومواعيد الخدمة والتزامات الاستجابة إلى الاتفاق، ولا تقدم الصفحة وعدًا عامًا بتعديلات غير محدودة أو زمن حل مضمون."
       ]
     }
   },
   {
     id: "partnership", category: "continuity",
-    question: { en: "Can Pencil work as a long-term partner alongside our company team?", ar: "هل يمكن أن تعمل بينسل كشريك طويل الأمد بجوار فريق المؤسسة؟" },
+    question: { en: "Can Pencil work as a long-term partner alongside our company team?", ar: "هل يمكن أن تعمل بنسل كشريك طويل الأمد بجوار فريق المؤسسة؟" },
     answer: {
       en: [
         "Yes. The relationship can span ongoing product work, recurring creative production, growth, business systems and cloud operations. The existing enterprise direction describes that wider responsibility rather than a vendor relationship that ends at the first release.",
@@ -193,7 +193,7 @@ export const practiceQuestions: PencilQuestion[] = [
       ],
       ar: [
         "نعم. قد تمتد العلاقة عبر تطوير المنتجات والإنتاج الإبداعي المتكرر والنمو وأنظمة الأعمال وعمليات السحابة. يتناول اتجاه المؤسسات الموجود هذه المسؤولية الأوسع، لا علاقة مورد تنتهي عند الإصدار الأول.",
-        "يحتاج النموذج طويل الأمد إلى قائمة أولويات مشتركة وأصحاب قرار محددين وإيقاع مراجعة وحدود واضحة بين الصيانة والإنتاج الجديد. يحتفظ فريقكم الداخلي بسياقه وملكيته، وتضيف بينسل القدرة المتخصصة والاستمرارية بمسؤوليات محددة لا مفترضة."
+        "يحتاج النموذج طويل الأمد إلى قائمة أولويات مشتركة وأصحاب قرار محددين وإيقاع مراجعة وحدود واضحة بين الصيانة والإنتاج الجديد. يحتفظ فريقكم الداخلي بسياقه وملكيته، وتضيف بنسل القدرة المتخصصة والاستمرارية بمسؤوليات محددة لا مفترضة."
       ]
     }
   },

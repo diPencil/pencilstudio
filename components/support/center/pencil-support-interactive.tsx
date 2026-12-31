@@ -30,7 +30,7 @@ export function SupportServiceMap({ rtl }: { rtl: boolean }) {
   return (
     <div className="relative overflow-hidden rounded-3xl border border-neutral-200/80 bg-white shadow-sm transition-all duration-300 hover:border-[#2057ff]/40 hover:shadow-xl hover:shadow-neutral-900/5">
         <div className="grid lg:grid-cols-[.38fr_.62fr]">
-          <div role="tablist" aria-label={rtl ? "خدمات تدعمها بينسل" : "Services Pencil supports"} aria-orientation="vertical" className="border-b border-neutral-200/80 bg-neutral-50/50 lg:border-b-0 lg:border-e">
+          <div role="tablist" aria-label={rtl ? "خدمات تدعمها بنسل" : "Services Pencil supports"} aria-orientation="vertical" className="border-b border-neutral-200/80 bg-neutral-50/50 lg:border-b-0 lg:border-e">
             {SUPPORT_SERVICES.map((service, index) => {
               const GroupIcon = groups[service.group].icon;
               return (
@@ -106,14 +106,14 @@ export function SupportServiceMap({ rtl }: { rtl: boolean }) {
                     <span>
                       {item.video
                         ? rtl
-                          ? "إنتاج مرئي حقيقي من مشروعات وأنظمة استوديو بينسل"
+                          ? "إنتاج مرئي حقيقي من مشروعات وأنظمة استوديو بنسل"
                           : "Real production footage from Pencil Studio systems and projects"
                         : item.image.startsWith("/help-editorial")
                         ? rtl
-                          ? "واجهة فعلية من منظومة بينسل"
+                          ? "واجهة فعلية من منظومة بنسل"
                           : "Actual interface from the Pencil ecosystem"
                         : rtl
-                          ? "تكوين بصري للخدمة من مواد مشروع Pencil"
+                          ? "تكوين بصري للخدمة من مواد مشروع بنسل"
                           : "Service visual from Pencil project materials"}
                     </span>
                     {item.video && (
@@ -223,7 +223,7 @@ const scenes: {
     video: "/pencil-hero-section-website.mp4",
     title: { en: "The public-facing experience", ar: "التجربة التي يراها الجمهور" },
     line: { en: "A campaign lands on a website. The visual promise, the page content and the form need to agree. Creative support and technical support belong in the same conversation when the journey crosses both.", ar: "تنتهي رحلة الحملة عند الموقع. يجب أن ينسجم الوعد البصري مع محتوى الصفحة والنموذج. يجتمع الدعم الإبداعي والتقني في حوار واحد عندما تشمل الرحلة كليهما." },
-    caption: "بينسل ستوديو / Website",
+    caption: "بنسل ستوديو / Website",
     href: "/support/customer"
   },
   {
@@ -231,7 +231,7 @@ const scenes: {
     video: "/solutions/software.mp4",
     title: { en: "The next product decision", ar: "القرار التالي في المنتج" },
     line: { en: "A new feature is not only a development task. Review the flow, content, permissions and existing components before adding another screen. The next phase can use the foundations already built.", ar: "الوظيفة الجديدة ليست مهمة تطوير فقط. نراجع المسار والمحتوى والصلاحيات والمكونات الحالية قبل إضافة شاشة أخرى. تستطيع المرحلة التالية الاستفادة من الأسس المبنية." },
-    caption: "بينسل / Solutions interface",
+    caption: "بنسل / Solutions interface",
     href: "/support/technical"
   },
   {
@@ -239,7 +239,7 @@ const scenes: {
     video: "/cloud-hosting/panel.mp4",
     title: { en: "The release behind the screen", ar: "الإصدار خلف الشاشة" },
     line: { en: "Domains, environments and access can hold up a launch even when the interface is ready. Clarifying ownership and deployment requirements is operational work, not a last-minute extra.", ar: "قد تؤخر النطاقات والبيئات والصلاحيات الإطلاق رغم جاهزية الواجهة. توضيح الملكية ومتطلبات النشر عمل تشغيلي، وليس إضافة في اللحظة الأخيرة." },
-    caption: "بينسل / Cloud & Hosting interface",
+    caption: "بنسل / Cloud & Hosting interface",
     href: "/support/technical"
   },
   {
@@ -278,7 +278,7 @@ export function SupportContinuityReel({ rtl }: { rtl: boolean }) {
   const Prev = rtl ? ArrowRight : ArrowLeft;
   return (
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocusCapture={() => setPaused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget as Node)) setPaused(false); }}>
-      <div className="overflow-hidden" ref={ref} aria-roledescription="carousel" aria-label={rtl ? "استمرارية العمل داخل منظومة بينسل" : "Continuity across the Pencil ecosystem"}>
+      <div className="overflow-hidden" ref={ref} aria-roledescription="carousel" aria-label={rtl ? "استمرارية العمل داخل منظومة بنسل" : "Continuity across the Pencil ecosystem"}>
         <div className="flex touch-pan-y">
           {scenes.map((item, index) => (
             <article key={item.caption} className="min-w-0 flex-[0_0_100%] p-1" role="group" aria-roledescription="slide" aria-label={(index + 1) + " / 4"} aria-hidden={selected !== index} inert={selected !== index ? true : undefined}>
@@ -309,7 +309,7 @@ export function SupportContinuityReel({ rtl }: { rtl: boolean }) {
                       )}
                     </div>
                     <figcaption className="mt-3 flex items-center justify-between text-xs text-neutral-500 font-mono">
-                      <span>{item.caption} / {item.video ? rtl ? "إنتاج مرئي حقيقي" : "Real Video Reel" : rtl ? "واجهة بينسل الفعلية" : "Actual Pencil interface"}</span>
+                      <span>{item.caption} / {item.video ? rtl ? "إنتاج مرئي حقيقي" : "Real Video Reel" : rtl ? "واجهة بنسل الفعلية" : "Actual Pencil interface"}</span>
                       {item.video && <span className="text-[10px] text-neutral-400">1080p / 60fps</span>}
                     </figcaption>
                   </figure>

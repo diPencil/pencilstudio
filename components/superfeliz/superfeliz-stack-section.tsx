@@ -25,7 +25,7 @@ export function SuperfelizStackSection() {
               <Reveal>
                 <div className="inline-flex items-center gap-2 rounded-full border border-blue-200/80 bg-blue-50/70 px-3.5 py-1 text-xs font-mono font-bold tracking-wider text-[#2057FF]">
                   <span className="size-1.5 rounded-full bg-[#2057FF] animate-pulse" />
-                  <span>{isRtl ? "منظومة بينسل الموحدة // 2026" : "THE PENCIL STACK // 2026"}</span>
+                  <span>{isRtl ? "منظومة بنسل الموحدة // 2026" : "THE PENCIL STACK // 2026"}</span>
                 </div>
 
                 <h2 className="mt-4 text-3xl font-normal tracking-tight text-neutral-900 sm:text-4xl md:text-5xl lg:text-6xl leading-[1.14]">
@@ -53,7 +53,7 @@ export function SuperfelizStackSection() {
               <Reveal delay={0.08}>
                 <p className="text-sm sm:text-base leading-relaxed text-neutral-600">
                   {isRtl
-                    ? "سوبر فيليز هو منصة الذكاء الاصطناعي والأعمال الخاصة بمنظومة بينسل، صُممت لمساعدة المؤسسات على الانتقال من الأسئلة والأفكار إلى قرارات حاسمة، منتجات تعمل، وتنفيذ حقيقي على أرض الواقع."
+                    ? "سوبر فيليز هو منصة الذكاء الاصطناعي والأعمال الخاصة بمنظومة بنسل، صُممت لمساعدة المؤسسات على الانتقال من الأسئلة والأفكار إلى قرارات حاسمة، منتجات تعمل، وتنفيذ حقيقي على أرض الواقع."
                     : "SuperFeliz is Pencil's AI-powered business and creative intelligence platform, built to help people move from questions and ideas to informed decisions, working products and real execution."}
                 </p>
 
@@ -264,7 +264,7 @@ export function SuperfelizStackSection() {
                   </div>
                   <div>
                     <h4 className="text-xs font-bold text-white">
-                      {isRtl ? "نواة عمليات بينسل ستوديو" : "PENCIL Operations Core"}
+                      {isRtl ? "نواة عمليات بنسل ستوديو" : "PENCIL Operations Core"}
                     </h4>
                     <p className="text-[11px] text-neutral-400">
                       {isRtl ? "حوكمة هندسية وتنفيذ مباشر" : "Direct Engineering & SLA Governance"}
@@ -314,7 +314,7 @@ export function SuperfelizStackSection() {
                   </span>
                   
                   <h3 className="mt-1.5 text-2xl sm:text-3xl font-black tracking-tight text-white">
-                    {isRtl ? "بينسل ستوديو" : "Pencil Studio"}
+                    {isRtl ? "بنسل ستوديو" : "Pencil Studio"}
                   </h3>
 
                   <p className="mt-3 text-xs sm:text-sm leading-relaxed text-white/90 font-medium">
@@ -408,7 +408,7 @@ export function SuperfelizStackSection() {
                   </div>
 
                   <h3 className="mt-2 text-2xl font-black tracking-tight text-white">
-                    {isRtl ? "بينسل" : "Pencil"}
+                    {isRtl ? "بنسل" : "Pencil"}
                   </h3>
 
                   <p className="mt-1.5 text-xs leading-relaxed text-blue-100 font-medium">
@@ -439,7 +439,7 @@ export function SuperfelizStackSection() {
                   showPencilIcon
                   className="font-bold shadow-md shadow-blue-500/25 hover:shadow-lg hover:shadow-blue-500/35 h-10 sm:h-11"
                 >
-                  {isRtl ? "استكشف بينسل" : "Explore Pencil"}
+                  {isRtl ? "استكشف بنسل" : "Explore Pencil"}
                 </PencilButton>
               </div>
             </Reveal>

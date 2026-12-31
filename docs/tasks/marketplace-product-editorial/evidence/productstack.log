@@ -1,0 +1,56 @@
+anchor timeout
+200 edtech-lms-academy en 1440 [
+  1440,
+  '57.6px',
+  [ 'Next.js', 'HLS / AWS S3', 'PostgreSQL', 'Tailwind CSS' ],
+  431
+]
+tech http://127.0.0.1:3003/marketplace/edtech-lms-academy?lang=en#technology
+details http://127.0.0.1:3003/marketplace/edtech-lms-academy?lang=en#product-overview 95.609375
+demo EdTech Academy & Interactive LMS
+anchor timeout
+200 edtech-lms-academy ar 390 [
+  390,
+  '32.37px',
+  [ 'Next.js', 'HLS / AWS S3', 'PostgreSQL', 'Tailwind CSS' ],
+  487
+]
+tech http://127.0.0.1:3003/marketplace/edtech-lms-academy?lang=ar#technology
+details http://127.0.0.1:3003/marketplace/edtech-lms-academy?lang=ar#product-overview 95.875
+demo منظومة الأكاديميات الرقمية والتعليم الذكي
+anchor timeout
+200 enterprise-bms-cockpit en 1024 [
+  1024,
+  '40.96px',
+  [
+    'React',
+    'TypeScript',
+    'Node.js / Express',
+    'Supabase / Postgres',
+    'Recharts'
+  ],
+  483
+]
+tech http://127.0.0.1:3003/marketplace/enterprise-bms-cockpit?lang=en#technology
+details http://127.0.0.1:3003/marketplace/enterprise-bms-cockpit?lang=en#product-overview 96.15625
+demo Executive BMS Cockpit
+anchor timeout
+200 superfeliz-suite en 320 [
+  320,
+  '29px',
+  [ 'Next.js', 'FastAPI', 'OpenAI / Claude API', 'Vector DB', 'Redis' ],
+  508
+]
+tech http://127.0.0.1:3003/marketplace/superfeliz-suite?lang=en#technology
+details http://127.0.0.1:3003/marketplace/superfeliz-suite?lang=en#product-overview 96.28125
+demo SuperFeliz Enterprise Agent
+anchor timeout
+200 tourism-itinerary-platform ar 1440 [
+  1440,
+  '57.6px',
+  [ 'Next.js', 'Node.js', 'Stripe / PayTabs', 'PDFKit', 'PostgreSQL' ],
+  406
+]
+tech http://127.0.0.1:3003/marketplace/tourism-itinerary-platform?lang=ar#technology
+details http://127.0.0.1:3003/marketplace/tourism-itinerary-platform?lang=ar#product-overview 96.203125
+demo منصة حجوزات السفر وبرامج الرحلات

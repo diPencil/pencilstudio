@@ -322,7 +322,7 @@ export function PencilGuidesEditorial() {
               <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-neutral-950 sm:text-5xl lg:text-6xl leading-[1.15]">
                 {rtl ? (
                   <>
-                    <span className="block">دفاتر عمل بينسل.</span>
+                    <span className="block">دفاتر عمل بنسل.</span>
                     <span className="block font-light text-neutral-500 mt-1">
                       فكرة أوضح، وبداية أفضل قبل التنفيذ.
                     </span>

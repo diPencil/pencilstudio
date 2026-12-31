@@ -1,0 +1,32 @@
+Product meta row, sidebar and delivery CTAs after the follow-up round.
+
+Page: http://127.0.0.1:3003/marketplace/enterprise-bms-cockpit (and ?lang=ar)
+
+Meta row
+- text: "3 sales Well Documented 5.0 / 5"
+- icons in the row: 3 (ShoppingBag, CheckCircle2 badge, Star). The FileCheck2 document
+  icon in front of "Well Documented" was removed.
+- order inside the badge: svg then text (CheckCircle2 now precedes the label)
+- star colour: rgb(16, 152, 104) with fill currentColor (green)
+
+Sidebar (editorial aside)
+- position: sticky, top: 88px
+- at scrollY 0 the aside starts at 1069px from the viewport top
+- at scrollY 1309 its top is 88px (stuck under the fixed header)
+- aside width 292px, Request a demo button width 292px (one button only)
+- labels: "Request a demo", Arabic "اطلب عرضًا تجريبيًا"
+- font sizes: aside h2 20px, spec rows 13px, summary paragraph 14px / 21px line
+- spacing: dl margin-top 18px, row padding 11px, summary padding-top 14px
+
+Delivery band actions
+- two buttons in one row: Request a demo 249x44 at x=452, WhatsApp 249x44 at x=713
+  (same width, same height, same row) inside a 510px band
+
+Arabic route: dir=rtl, meta "3 مبيعات توثيق شامل 5.0 / 5", one sidebar button at 292px,
+labels in Arabic.
+
+Console: no errors or warnings on either locale.
+
+Screenshots were not captured in this session (the browser pane reported that it needs a
+visible tab), and narrow-viewport rules were not exercised at runtime because the session
+has no device emulation; the <=900px and <=639px branches were read from the stylesheet.

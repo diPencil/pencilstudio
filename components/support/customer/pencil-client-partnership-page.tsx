@@ -116,7 +116,7 @@ export function PencilClientPartnershipPage() {
                   <div className="inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white/95 px-4 py-1.5 text-xs font-semibold text-neutral-700 shadow-xs backdrop-blur-md">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#2057FF]" />
                     <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-neutral-500">
-                      S / 01 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بينسل")}
+                      S / 01 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بنسل")}
                     </span>
                     <span className="text-neutral-300">•</span>
                     <span className="font-bold text-[#2057FF]">
@@ -153,7 +153,7 @@ export function PencilClientPartnershipPage() {
                   <p className="mx-auto mt-6 max-w-3xl text-base sm:text-lg leading-relaxed text-neutral-600">
                     {tx(
                       "Your relationship with Pencil Studio does not reset when a project launches. We stay aligned across active iterations, recurring creative production, technical upkeep, and multi-service company partnerships, with explicit ownership and clear scope boundaries.",
-                      "لا تتوقف شراكتك مع استوديو بينسل عند تسليم المشروع أو إطلاقه. نواصل العمل معكم عبر تطوير المنتجات، والإنتاج الإبداعي الدوري، والصيانة التقنية، وشراكات الشركات متعددة التخصصات، بمسؤوليات واضحة وحدود نطاق متفق عليها."
+                      "لا تتوقف شراكتك مع استوديو بنسل عند تسليم المشروع أو إطلاقه. نواصل العمل معكم عبر تطوير المنتجات، والإنتاج الإبداعي الدوري، والصيانة التقنية، وشراكات الشركات متعددة التخصصات، بمسؤوليات واضحة وحدود نطاق متفق عليها."
                     )}
                   </p>
                 </Reveal>
@@ -628,7 +628,7 @@ export function PencilClientPartnershipPage() {
                     <div className="lg:col-span-5 space-y-6">
                       <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-xs font-mono font-bold uppercase tracking-wider text-neutral-300">
                         <span className="h-1.5 w-1.5 rounded-full bg-[#2057FF]" />
-                        {tx("PENCIL ENTERPRISE CARE", "رعاية بينسل المؤسسية")}
+                        {tx("PENCIL ENTERPRISE CARE", "رعاية بنسل المؤسسية")}
                       </div>
 
                       <h2 className={cn("text-4xl sm:text-5xl lg:text-6xl font-normal text-white leading-[1.08]", rtl ? "tracking-normal" : "tracking-tight")}>

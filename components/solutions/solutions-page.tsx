@@ -342,7 +342,7 @@ const FELIZ_FAMILY_MODELS: {
     taglineEn: "The Enterprise Orchestrator",
     taglineAr: "الموجه المؤسسي الشامل",
     descEn: "The flagship enterprise intelligence. Connects commercial targets with technical infrastructure and customer conversations.",
-    descAr: "الطبقة المركزية الشاملة لذكاء بينسل. يربط الأهداف التجارية مع البنية التقنية ومحادثات العملاء 24/7 دون انقطاع.",
+    descAr: "الطبقة المركزية الشاملة لذكاء بنسل. يربط الأهداف التجارية مع البنية التقنية ومحادثات العملاء 24/7 دون انقطاع.",
     formulaEn: ["Holistic View", "Autonomous Triggers", "Enterprise Guardrails"],
     formulaAr: ["رؤية شمولية", "أتمتة ذاتية", "حماية وسرية تامة"],
     accent: "#2057ff",
@@ -488,6 +488,8 @@ export function SolutionsPage() {
       {/* ============================================================ */}
       <EditorialPageHero
         isRtl={isRtl}
+        titleClassName="sm:text-[2.75rem] md:text-[3.25rem] lg:text-6xl"
+        compactCards
         cards={[
           { letter: "B", label: isRtl ? "الهوية" : "BRAND", index: "01", src: "/solutions/brand.mp4" },
           { letter: "S", label: isRtl ? "برمجيات" : "SOFTWARE", index: "02", src: "/solutions/software.mp4" },
@@ -555,7 +557,7 @@ export function SolutionsPage() {
               </h2>
               <p className="mt-4 text-base leading-relaxed text-neutral-600 sm:text-lg">
                 {isRtl
-                  ? "معظم الشركات لا تعاني من نقص الأفكار، بل من فوضى الأطراف المنفذة: مصمم لا يفهم البيع، مبرمج يسلّم أكواداً ميتة، مسوق يحرق الميزانية، ومحادثات عملاء تضيع دون متابعة. بينسل تجمع هذه المتاهة في حل مؤسسي متناغم."
+                  ? "معظم الشركات لا تعاني من نقص الأفكار، بل من فوضى الأطراف المنفذة: مصمم لا يفهم البيع، مبرمج يسلّم أكواداً ميتة، مسوق يحرق الميزانية، ومحادثات عملاء تضيع دون متابعة. بنسل تجمع هذه المتاهة في حل مؤسسي متناغم."
                   : "Most organizations don't fail from bad ideas. They fail from execution friction: designers who ignore sales logic, developers building brittle software, marketers burning cash, and customer inquiries slipping away unmonitored."}
               </p>
             </div>
@@ -596,7 +598,7 @@ export function SolutionsPage() {
               <div className="h-full rounded-3xl border-2 border-[#2057ff] bg-gradient-to-br from-blue-50/70 via-white to-blue-50/20 p-8 md:p-10 shadow-xl shadow-blue-500/5">
                 <div className="flex items-center justify-between">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2057ff] px-3.5 py-1 text-xs font-bold text-white shadow-sm">
-                    {isRtl ? "منهجية بينسل: منظومة حل متكاملة" : "The Pencil Way: One Unified Engine"}
+                    {isRtl ? "منهجية بنسل: منظومة حل متكاملة" : "The Pencil Way: One Unified Engine"}
                   </span>
                   <CheckCircle2 className="text-[#2057ff]" size={24} />
                 </div>
@@ -900,7 +902,7 @@ export function SolutionsPage() {
               </h2>
               <p className="mt-4 text-base leading-relaxed text-neutral-600 sm:text-lg">
                 {isRtl
-                  ? "عائلة نماذج فيليز من بينسل صُممت لتحل مشاكل الشركات الحقيقية: التسعير، بنية الأنظمة، صياغة المحتوى عالي التحويل، ومحادثات العملاء الآلية 24/7 دون أي هلوسة وبأعلى معايير الخصوصية والعزل المؤسسي."
+                  ? "عائلة نماذج فيليز من بنسل صُممت لتحل مشاكل الشركات الحقيقية: التسعير، بنية الأنظمة، صياغة المحتوى عالي التحويل، ومحادثات العملاء الآلية 24/7 دون أي هلوسة وبأعلى معايير الخصوصية والعزل المؤسسي."
                   : "Pencil's Feliz model family is built for real operational velocity: pricing analysis, systems architecture, high-conversion copy, and autonomous customer conversations without hallucinations or data leaks."}
               </p>
             </div>
@@ -993,7 +995,7 @@ export function SolutionsPage() {
                   </span>
                   <p className="text-xs leading-relaxed text-neutral-600">
                     {isRtl
-                      ? "يتم تخصيص ودمج النموذج في موقعك أو قنوات الواتساب الخاصة بشركتك مع إشراف ومراجعة دورية من مهندسي بينسل."
+                      ? "يتم تخصيص ودمج النموذج في موقعك أو قنوات الواتساب الخاصة بشركتك مع إشراف ومراجعة دورية من مهندسي بنسل."
                       : "Directly embedded into your customer-facing channels, web portals, or internal workflows with human audit SLAs."}
                   </p>
                   <Link
@@ -1032,7 +1034,7 @@ export function SolutionsPage() {
               <h2 className={cn("mt-3 text-3xl font-normal text-neutral-900 md:text-5xl lg:text-6xl leading-[1.14]", isRtl ? "tracking-normal" : "tracking-tight")}>
                 {isRtl ? (
                   <>
-                    مقارنة صريحة.. <span className="font-light italic text-neutral-500">لماذا تختار بينسل؟</span>
+                    مقارنة صريحة.. <span className="font-light italic text-neutral-500">لماذا تختار بنسل؟</span>
                   </>
                 ) : (
                   <>
@@ -1064,7 +1066,7 @@ export function SolutionsPage() {
                         {isRtl ? "الوكالات التقليدية (Agencies)" : "Traditional Agencies"}
                       </th>
                       <th className="border-x border-blue-200 bg-blue-50/70 p-4 text-start font-black text-blue-900 sm:p-5">
-                        {isRtl ? "منظومة بينسل ستوديو" : "PENCIL Studio Solutions"}
+                        {isRtl ? "منظومة بنسل ستوديو" : "PENCIL Studio Solutions"}
                       </th>
                     </tr>
                   </thead>
@@ -1235,7 +1237,7 @@ export function SolutionsPage() {
               </h2>
               <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-white/80 sm:text-base">
                 {isRtl
-                  ? "احجز جلسة استكشافية متخصصة مع فريق بينسل التنفيذي. نناقش أهدافك، نحلل الفرص غير المستغلة، ونقدم لك خطة معمارية مقترحة دون أي التزام مسبق."
+                  ? "احجز جلسة استكشافية متخصصة مع فريق بنسل التنفيذي. نناقش أهدافك، نحلل الفرص غير المستغلة، ونقدم لك خطة معمارية مقترحة دون أي التزام مسبق."
                   : "Book a strategic consultation with Pencil's executive team. We review your commercial goals, identify bottlenecks, and present a clear solution roadmap with zero obligation."}
               </p>
 

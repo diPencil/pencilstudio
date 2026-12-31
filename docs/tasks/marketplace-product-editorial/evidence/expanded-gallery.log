@@ -1,0 +1,20 @@
+viewport 1440 en [ 1440, 4 ]
+open 1440 en [ 'hidden', 644, 644, 644 ]
+playing true
+final thumbnail true
+closed visible
+viewport 1440 ar [ 1440, 4 ]
+open 1440 ar [ 'hidden', 644, 644, 644 ]
+playing true
+final thumbnail true
+closed visible
+viewport 390 ar [ 390, 4 ]
+open 390 ar [ 'hidden', 555, 555, 555 ]
+playing true
+final thumbnail true
+closed visible
+viewport 320 en [ 320, 4 ]
+open 320 en [ 'hidden', 555, 555, 555 ]
+playing true
+final thumbnail true
+closed visible

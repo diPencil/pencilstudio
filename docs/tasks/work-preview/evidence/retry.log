@@ -1,0 +1,22 @@
+200
+partial 000
+response 00:58أعمالنا قريبًالتصفّح أعمالنا قبل الإطلاق، تحتاج إلى دعوة خاصة أو كلمة مرور.●●●●عرض الأعمال
+200
+wrong password blocked
+200
+200
+third failure locked استنفدت المحاولات الثلاث. يمكنك المحاولة مجددًا عند انتهاء العدّاد.
+200
+200
+still locked after reopening
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.waitForFunction: Timeout 75000ms exceeded.
+    at D:\Development\pencil\dipencilcom\pencilstudio\docs\tasks\work-preview\evidence\retry.cjs:31:9 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.13.0

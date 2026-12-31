@@ -95,7 +95,7 @@ const FAQ_HUBS: FaqHubMeta[] = [
   {
     id: "pencil",
     nameEn: "Pencil, Explained",
-    nameAr: "التعرّف إلى بينسل",
+    nameAr: "التعرّف إلى بنسل",
     titleEn: "Who we are & how we operate",
     titleAr: "من نحن وما الذي نصنعه",
     descEn: "Multidisciplinary practice, ecosystem structure, and how we turn business questions into tangible ventures.",
@@ -466,7 +466,7 @@ export function PencilFaqEditorial() {
                         className="text-neutral-400 group-focus-within:text-[#2057FF] transition-colors shrink-0"
                       />
                       <label htmlFor="faq-search-input" className="sr-only">
-                        {rtl ? "ابحث في أسئلة وإجابات بينسل" : "Search Pencil questions and answers"}
+                        {rtl ? "ابحث في أسئلة وإجابات بنسل" : "Search Pencil questions and answers"}
                       </label>
                       <input
                         ref={searchInputRef}
@@ -1087,7 +1087,7 @@ export function PencilFaqEditorial() {
                     hoverLabel={rtl ? "ابدأ المحادثة ←" : "Start now →"}
                     href="/help/contact"
                   >
-                    {rtl ? "تحدث مع بينسل ستوديو" : "Talk to Pencil Studio"}
+                    {rtl ? "تحدث مع بنسل ستوديو" : "Talk to Pencil Studio"}
                   </PencilButton>
 
                   <a

@@ -1,0 +1,36 @@
+Delivery band action width — second pass (narrower buttons).
+
+Page: http://127.0.0.1:3003/marketplace/enterprise-bms-cockpit?lang=en (?lang=ar also checked)
+
+Rule changed in product.module.css:
+
+  .delivery .actions > * {
+    flex: 1 1 0;
+    max-width: 12.5rem;   /* 200px cap; was flex 1 1 0 + min-width 9rem -> 249px */
+  }
+
+Measured in the rendered DOM (English):
+
+band width          510px
+Request a demo      200 x 44 at x=452
+WhatsApp            200 x 44 at x=664
+same row            yes (top 328 for both)
+same width          yes (200 = 200)
+row gap             12px
+space used          412px of 510px, 98px left over at the end of the row
+
+Content fit check inside the 200px button (48px horizontal padding leaves 150px):
+  Request a demo  icon 16 + gap 8 + label 110 = 134px -> 16px slack
+  WhatsApp        icon 16 + gap 8 + label  97 = 121px -> 29px slack
+Arabic labels (اطلب عرضًا تجريبيًا 123px, واتساب 95px) also fit inside the same box.
+No text clipping; the button sets overflow:hidden and every nowrap label is narrower
+than the content box.
+
+Why max-width instead of a fixed flex-basis: with flex: 0 1 12.5rem the items wrap onto
+two lines once the row is narrower than 412px. flex-grow plus a max-width cap keeps both
+buttons equal and side by side at every width, shrinking proportionally on small screens.
+
+Console: no errors or warnings on either locale.
+
+Screenshot: not captured in this session (the browser pane reports that it needs a
+visible tab), so the check above is measurement-based, not visual.

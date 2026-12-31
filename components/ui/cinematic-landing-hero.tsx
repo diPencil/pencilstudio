@@ -253,7 +253,7 @@ export function CinematicHero({
   const resolvedBadgeText =
     badgeText ??
     (isRtl
-      ? "كيف تقدم بينسل خدمة فيليز لشركتك؟"
+      ? "كيف تقدم بنسل خدمة فيليز لشركتك؟"
       : "Feliz as a Managed Enterprise Solution");
   const resolvedCardHeading =
     cardHeading ??
@@ -549,10 +549,10 @@ export function CinematicHero({
 
       {/* BACKGROUND LAYER 1: Hero Texts in Pencil Signature Style */}
       <div className="hero-text-wrapper absolute z-10 flex flex-col items-center justify-center text-center w-full max-w-5xl px-6 will-change-transform transform-style-3d pointer-events-none">
-        <h2 className="text-track gsap-reveal text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-black tracking-tight text-neutral-950 leading-[1.08] mb-2">
+        <h2 className={cn("text-track gsap-reveal font-black tracking-tight text-neutral-950 leading-[1.08] mb-2", isRtl ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl" : "text-4xl sm:text-6xl md:text-7xl lg:text-7xl")}>
           {resolvedTagline1}
         </h2>
-        <h2 className="text-days gsap-reveal text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-light italic tracking-tight text-neutral-500 leading-[1.08]">
+        <h2 className={cn("text-days gsap-reveal font-light italic tracking-tight text-neutral-500 leading-[1.08]", isRtl ? "text-3xl sm:text-4xl md:text-5xl lg:text-6xl" : "text-4xl sm:text-6xl md:text-7xl lg:text-7xl")}>
           {resolvedTagline2}
         </h2>
       </div>
@@ -562,7 +562,7 @@ export function CinematicHero({
         <span className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#2057ff] inline-block">
           {resolvedBadgeText}
         </span>
-        <h3 className="text-3xl sm:text-5xl md:text-6xl lg:text-[4.25rem] font-black mb-4 tracking-tight text-neutral-950 leading-[1.08] max-w-3xl">
+        <h3 className={cn("font-black mb-4 tracking-tight text-neutral-950 leading-[1.08] max-w-3xl", isRtl ? "text-2xl sm:text-3xl md:text-4xl lg:text-5xl" : "text-3xl sm:text-5xl md:text-6xl lg:text-[4.25rem]")}>
           {isRtl ? (
             <>
               هل أنت مستعد لدمج فيليز؟{" "}
@@ -632,7 +632,7 @@ export function CinematicHero({
               <span className="text-[11px] font-mono tracking-[0.25em] text-blue-300 uppercase font-bold mb-1">
                 PENCIL AI CORE
               </span>
-              <h3 className="text-4xl sm:text-6xl lg:text-[4.5rem] xl:text-[5.5rem] font-black uppercase tracking-tighter text-card-silver-matte leading-none">
+              <h3 className={cn("font-black uppercase tracking-tighter text-card-silver-matte leading-none", isRtl ? "text-3xl sm:text-4xl lg:text-5xl xl:text-6xl" : "text-4xl sm:text-6xl lg:text-[4.5rem] xl:text-[5.5rem]")}>
                 {brandName}
               </h3>
               <div className="mt-3 flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-3 py-1 text-[11px] font-semibold text-blue-200">
@@ -925,7 +925,7 @@ export function CinematicHero({
                     </span>
                   </div>
                   <p className="text-[9.5px] text-neutral-300 leading-tight">
-                    {isRtl ? "فريق بينسل أسبوعياً" : "Weekly engineer SLA"}
+                    {isRtl ? "فريق بنسل أسبوعياً" : "Weekly engineer SLA"}
                   </p>
                 </div>
 

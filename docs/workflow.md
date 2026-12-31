@@ -119,3 +119,6 @@ Template and rules: [docs/tasks/README.md](tasks/README.md).
 - 2026-11-21 — `governance-foundation` — Governance docs, skills vendoring, verification gate established — link: tasks/governance-foundation/report.md
 - 2026-11-21 — `root-archive` — Root decluttered by moving all legacy material into `docs/archive/` (zero deletions; git history preserved) — link: tasks/root-archive/report.md
 - 2026-11-21 — `repo-fresh-start` — Old history discarded (owner decision); single baseline commit `a076836` force-pushed to origin; R-001 closed — link: tasks/repo-fresh-start/report.md
+- 2026-12-13 — `rtl-typography` — Reduced Arabic heading sizes site-wide while preserving English typography — link: tasks/rtl-typography/report.md
+- 2026-12-14 — `hero-headline-scale` — Reduced the English homepage hero headline and lede one step — link: tasks/hero-headline-scale/report.md
+- 2026-12-14 — `superfeliz-hero-relevance-style` — Rebuilt the /superfeliz hero as an exact replica of the Relevance AI hero with PENCIL content — link: tasks/superfeliz-hero-relevance-style/report.md

@@ -252,7 +252,7 @@ export function ClientSupportModels({
                 <span className="font-medium">
                   {item.video
                     ? rtl
-                      ? "إنتاج مرئي حقيقي من نماذج استوديو بينسل"
+                      ? "إنتاج مرئي حقيقي من نماذج استوديو بنسل"
                       : "Production footage from Pencil Studio models"
                     : `Pencil Studio / ${clientText(item.title, rtl)}`}
                 </span>
@@ -653,7 +653,7 @@ export function ClientRequestComposer({
   // Structured Draft String
   const activeModel = CLIENT_MODELS[model] || CLIENT_MODELS[0];
   const message = [
-    tx("PENCIL STUDIO / CLIENT SUPPORT REQUEST", "بينسل ستوديو / طلب دعم عميل"),
+    tx("PENCIL STUDIO / CLIENT SUPPORT REQUEST", "بنسل ستوديو / طلب دعم عميل"),
     "=========================================",
     `${tx("Request Intent: ", "نوع الطلب: ")}${clientText(request.title, rtl)}`,
     `${tx("Category: ", "التصنيف: ")}${clientText(activeCategory.title, rtl)}`,
@@ -918,7 +918,7 @@ export function ClientRequestComposer({
             className="block text-sm font-bold text-neutral-800"
             htmlFor="client-request-project"
           >
-            {tx("Company or Pencil Project Name *", "اسم الشركة أو مشروع بينسل *")}
+            {tx("Company or Pencil Project Name *", "اسم الشركة أو مشروع بنسل *")}
             <input
               id="client-request-project"
               name="project"

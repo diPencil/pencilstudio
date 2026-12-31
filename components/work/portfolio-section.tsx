@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
+import { openWork } from "@/lib/portfolio/open-work";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 import { Reveal } from "@/components/shared/motion/reveal";
@@ -26,7 +26,6 @@ export function PortfolioSection() {
   const [activeTab, setActiveTab] = useState<WorkSlug>("corporate-identity");
   const { locale } = useLanguage();
   const isRtl = locale === "ar";
-  const router = useRouter();
 
   const activeCat = WORK_CATEGORIES.find((c) => c.slug === activeTab) ?? WORK_CATEGORIES[0];
 
@@ -88,7 +87,7 @@ export function PortfolioSection() {
   // First click previews the tab, second click on the active tab opens its page.
   const handleTab = (slug: WorkSlug) => {
     if (slug === activeTab) {
-      router.push(`/work/${slug}`);
+      openWork(`/work/${slug}`);
     } else {
       setActiveTab(slug);
     }

@@ -1,0 +1,1 @@
+The bilingual company website action replaces Figma. The local demo identifies the URL structure and offers model-specific review steps. It never fetches the remote site. Chrome verified invalid input, URL normalization and review delivery across three viewports. See company-review.log and screenshots. Scoped TypeScript and ESLint passed in check0.log and check1.log.

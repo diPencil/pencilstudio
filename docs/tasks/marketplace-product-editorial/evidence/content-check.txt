@@ -1,0 +1,10 @@
+superfeliz-suite EN/AR 4 available gallery files
+omnichannel-commerce EN/AR 3 available gallery files
+enterprise-bms-cockpit EN/AR 3 available gallery files
+real-estate-showcase EN/AR 4 available gallery files
+restaurant-pos-dispatch EN/AR 3 available gallery files
+clinic-patient-flow EN/AR 3 available gallery files
+tourism-itinerary-platform EN/AR 3 available gallery files
+mobile-saas-framework EN/AR 3 available gallery files
+edtech-lms-academy EN/AR 3 available gallery files
+crm-workflow-automation EN/AR 2 available gallery files

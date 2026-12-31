@@ -1,0 +1,12 @@
+en 1152 688 { hero: 688, lanes: 688, gap: 98.65625 }
+en 1440 900 { hero: 900, lanes: 900, gap: 188.8125 }
+en 1920 1080 { hero: 1080, lanes: 1080, gap: 278.8125 }
+en 390 844 { hero: 844, lanes: 844, gap: 172.078125 }
+en 360 740 { hero: 740, lanes: 740, gap: 122.796875 }
+en 320 568 { hero: 568, lanes: 568, gap: 45.71875 }
+ar 1152 688 { hero: 688, lanes: 688, gap: 95.640625 }
+ar 1440 900 { hero: 900, lanes: 900, gap: 188.640625 }
+ar 1920 1080 { hero: 1080, lanes: 1080, gap: 278.640625 }
+ar 390 844 { hero: 844, lanes: 844, gap: 167.8125 }
+ar 360 740 { hero: 740, lanes: 740, gap: 118.890625 }
+ar 320 568 { hero: 568, lanes: 568, gap: 54.484375 }

@@ -504,7 +504,7 @@ export function PricingCalculator({
                 className="absolute top-4 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-6 flex items-center gap-2 rounded-full bg-neutral-950 px-3.5 py-1 text-[11px] font-mono font-bold text-white shadow-lg border border-white/10 z-10"
               >
                 <span className="h-2 w-2 rounded-full bg-[#2057FF] animate-ping" />
-                <span>{isRtl ? "PENCIL: الخيار الأمثل والإنتاجي" : "PENCIL: Verified Sweet Spot"}</span>
+                <span>{isRtl ? "بنسل: الخيار الأمثل والإنتاجي" : "PENCIL: Verified Sweet Spot"}</span>
               </div>
 
               <div className="w-full overflow-x-auto select-none">

@@ -1,0 +1,11 @@
+{
+  visibleTags: 41,
+  width: 1530,
+  frames: 249,
+  elapsed: 6004.300000071526,
+  median: 20.69999999999709,
+  p95: 48.70000000000073,
+  wallCalls: 0,
+  wallTop: 916,
+  live: true
+}

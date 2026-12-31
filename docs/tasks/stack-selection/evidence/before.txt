@@ -1,0 +1,105 @@
+ M components/home/technology-ecosystem-section.tsx
+ D public/technologies/angular-svgrepo-com.svg
+ D public/technologies/aspnet-svgrepo-com.svg
+ D public/technologies/aws-ec2-svgrepo-com.svg
+ D public/technologies/bootstrap-svgrepo-com.svg
+ D public/technologies/django-svgrepo-com.svg
+ D public/technologies/docker-svgrepo-com.svg
+ D public/technologies/fastapi-svgrepo-com.svg
+ D public/technologies/firebase-svgrepo-com.svg
+ D public/technologies/git-svgrepo-com.svg
+ D public/technologies/graphql-svgrepo-com.svg
+ D public/technologies/javascript-svgrepo-com.svg
+ D public/technologies/js-svgrepo-com.svg
+ D public/technologies/laravel-svgrepo-com.svg
+ D public/technologies/mongo-svgrepo-com.svg
+ D public/technologies/mysql-svgrepo-com.svg
+ D public/technologies/nestjs-svgrepo-com.svg
+ D public/technologies/next-dot-js-svgrepo-com.svg
+ D public/technologies/node-js-svgrepo-com.svg
+ D public/technologies/php2-svgrepo-com.svg
+ D public/technologies/postgresql-logo-svgrepo-com.svg
+ D public/technologies/python-svgrepo-com.svg
+ D public/technologies/rails-svgrepo-com.svg
+ D public/technologies/react-svgrepo-com.svg
+ D public/technologies/redis-svgrepo-com.svg
+ D public/technologies/redux-svgrepo-com.svg
+ D public/technologies/rest-api-svgrepo-com.svg
+ D public/technologies/sass-svgrepo-com.svg
+ D public/technologies/tailwind-css-svgrepo-com.svg
+ D public/technologies/typescript-icon-svgrepo-com.svg
+ D public/technologies/vue-js-svgrepo-com.svg
+?? components/home/technology-tags.module.css
+?? public/technologies/almalinux.svg
+?? public/technologies/android.svg
+?? public/technologies/angular.svg
+?? public/technologies/apache.svg
+?? public/technologies/apple.svg
+?? public/technologies/aspnet.svg
+?? public/technologies/astro.svg
+?? public/technologies/aws-ec2.svg
+?? public/technologies/bootstrap.svg
+?? public/technologies/centos.svg
+?? public/technologies/cloudflare.svg
+?? public/technologies/cpanel.svg
+?? public/technologies/css.svg
+?? public/technologies/cyberpanel.svg
+?? public/technologies/dart.svg
+?? public/technologies/debian.svg
+?? public/technologies/directadmin.svg
+?? public/technologies/divi.png
+?? public/technologies/django.svg
+?? public/technologies/docker.svg
+?? public/technologies/drupal.svg
+?? public/technologies/elementor.svg
+?? public/technologies/express.svg
+?? public/technologies/fastapi.svg
+?? public/technologies/firebase.svg
+?? public/technologies/flutter.svg
+?? public/technologies/git.svg
+?? public/technologies/graphql.svg
+?? public/technologies/gutenberg.svg
+?? public/technologies/hestiacp.svg
+?? public/technologies/hpanel.svg
+?? public/technologies/html.svg
+?? public/technologies/java.svg
+?? public/technologies/javascript.svg
+?? public/technologies/joomla.svg
+?? public/technologies/jquery.svg
+?? public/technologies/js.svg
+?? public/technologies/kotlin.svg
+?? public/technologies/laravel.svg
+?? public/technologies/litespeed.svg
+?? public/technologies/mariadb.svg
+?? public/technologies/mongodb.svg
+?? public/technologies/mysql.svg
+?? public/technologies/nest-js.svg
+?? public/technologies/next-js.svg
+?? public/technologies/nginx.svg
+?? public/technologies/node-js.svg
+?? public/technologies/nuxt.svg
+?? public/technologies/php.svg
+?? public/technologies/plesk.svg
+?? public/technologies/postgresql.svg
+?? public/technologies/prisma.svg
+?? public/technologies/python.svg
+?? public/technologies/rails.svg
+?? public/technologies/react.svg
+?? public/technologies/redis.svg
+?? public/technologies/redux.svg
+?? public/technologies/rest-api.svg
+?? public/technologies/sass.svg
+?? public/technologies/shopify.svg
+?? public/technologies/sqlite.svg
+?? public/technologies/supabase.svg
+?? public/technologies/svelte.svg
+?? public/technologies/swift.svg
+?? public/technologies/tailwind.svg
+?? public/technologies/typescript.svg
+?? public/technologies/ubuntu.svg
+?? public/technologies/vue-js.svg
+?? public/technologies/webmin.svg
+?? public/technologies/windows.svg
+?? public/technologies/woocommerce.svg
+?? public/technologies/wordpress.svg
+?? public/technologies/wpbakery.svg

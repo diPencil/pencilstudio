@@ -63,8 +63,8 @@ export function Header({ solid = false, light = false }: { solid?: boolean; ligh
     { label: t("dock.sectors"), href: "/sectors" },
     { label: t("dock.cloudHosting"), href: "/cloud-hosting" },
     { label: t("dock.enterprise"), href: "/enterprise" },
-    { label: t("dock.feliz"), href: "/superfeliz" },
     { label: t("dock.pricing"), href: "/pricing" },
+    { label: t("dock.feliz"), href: "/superfeliz" },
     { label: t("dock.about"), href: "/about" },
     { label: t("dock.contact"), href: "/contact" },
   ]
@@ -265,6 +265,7 @@ export function Header({ solid = false, light = false }: { solid?: boolean; ligh
                 aria-label={`${t("brand.logo")} Home`}
               >
                 <Image
+                  draggable={false}
                   src={darkIcons ? "/logoblack.png" : "/logowhite.png"}
                   alt={t("brand.logo")}
                   width={150}

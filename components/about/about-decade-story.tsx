@@ -258,7 +258,7 @@ export function AboutDecadeStory({ isRtl }: AboutDecadeStoryProps) {
           {/* Section Heading matching Home Page signature */}
           <div className="max-w-3xl mb-12 lg:mb-16">
             <span className="inline-block px-3.5 py-1 rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-wider bg-white/90 backdrop-blur-md text-neutral-800 mb-4 border border-neutral-200 shadow-sm">
-              {isRtl ? "معايير بينسل الصارمة" : "The Studio Standards"}
+              {isRtl ? "معايير بنسل الصارمة" : "The Studio Standards"}
             </span>
             <h2 className="text-4xl text-neutral-900 mb-4 lg:text-6xl font-normal leading-tight">
               {isRtl ? (

@@ -1,0 +1,410 @@
+@keyframes pencil-related-ripple {
+  0%,
+  100% {
+    transform: translate(0);
+  }
+  45% {
+    transform: translateY(-5px);
+  }
+}
+@scope (.related-systems) {
+  :scope {
+    padding-block: clamp(60px, 7vw, 112px);
+    border-top: 1px solid #dedede;
+  }
+  .related-pin {
+    position: sticky;
+    top: var(--pin-top, 80px);
+  }
+  .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 55px;
+  }
+  .heading-copy {
+    flex-shrink: 0;
+  }
+  .intro {
+    max-width: 390px;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.32px;
+    font-weight: 500;
+    color: #63635c;
+  }
+  .controls {
+    display: flex;
+    gap: 7px;
+    margin-top: 15px;
+  }
+  .controls button {
+    width: 30px;
+    height: 30px;
+    padding: 7px;
+    border: 1px solid #e5e5df;
+    border-radius: 7px;
+    background: #fff;
+    color: #080807;
+    box-shadow: 0 1px 2px #3636300d;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition:
+      color 0.2s,
+      border-color 0.2s,
+      opacity 0.2s;
+  }
+  .controls button svg {
+    width: 14px;
+    height: 14px;
+  }
+  .controls button:hover {
+    color: #2057ff;
+    border-color: #2057ff;
+  }
+  .controls button:disabled {
+    opacity: 0.4;
+    cursor: default;
+    color: #080807;
+    border-color: #e5e5df;
+  }
+  .rail {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    margin: 8px 0 -32px;
+    padding: 32px 5px;
+    scroll-padding-inline: 5px;
+    scrollbar-width: none;
+    touch-action: pan-x pan-y pinch-zoom;
+    overscroll-behavior-x: contain;
+  }
+  .rail::-webkit-scrollbar {
+    display: none;
+  }
+  .rail[data-dragging] {
+    cursor: grabbing;
+    user-select: none;
+  }
+  .rail[data-dragging] a {
+    cursor: grabbing;
+  }
+  .role-card {
+    position: relative;
+    flex: 0 0 clamp(310px, 30%, 460px);
+    min-height: 384px;
+    border-radius: 20px;
+    outline: none;
+  }
+  .card-lift {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100%;
+    padding: 244px 21px 22px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    box-shadow:
+      0 4px 8px -2px #3636301a,
+      0 2px 4px -2px #3636300d;
+  }
+  .card-background {
+    position: absolute;
+    inset: -1px;
+    border: 1px solid #e5e5df;
+    border-radius: 20px;
+    background: #fff;
+    transition:
+      inset 0.8s cubic-bezier(0.165, 0.84, 0.44, 1),
+      box-shadow 0.8s,
+      border-color 0.4s;
+    pointer-events: none;
+  }
+  .card-background:before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background:
+      radial-gradient(
+        circle at var(--glow-x, -1000px) var(--glow-y, 0px),
+        #75c7ff,
+        #2057ff 32%,
+        #2057ff00 66%
+      ),
+      linear-gradient(to bottom right, #fff, #abcaff);
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .role-card:is(:hover, :focus-visible) {
+    z-index: 2;
+  }
+  .role-card:is(:hover, :focus-visible) .card-background {
+    inset: -7px -4.5px;
+    border-color: #cddfff;
+    box-shadow:
+      0 12px 16px -4px #36363014,
+      0 4px 6px -2px #36363008;
+  }
+  .role-card:is(:hover, :focus-visible) .card-background:before {
+    opacity: 1;
+  }
+  .role-card:focus-visible:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    box-shadow: inset 0 0 0 2px #2057ff;
+    pointer-events: none;
+  }
+  .art {
+    position: absolute;
+    top: 14px;
+    left: calc(50% - 175px);
+    pointer-events: none;
+  }
+  .card-1 .art {
+    top: 10px;
+    left: calc(50% - 188.32px);
+  }
+  .card-2 .art {
+    top: 18px;
+    left: calc(50% - 176.54px);
+  }
+  .card-3 .art {
+    top: 10px;
+    left: calc(50% - 175px);
+  }
+  .art svg {
+    display: block;
+  }
+  .link-arrow {
+    position: absolute;
+    inset-inline-end: 9px;
+    top: 10px;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e5eeff;
+    background: #f6f9ff;
+    color: #2057ff;
+    border-radius: 7px;
+    box-shadow: 0 1px 2px #3636300d;
+    transition:
+      color 0.3s,
+      background 0.3s,
+      border-color 0.3s;
+  }
+  .link-arrow svg {
+    width: 14px;
+    height: 14px;
+    transition:
+      width 0.3s,
+      height 0.3s;
+  }
+  .role-card:is(:hover, :focus-visible) .link-arrow {
+    background: #2057ff;
+    border-color: #2057ff;
+    color: white;
+  }
+  .role-card:is(:hover, :focus-visible) .link-arrow svg {
+    width: 17px;
+    height: 17px;
+  }
+  .role-title {
+    position: relative;
+    font:
+      600 20px/27.5px var(--font-inter),
+      sans-serif;
+    letter-spacing: -0.4px;
+  }
+  .role-description {
+    position: relative;
+    margin-top: 8px;
+    max-width: 34ch;
+    font:
+      500 14px/21px var(--font-inter),
+      sans-serif;
+    letter-spacing: -0.28px;
+    color: #66666a;
+    transition: color 0.3s;
+  }
+  .role-card:is(:hover, :focus-visible) .role-description {
+    color: #4b4b45;
+  }
+  .role-art g[class^="ra-"] {
+    transition:
+      transform 0.56s cubic-bezier(0.22, 1, 0.36, 1) var(--ra-d, 0s),
+      opacity 0.56s cubic-bezier(0.22, 1, 0.36, 1) var(--ra-d, 0s);
+  }
+  .ra-dev-p2 {
+    --ra-d: 50ms;
+  }
+  .ra-dev-p1 {
+    --ra-d: 0.1s;
+  }
+  .ra-mk-l2 {
+    --ra-d: 40ms;
+  }
+  .ra-mk-l3 {
+    --ra-d: 80ms;
+  }
+  .ra-mk-l4 {
+    --ra-d: 0.12s;
+  }
+  .ra-mk-l5 {
+    --ra-d: 0.16s;
+  }
+  .ra-ow-line {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-dev-p1 {
+    --ra-d: 0s;
+    transform: translateY(-30px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-dev-p2 {
+    --ra-d: 70ms;
+    transform: translateY(-15px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-dev-p3 {
+    --ra-d: 0.14s;
+    transform: translateY(-4px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-pr-s1 {
+    transform: translate(-14px, -7px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-pr-s2 {
+    transform: translate(-5px, -2.5px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-pr-s3 {
+    --ra-d: 60ms;
+    transform: translate(5px, -20px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-pr-s4 {
+    transform: translate(14px, 7px);
+  }
+  .role-card:is(:hover, :focus-visible)
+    :is(.ra-mk-l1, .ra-mk-l2, .ra-mk-l3, .ra-mk-l4, .ra-mk-l5) {
+    transform: translateY(10px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-mk-l1 {
+    --ra-d: 0s;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-mk-l2 {
+    --ra-d: 70ms;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-mk-l3 {
+    --ra-d: 0.14s;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-mk-l4 {
+    --ra-d: 0.21s;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-mk-l5 {
+    --ra-d: 0.28s;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-mk-links {
+    opacity: 0.35;
+  }
+  .role-card:is(:hover, :focus-visible) :is(.ra-ow-chip, .ra-ow-line) {
+    transition-duration: 0.42s;
+    transition-timing-function: cubic-bezier(0.5, 0, 0.85, 0.4);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-ow-chip {
+    transform: translateY(45px);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-ow-line {
+    opacity: 0;
+    transform: scaleY(0);
+  }
+  .role-card:is(:hover, :focus-visible) .ra-ow-slot {
+    --ra-d: 0.26s;
+    opacity: 0;
+    transition-duration: 0.16s;
+  }
+  .role-card:is(:hover, :focus-visible) .ra-ow-tile {
+    animation: pencil-related-ripple 0.56s cubic-bezier(0.65, 0, 0.35, 1)
+      calc(0.4s + var(--d, 0) * 70ms) 1 backwards;
+  }
+
+  .illustration-window {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+    pointer-events: none;
+    border-radius: inherit;
+  }
+  .art {
+    width: 350px;
+  }
+  .art .role-art {
+    max-width: none;
+  }
+
+  .rail[data-pinned] {
+    overflow-x: hidden;
+    touch-action: pan-y;
+  }
+  :scope:dir(rtl) .link-arrow svg {
+    transform: scaleX(-1);
+  }
+  @media (max-width: 1023px) {
+    .section-heading {
+      align-items: start;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .intro {
+      max-width: 560px;
+    }
+    .rail {
+      scroll-snap-type: x mandatory;
+    }
+    .role-card {
+      scroll-snap-align: start;
+      flex-basis: min(350px, 85vw);
+    }
+  }
+  @media (max-width: 639px) {
+    .controls {
+      display: none;
+    }
+    .rail {
+      flex-direction: column;
+      overflow: visible;
+      margin: 24px 0 0;
+      padding: 0;
+    }
+    .role-card {
+      flex-basis: auto;
+      width: 100%;
+      min-height: 0;
+    }
+    .card-lift {
+      padding-top: clamp(190px, 60vw, 244px);
+    }
+    .art {
+      transform: scale(min(1, tan(atan2(100vw - 40px, 350px))));
+      transform-origin: top center;
+    }
+    .heading-copy {
+      flex-shrink: 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *:before {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}

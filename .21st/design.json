@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "project": {
+    "name": "pencil-studio",
+    "productType": null,
+    "stack": [
+      "nextjs",
+      "react",
+      "shadcn",
+      "tailwind-v4"
+    ]
+  },
+  "sources": {
+    "tokens": [
+      "app/globals.css"
+    ],
+    "components": [
+      "components/ui"
+    ],
+    "assets": [],
+    "instructions": [
+      "AGENTS.md"
+    ]
+  },
+  "design": {
+    "colorMode": "light-and-dark",
+    "colors": {
+      "--background": {
+        "value": "oklch(0.145 0 0)",
+        "source": "app/globals.css"
+      },
+      "--foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--card-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--popover-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--primary": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--primary-foreground": {
+        "value": "oklch(0.205 0 0)",
+        "source": "app/globals.css"
+      },
+      "--secondary": {
+        "value": "oklch(0.269 0 0)",
+        "source": "app/globals.css"
+      },
+      "--secondary-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--muted": {
+        "value": "oklch(0.269 0 0)",
+        "source": "app/globals.css"
+      },
+      "--muted-foreground": {
+        "value": "oklch(0.708 0 0)",
+        "source": "app/globals.css"
+      },
+      "--accent": {
+        "value": "oklch(0.269 0 0)",
+        "source": "app/globals.css"
+      },
+      "--accent-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--destructive": {
+        "value": "oklch(0.396 0.141 25.723)",
+        "source": "app/globals.css"
+      },
+      "--destructive-foreground": {
+        "value": "oklch(0.637 0.237 25.331)",
+        "source": "app/globals.css"
+      },
+      "--border": {
+        "value": "oklch(0.269 0 0)",
+        "source": "app/globals.css"
+      },
+      "--ring": {
+        "value": "oklch(0.439 0 0)",
+        "source": "app/globals.css"
+      },
+      "--chart-1": {
+        "value": "oklch(0.488 0.243 264.376)",
+        "source": "app/globals.css"
+      },
+      "--chart-2": {
+        "value": "oklch(0.696 0.17 162.48)",
+        "source": "app/globals.css"
+      },
+      "--chart-3": {
+        "value": "oklch(0.769 0.188 70.08)",
+        "source": "app/globals.css"
+      },
+      "--chart-4": {
+        "value": "oklch(0.627 0.265 303.9)",
+        "source": "app/globals.css"
+      },
+      "--chart-5": {
+        "value": "oklch(0.645 0.246 16.439)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-primary": {
+        "value": "oklch(0.488 0.243 264.376)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-primary-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-accent": {
+        "value": "oklch(0.269 0 0)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-accent-foreground": {
+        "value": "oklch(0.985 0 0)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-border": {
+        "value": "oklch(0.269 0 0)",
+        "source": "app/globals.css"
+      },
+      "--sidebar-ring": {
+        "value": "oklch(0.439 0 0)",
+        "source": "app/globals.css"
+      },
+      "--color-neutral-50": {
+        "value": "#fafafa",
+        "source": "app/globals.css"
+      },
+      "--color-neutral-900": {
+        "value": "#0b0b0b",
+        "source": "app/globals.css"
+      },
+      "--color-neutral-800": {
+        "value": "#1a1a1a",
+        "source": "app/globals.css"
+      },
+      "--color-neutral-400": {
+        "value": "#a3a3a3",
+        "source": "app/globals.css"
+      },
+      "--color-white": {
+        "value": "#ffffff",
+        "source": "app/globals.css"
+      },
+      "--pencil-accent": {
+        "value": "#2563EB",
+        "source": "app/globals.css"
+      },
+      "--pencil-accent-soft": {
+        "value": "rgba(37, 99, 235, 0.12)",
+        "source": "app/globals.css"
+      },
+      "--color-background": {
+        "value": "var(--background)",
+        "source": "app/globals.css"
+      },
+      "--color-foreground": {
+        "value": "var(--foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-card": {
+        "value": "var(--card)",
+        "source": "app/globals.css"
+      },
+      "--color-card-foreground": {
+        "value": "var(--card-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-popover": {
+        "value": "var(--popover)",
+        "source": "app/globals.css"
+      },
+      "--color-popover-foreground": {
+        "value": "var(--popover-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-primary": {
+        "value": "var(--primary)",
+        "source": "app/globals.css"
+      },
+      "--color-primary-foreground": {
+        "value": "var(--primary-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-secondary": {
+        "value": "var(--secondary)",
+        "source": "app/globals.css"
+      },
+      "--color-secondary-foreground": {
+        "value": "var(--secondary-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-muted": {
+        "value": "var(--muted)",
+        "source": "app/globals.css"
+      },
+      "--color-muted-foreground": {
+        "value": "var(--muted-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-accent": {
+        "value": "var(--accent)",
+        "source": "app/globals.css"
+      },
+      "--color-accent-foreground": {
+        "value": "var(--accent-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-destructive": {
+        "value": "var(--destructive)",
+        "source": "app/globals.css"
+      },
+      "--color-destructive-foreground": {
+        "value": "var(--destructive-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-border": {
+        "value": "var(--border)",
+        "source": "app/globals.css"
+      },
+      "--color-input": {
+        "value": "var(--input)",
+        "source": "app/globals.css"
+      },
+      "--color-ring": {
+        "value": "var(--ring)",
+        "source": "app/globals.css"
+      },
+      "--color-chart-1": {
+        "value": "var(--chart-1)",
+        "source": "app/globals.css"
+      },
+      "--color-chart-2": {
+        "value": "var(--chart-2)",
+        "source": "app/globals.css"
+      },
+      "--color-chart-3": {
+        "value": "var(--chart-3)",
+        "source": "app/globals.css"
+      },
+      "--color-chart-4": {
+        "value": "var(--chart-4)",
+        "source": "app/globals.css"
+      },
+      "--color-chart-5": {
+        "value": "var(--chart-5)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar": {
+        "value": "var(--sidebar)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-foreground": {
+        "value": "var(--sidebar-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-primary": {
+        "value": "var(--sidebar-primary)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-primary-foreground": {
+        "value": "var(--sidebar-primary-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-accent": {
+        "value": "var(--sidebar-accent)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-accent-foreground": {
+        "value": "var(--sidebar-accent-foreground)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-border": {
+        "value": "var(--sidebar-border)",
+        "source": "app/globals.css"
+      },
+      "--color-sidebar-ring": {
+        "value": "var(--sidebar-ring)",
+        "source": "app/globals.css"
+      }
+    },
+    "typography": {
+      "--font-sans": {
+        "value": "var(--font-inter)",
+        "source": "app/globals.css"
+      },
+      "--text-xs": {
+        "value": "0.75rem",
+        "source": "app/globals.css"
+      },
+      "--text-sm": {
+        "value": "0.875rem",
+        "source": "app/globals.css"
+      },
+      "--text-base": {
+        "value": "1rem",
+        "source": "app/globals.css"
+      },
+      "--text-lg": {
+        "value": "1.125rem",
+        "source": "app/globals.css"
+      },
+      "--text-xl": {
+        "value": "var(--rtl-font-size-xl, 1.25rem)",
+        "source": "app/globals.css"
+      },
+      "--text-2xl": {
+        "value": "var(--rtl-font-size-2xl, 1.5rem)",
+        "source": "app/globals.css"
+      },
+      "--text-3xl": {
+        "value": "var(--rtl-font-size-3xl, 1.875rem)",
+        "source": "app/globals.css"
+      },
+      "--text-4xl": {
+        "value": "var(--rtl-font-size-4xl, 2.25rem)",
+        "source": "app/globals.css"
+      },
+      "--text-5xl": {
+        "value": "var(--rtl-font-size-5xl, 3rem)",
+        "source": "app/globals.css"
+      },
+      "--text-6xl": {
+        "value": "var(--rtl-font-size-6xl, 3.75rem)",
+        "source": "app/globals.css"
+      },
+      "--text-7xl": {
+        "value": "var(--rtl-font-size-7xl, 4.5rem)",
+        "source": "app/globals.css"
+      },
+      "--text-8xl": {
+        "value": "var(--rtl-font-size-8xl, 6rem)",
+        "source": "app/globals.css"
+      },
+      "--text-9xl": {
+        "value": "var(--rtl-font-size-9xl, 8rem)",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-xl": {
+        "value": "1.125rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-2xl": {
+        "value": "1.25rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-3xl": {
+        "value": "1.625rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-4xl": {
+        "value": "2rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-5xl": {
+        "value": "2.5rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-6xl": {
+        "value": "3rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-7xl": {
+        "value": "3.5rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-8xl": {
+        "value": "4rem",
+        "source": "app/globals.css"
+      },
+      "--rtl-font-size-9xl": {
+        "value": "4.5rem",
+        "source": "app/globals.css"
+      }
+    },
+    "spacing": {
+      "--space-1": {
+        "value": "8px",
+        "source": "app/globals.css"
+      },
+      "--space-2": {
+        "value": "16px",
+        "source": "app/globals.css"
+      },
+      "--space-3": {
+        "value": "24px",
+        "source": "app/globals.css"
+      },
+      "--space-4": {
+        "value": "32px",
+        "source": "app/globals.css"
+      },
+      "--space-5": {
+        "value": "40px",
+        "source": "app/globals.css"
+      },
+      "--space-6": {
+        "value": "48px",
+        "source": "app/globals.css"
+      },
+      "--space-8": {
+        "value": "64px",
+        "source": "app/globals.css"
+      },
+      "--space-10": {
+        "value": "80px",
+        "source": "app/globals.css"
+      },
+      "--space-12": {
+        "value": "96px",
+        "source": "app/globals.css"
+      },
+      "--space-15": {
+        "value": "120px",
+        "source": "app/globals.css"
+      }
+    },
+    "radius": {
+      "--radius": {
+        "value": "0.625rem",
+        "source": "app/globals.css"
+      },
+      "--radius-sm": {
+        "value": "calc(var(--radius) - 4px)",
+        "source": "app/globals.css"
+      },
+      "--radius-md": {
+        "value": "calc(var(--radius) - 2px)",
+        "source": "app/globals.css"
+      },
+      "--radius-lg": {
+        "value": "var(--radius)",
+        "source": "app/globals.css"
+      },
+      "--radius-xl": {
+        "value": "calc(var(--radius) + 4px)",
+        "source": "app/globals.css"
+      }
+    },
+    "shadows": {},
+    "motion": {},
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [
+      "accordion",
+      "alert",
+      "alert-dialog",
+      "aspect-ratio",
+      "avatar",
+      "badge",
+      "bento-product-features",
+      "breadcrumb",
+      "button",
+      "button-group",
+      "calendar",
+      "card",
+      "card-stack",
+      "carousel",
+      "chart",
+      "checkbox",
+      "cinematic-landing-hero",
+      "collapsible",
+      "command",
+      "connected-carousel",
+      "context-menu",
+      "dialog",
+      "drawer",
+      "dropdown-menu",
+      "empty",
+      "field",
+      "form",
+      "glass-folder-cards",
+      "hover-card",
+      "input",
+      "input-group",
+      "input-otp",
+      "interactive-neural-vortex-background",
+      "item",
+      "kbd",
+      "label",
+      "liquid-sculpture-hero",
+      "mac-os-dock",
+      "menubar",
+      "navigation-menu",
+      "pagination",
+      "pencil-button",
+      "perspective-tunnel-hero",
+      "popover",
+      "progress",
+      "radio-group",
+      "resizable",
+      "scroll-area",
+      "select",
+      "separator",
+      "sheet",
+      "sidebar",
+      "skeleton",
+      "slider",
+      "sonner",
+      "spinner",
+      "svg-follow-scroll",
+      "switch",
+      "table",
+      "tabs",
+      "textarea",
+      "toast",
+      "toaster",
+      "toggle",
+      "toggle-group",
+      "tooltip",
+      "use-mobile",
+      "use-toast"
+    ],
+    "preferredPrimitives": [
+      "radix-ui"
+    ],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [],
+    "avoid": []
+  },
+  "decisions": [
+    {
+      "area": "Marketplace hero",
+      "direction": "Search-first product discovery",
+      "decision": "Replace the video-card hero with a concise bilingual heading, prominent search, and quick category filters.",
+      "rationale": "Prioritize finding products, reduce visual weight, and reuse the catalog's existing filters and design-system controls.",
+      "references": [
+        "21st search: Hero with Product Mockup",
+        "21st search: Spatial Product Showcase",
+        "21st search: Unlimited Design Hero"
+      ]
+    },
+    {
+      "area": "SuperFeliz hero",
+      "direction": "Relevance AI gradient hero",
+      "decision": "Replicate the Relevance AI hero archived on 21st Sites (section 01) 1:1: exact gradient stops, 624px hero, centred 500-weight tight-tracked headline, 20px lede, two 48px pills, the reference wave SVG layers, its eight-spark field and the 128px mascot at bottom 14. PENCIL-only controls (model picker, tagline, badges, stats) sit in a slim strip below the hero.",
+      "rationale": "The owner asked for the exact reference hero with PENCIL content. The hollow headline line and the dark scrim from the first pass were removed because they are not in the reference; the mascot asset and copy are PENCIL's. The site's fixed header overlays the hero, so the copy column is padded to place the headline at the reference's y=116.",
+      "references": [
+        "21st Sites: relevanceai.com, section 01-section"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "fact": "components.installed",
+      "source": "components/ui"
+    },
+    {
+      "fact": "design.colorMode:light-and-dark",
+      "source": "app/globals.css"
+    },
+    {
+      "fact": "design.tokens",
+      "source": "app/globals.css"
+    },
+    {
+      "fact": "project.instructions",
+      "source": "AGENTS.md"
+    },
+    {
+      "fact": "project.stack:nextjs",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:react",
+      "source": "package.json"
+    },
+    {
+      "fact": "project.stack:shadcn",
+      "source": "components.json"
+    },
+    {
+      "fact": "project.stack:tailwind-v4",
+      "source": "package.json"
+    }
+  ],
+  "generatedAt": "2026-12-13T21:14:53.377Z"
+}

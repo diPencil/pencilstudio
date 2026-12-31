@@ -1,0 +1,20 @@
+Stack mark sizing after the reduction.
+
+Measured in the rendered DOM at http://127.0.0.1:3003/marketplace/superfeliz-suite
+(browser viewport of the test session; five technologies in the stack):
+
+circle        = 38px x 38px      (was 44px)
+icon          = 20px             (lucide/react-icons size prop, was 23px)
+row gap       = 18px             (clamp(10px, 1.8vw, 26px), was clamp(12px, 2.2vw, 32px))
+connector line= calc(100% - 38px) 2px   (line now starts and ends at circle centres)
+stack block   = 262px x 76px
+font size     = 14px (unchanged)
+console       = no errors or warnings
+
+Narrow viewports (<= 900px) use the same custom property with 34px circles; that value
+was verified by reading product.module.css, not at runtime: the local dev server refuses
+to render the page inside an iframe (chrome-error), and the test session has no device
+emulation.
+
+Screenshot: not captured in this session (the browser pane reported that it needs a
+visible tab).

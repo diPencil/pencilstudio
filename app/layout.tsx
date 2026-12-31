@@ -1,4 +1,5 @@
 import type React from "react"
+import { WorkGate } from "@/app/work/work-gate"
 import type { Metadata } from "next"
 import { Alexandria, Inter } from "next/font/google"
 import "./globals.css"
@@ -67,6 +68,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} ${alexandria.variable} antialiased`}>
       <body className="font-sans bg-neutral-50 text-neutral-900 overflow-x-hidden">
         <ImageProtection />
+        <WorkGate />
         {children}
       </body>
     </html>

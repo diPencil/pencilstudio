@@ -420,7 +420,7 @@ export function HelpEditorialPage() {
               {/* Concise Supporting Copy */}
               <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-blue-100 sm:text-lg">
                 {rtl
-                  ? "استكشف أدلة العمل المنهجية، والمواصفات التقنية، وقنوات الدعم المباشر لمنصات بينسل ستوديو ونماذج سوبر فيليز الذكية."
+                  ? "استكشف أدلة العمل المنهجية، والمواصفات التقنية، وقنوات الدعم المباشر لمنصات بنسل ستوديو ونماذج سوبر فيليز الذكية."
                   : "Access architectural playbooks, technical specifications, and direct support routing across Pencil Studio platforms, SaaS apps, and SuperFeliz AI."}
               </p>
 
@@ -1467,7 +1467,7 @@ export function HelpEditorialPage() {
                           className="group rounded-2xl bg-neutral-100/80 hover:bg-white hover:border-blue-200 border border-transparent p-3 sm:p-3.5 flex flex-col justify-between min-h-[80px] transition-all shadow-2xs hover:shadow-xs cursor-pointer"
                         >
                           <p className="text-[11px] sm:text-xs font-bold text-neutral-900 group-hover:text-[#2057FF] transition-colors leading-snug">
-                            {rtl ? "ما العلاقة بين بينسل وبنسل ستوديو؟" : "What is the relation between Pencil & Studio?"}
+                            {rtl ? "ما العلاقة بين بنسل وبنسل ستوديو؟" : "What is the relation between Pencil & Studio?"}
                           </p>
                           <span className="h-5 w-5 rounded-full bg-[#2057FF] text-white flex items-center justify-center self-end mt-1.5 shadow-2xs group-hover:scale-110 transition-transform">
                             <BookOpen size={10} />
@@ -1597,7 +1597,12 @@ export function HelpEditorialPage() {
                       <span className="h-1.5 w-1.5 rounded-full bg-[#61d095]" />
                       {rtl ? "شراكة تقنية واستشارية مباشرة" : "Direct Partnership"}
                     </span>
-                    <h3 className="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight text-white leading-[1.15]">
+                    <h3
+                      className={cn(
+                        "font-black tracking-tight text-white leading-[1.15]",
+                        rtl ? "text-3xl sm:text-4xl lg:text-4xl" : "text-3xl sm:text-4xl lg:text-[42px]"
+                      )}
+                    >
                       {rtl ? (
                         <>
                           جاهز للانطلاق{" "}

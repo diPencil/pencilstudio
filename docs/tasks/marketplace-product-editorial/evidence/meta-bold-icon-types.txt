@@ -1,0 +1,7 @@
+Focused type check (project-wide tsc still fails on the archived scratch backups, as recorded earlier).
+
+Scope used (scoped tsconfig extending tsconfig.json, incremental off):
+app/marketplace/**, components/marketplace/**, lib/marketplace/*.ts,
+src/sections/revenueos-for-subscription/*, next-env.d.ts
+
+exit 0

@@ -529,6 +529,7 @@ export function Footer({ dark = false }: { dark?: boolean }) {
                 <div className="mb-4">
                   <Link href="/" aria-label={t("brand.logo")}>
                     <Image
+                      draggable={false}
                       src={dark ? "/logowhite.png" : "/logoblack.png"}
                       alt={t("brand.logo")}
                       width={140}
@@ -659,6 +660,7 @@ export function Footer({ dark = false }: { dark?: boolean }) {
                   {t("footer.crafted_by_agent")}
                 </span>
                 <Image
+                  draggable={false}
                   src="/macosdock/superfeliz.svg"
                   alt="SuperFeliz AI Agent"
                   width={16}

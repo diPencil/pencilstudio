@@ -26,6 +26,8 @@ export function PricingPage() {
       <Header light />
       <EditorialPageHero
         isRtl={isRtl}
+        titleClassName="sm:text-[2.75rem] md:text-[3.25rem] lg:text-6xl"
+        compactCards
         cards={[
           { letter: "L", label: isRtl ? "الانطلاقة" : "LAUNCH", index: "01", src: "/pricing/launch.mp4" },
           { letter: "M", label: isRtl ? "الإدارة" : "MANAGE", index: "02", src: "/pricing/manage.mp4" },

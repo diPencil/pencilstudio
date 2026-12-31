@@ -1,0 +1,15 @@
+docs/archive/scratch/backups/business-features-section.tsx(8,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/business-features-section.tsx(93,26): error TS2345: Argument of type 'string' is not assignable to parameter of type '"brand.logo" | "nav.featured" | "nav.collections" | "nav.materials" | "nav.contact" | "hero.title1" | "hero.title2" | "hero.description" | "hero.freeShipping" | "hero.delivered" | ... 190 more ... | "superfeliz.desk.stamp"'.
+docs/archive/scratch/backups/business-features-section.tsx(97,24): error TS2345: Argument of type 'string' is not assignable to parameter of type '"brand.logo" | "nav.featured" | "nav.collections" | "nav.materials" | "nav.contact" | "hero.title1" | "hero.title2" | "hero.description" | "hero.freeShipping" | "hero.delivered" | ... 190 more ... | "superfeliz.desk.stamp"'.
+docs/archive/scratch/backups/collection-strip.tsx(4,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/idea-to-product-section.tsx(7,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/business-features-section.tsx(8,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/business-features-section.tsx(93,26): error TS2345: Argument of type 'string' is not assignable to parameter of type '"brand.logo" | "nav.featured" | "nav.collections" | "nav.materials" | "nav.contact" | "hero.title1" | "hero.title2" | "hero.description" | "hero.freeShipping" | "hero.delivered" | ... 190 more ... | "superfeliz.desk.stamp"'.
+docs/archive/scratch/backups/phase2-correction/business-features-section.tsx(97,24): error TS2345: Argument of type 'string' is not assignable to parameter of type '"brand.logo" | "nav.featured" | "nav.collections" | "nav.materials" | "nav.contact" | "hero.title1" | "hero.title2" | "hero.description" | "hero.freeShipping" | "hero.delivered" | ... 190 more ... | "superfeliz.desk.stamp"'.
+docs/archive/scratch/backups/phase2-correction/collection-strip.tsx(4,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/idea-to-product-section.tsx(7,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/materials-section.tsx(4,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/newsletter-section.tsx(5,24): error TS2307: Cannot find module './reveal' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/newsletter-section.tsx(6,27): error TS2307: Cannot find module './blur-panel' or its corresponding type declarations.
+docs/archive/scratch/backups/phase2-correction/newsletter-section.tsx(7,30): error TS2307: Cannot find module './animated-text' or its corresponding type declarations.
+exit 2

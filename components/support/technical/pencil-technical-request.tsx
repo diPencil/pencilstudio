@@ -159,7 +159,7 @@ export function TechnicalRequest({
 
   // ─── Plaintext Structured Draft Generator ──────────────────────────────────
   const draft = [
-    tx("PENCIL STUDIO / TECHNICAL SUPPORT BRIEF", "بينسل ستوديو / موجز الدعم التقني"),
+    tx("PENCIL STUDIO / TECHNICAL SUPPORT BRIEF", "بنسل ستوديو / موجز الدعم التقني"),
     "==================================================",
     `${tx("Technical Domain: ", "المجال التقني: ")}${technicalText(currentArea.name, rtl)} [${currentArea.id}]`,
     `${tx("Affected URL / System: ", "الرابط أو النظام المتأثر: ")}${values.system.trim()}`,

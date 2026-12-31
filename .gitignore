@@ -36,4 +36,5 @@ __pycache__/
 /.next-bak/
 *.log
 !docs/archive/logs/*.log
+!docs/tasks/*/evidence/*.log
 

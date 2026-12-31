@@ -1,0 +1,55 @@
+[
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ],
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ]
+]
+200 390 ar [ 390, 'اكتشف\nنظامك\nالقادم', 4, 3 ]
+[
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ],
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ]
+]
+200 390 en [ 390, 'Find your next\nbusiness\nsystem', 4, 3 ]
+[
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ],
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ]
+]
+200 1440 ar [ 1440, 'اكتشف\nنظامك\nالقادم', 4, 3 ]
+[
+  [ '/marketplace/enterprise-bms-cockpit', 1448 ],
+  [ '/marketplace/real-estate-showcase', 1448 ],
+  [ '/marketplace/restaurant-pos-dispatch', 1448 ],
+  [ '/marketplace/clinic-patient-flow', 1448 ],
+  [ '/marketplace/edtech-lms-academy', 1448 ],
+  [ '/marketplace/omnichannel-commerce', 1448 ],
+  [ '/marketplace/tourism-itinerary-platform', 1448 ],
+  [ '/marketplace/mobile-saas-framework', 2752 ],
+  [ '/marketplace/superfeliz-suite', 1448 ],
+  [ '/marketplace/crm-workflow-automation', 1448 ]
+]
+[
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ],
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ]
+]
+200 320 en [ 320, 'Find your next\nbusiness\nsystem', 4, 3 ]
+[
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ],
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ]
+]
+200 960 ar [ 960, 'اكتشف\nنظامك\nالقادم', 4, 3 ]
+[
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ],
+  [ '/macosdock/pencil.svg', 'brightness(0) invert(1)' ]
+]
+200 1440 en [ 1440, 'Find your next\nbusiness\nsystem', 4, 3 ]
+customization true
+[
+  [ '/marketplace/enterprise-bms-cockpit', 1448 ],
+  [ '/marketplace/real-estate-showcase', 1448 ],
+  [ '/marketplace/restaurant-pos-dispatch', 1448 ],
+  [ '/marketplace/clinic-patient-flow', 1448 ],
+  [ '/marketplace/edtech-lms-academy', 1448 ],
+  [ '/marketplace/omnichannel-commerce', 1448 ],
+  [ '/marketplace/tourism-itinerary-platform', 1448 ],
+  [ '/marketplace/mobile-saas-framework', 2752 ],
+  [ '/marketplace/superfeliz-suite', 1448 ],
+  [ '/marketplace/crm-workflow-automation', 1448 ]
+]

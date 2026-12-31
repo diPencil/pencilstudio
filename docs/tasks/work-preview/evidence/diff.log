@@ -1,0 +1,6 @@
+warning: in the working copy of 'app/work/[slug]/[project]/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/work/[slug]/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/work/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/works/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'components/superfeliz/superfeliz-cinematic-section.tsx', LF will be replaced by CRLF the next time Git touches it
+exit 0

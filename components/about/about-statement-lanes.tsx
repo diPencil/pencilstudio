@@ -92,10 +92,14 @@ export function AboutStatementLanes({ isRtl }: AboutStatementLanesProps) {
           </h2>
 
           {/* Giant Statement with PENCIL brand blue highlight */}
-          <p className="text-xl sm:text-2xl md:text-3xl lg:text-[2.25rem] font-semibold text-neutral-900 leading-[1.3] tracking-tight">
+          <p
+            className={`text-xl sm:text-2xl md:text-3xl font-semibold text-neutral-900 leading-[1.3] tracking-tight ${
+              isRtl ? "lg:text-4xl" : "lg:text-[2.25rem]"
+            }`}
+          >
             {isRtl ? (
               <>
-                وكالة <span className="text-[#2057ff] font-bold">بينسل</span> تصنع توجهاً واضحاً للعلامات التجارية، ومكانة رقمية قوية، واستراتيجية نمو تجمع بين الفكرة، والمنظومة، والنتيجة.
+                وكالة <span className="text-[#2057ff] font-bold">بنسل</span> تصنع توجهاً واضحاً للعلامات التجارية، ومكانة رقمية قوية، واستراتيجية نمو تجمع بين الفكرة، والمنظومة، والنتيجة.
               </>
             ) : (
               <>

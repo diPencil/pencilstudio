@@ -214,7 +214,7 @@ export function TiltedGridHero({
               {isRtl ? "حلول الأعمال المتكاملة للمؤسسات" : "Full-Stack Enterprise Solutions"}
             </span>
             <span className="rounded-full border border-neutral-200 bg-white px-3 py-1.5 text-xs font-bold text-neutral-500">
-              {isRtl ? "بينسل ستوديو · تسليم مفتاح جاهز للعمل" : "Pencil Studio · Turnkey Partner"}
+              {isRtl ? "بنسل ستوديو · تسليم مفتاح جاهز للعمل" : "Pencil Studio · Turnkey Partner"}
             </span>
           </div>
 
@@ -236,7 +236,7 @@ export function TiltedGridHero({
 
             <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-neutral-600 md:text-xl">
               {isRtl
-                ? "مش مجرد خدمات متفرقة بتطلبها بالقطعة وتتشتت بين خمس أطراف. بينسل بتبنيلك ماكينة أعمال رقمية متكاملة تضمن هيبة البراند، استقرار البرمجة، سرعة المبيعات، وأتمتة العمليات اليومية مع ذكاء فيليز المؤسسي الذي يربط المنظومة كلها."
+                ? "مش مجرد خدمات متفرقة بتطلبها بالقطعة وتتشتت بين خمس أطراف. بنسل بتبنيلك ماكينة أعمال رقمية متكاملة تضمن هيبة البراند، استقرار البرمجة، سرعة المبيعات، وأتمتة العمليات اليومية مع ذكاء فيليز المؤسسي الذي يربط المنظومة كلها."
                 : "Not piecemeal services scattered across five different freelancers. We deliver integrated digital business engines: from brand authority and custom software to operational automation and SuperFeliz enterprise AI intelligence."}
             </p>
 

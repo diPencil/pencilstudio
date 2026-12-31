@@ -115,7 +115,7 @@ export function PencilConsultationPage() {
                 <div className="inline-flex items-center gap-2 rounded-full border border-neutral-200/90 bg-white/95 px-4 py-1.5 text-xs font-semibold text-neutral-700 shadow-xs backdrop-blur-md">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#2057FF]" />
                   <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-neutral-500">
-                    S / 04 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بينسل")}
+                    S / 04 • {tx("PENCIL SUPPORT ECOSYSTEM", "منظومة دعم بنسل")}
                   </span>
                   <span className="text-neutral-300">•</span>
                   <span className="font-bold text-[#2057FF]">
@@ -395,7 +395,7 @@ export function PencilConsultationPage() {
                       <p className="mt-2 text-xs sm:text-sm text-neutral-500">
                         {tx(
                           "Proven high-traffic digital platforms built and maintained by Pencil Studio.",
-                          "منصات رقمية ذات موثوقية عالية تم بناؤها وإدارتها من قِبل استوديو بينسل."
+                          "منصات رقمية ذات موثوقية عالية تم بناؤها وإدارتها من قِبل استوديو بنسل."
                         )}
                       </p>
                     </div>

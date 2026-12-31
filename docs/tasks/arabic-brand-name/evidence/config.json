@@ -1,0 +1,1 @@
+{ "extends":"./tsconfig.json","compilerOptions":{"incremental":false},"include":["next-env.d.ts","app/**/*","components/**/*","hooks/**/*","lib/**/*","src/**/*"],"exclude":["node_modules","docs"]}

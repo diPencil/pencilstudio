@@ -1,0 +1,30 @@
+viewport 1440 en [ 1440, 4 ]
+gallery 3 4
+expanded video playing true
+rail [ 1344, 1647, 0, true ]
+next 303
+back 0
+drag 200 http://127.0.0.1:3003/marketplace/enterprise-bms-cockpit?lang=en
+navigation http://127.0.0.1:3003/marketplace/omnichannel-commerce
+viewport 1440 ar [ 1440, 4 ]
+gallery 3 4
+expanded video playing true
+rail [ 1344, 1647, 0, true ]
+next -302
+back 0
+viewport 390 ar [ 390, 4 ]
+gallery 3 4
+rail [ 350, 354, 0, false ]
+viewport 320 en [ 320, 4 ]
+gallery 3 4
+rail [ 280, 283, 0, false ]
+viewport 800 en [ 800, 4 ]
+gallery 3 4
+rail [ 736, 1446, 0, false ]
+next 362
+back 0
+viewport 800 ar [ 800, 4 ]
+gallery 3 4
+rail [ 736, 1446, 0, false ]
+next -362
+back 0

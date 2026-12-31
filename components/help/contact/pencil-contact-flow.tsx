@@ -23,7 +23,7 @@ export function PencilContactFlow({ intent, rtl }: { intent: ContactIntent; rtl:
     requestAnimationFrame(() => heading.current?.focus({ preventScroll: true }));
   };
   const draft = [
-    tx("Pencil project conversation", "بداية حوار مع بينسل"),
+    tx("Pencil project conversation", "بداية حوار مع بنسل"),
     text(intent.title), "",
     tx("Name: ", "الاسم: ") + values.name,
     tx("Email: ", "البريد: ") + values.email,

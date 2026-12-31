@@ -219,7 +219,7 @@ export function IssueRequest({
 
   // Compiled plain-text report draft (zero em-dashes)
   const draft = [
-    tx("Pencil Studio • Issue Report", "بينسل ستوديو • بلاغ مشكلة"),
+    tx("Pencil Studio • Issue Report", "بنسل ستوديو • بلاغ مشكلة"),
     "",
     `${tx("Service", "الخدمة")}: ${issueText(selected.name, rtl)}`,
     `${tx("Issue type", "نوع المشكلة")}: ${

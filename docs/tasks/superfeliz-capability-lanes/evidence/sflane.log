@@ -1,0 +1,21 @@
+logo clearance 472.421875
+1440 en 6 [ [ '70s', 'normal' ], [ '78s', 'reverse' ], [ '65s', 'normal' ] ] 1440
+hover paused
+card true
+card metrics [ 320, 313, '17px', '14px' ]
+header [ 'fixed', 'lab(100 -0.0000298023 0.0000119209 / 0.8)' ]
+reduced none
+logo clearance 2
+390 ar 6 [ [ '70s', 'normal' ], [ '78s', 'reverse' ], [ '65s', 'normal' ] ] 390
+hover paused
+card true
+card metrics [ 320, 313, '17px', '14px' ]
+header [ 'fixed', 'lab(100 -0.0000298023 0.0000119209 / 0.8)' ]
+reduced none
+logo clearance 2
+360 en 6 [ [ '70s', 'normal' ], [ '78s', 'reverse' ], [ '65s', 'normal' ] ] 360
+hover paused
+card true
+card metrics [ 320, 313, '17px', '14px' ]
+header [ 'fixed', 'lab(100 -0.0000298023 0.0000119209 / 0.8)' ]
+reduced none

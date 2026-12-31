@@ -1,0 +1,28 @@
+Product overview typography reduction.
+
+Page: http://127.0.0.1:3003/marketplace/enterprise-bms-cockpit?lang=en
+Element: the article with id="product-overview" (className styles.copy)
+
+Stylesheet change (product.module.css):
+
+  .copy      font-size clamp(17px, 1.25vw, 20px) -> clamp(15.5px, 1.05vw, 17px)
+             line-height 1.8 -> 1.7
+  .copy h2   font-size clamp(32px, 3.1vw, 52px) -> clamp(28px, 2.4vw, 40px)
+             line-height 1.15 -> 1.2, letter-spacing -0.04em -> -0.035em
+  .copy h3   font-size clamp(22px, 2vw, 32px) -> clamp(19px, 1.45vw, 24px)
+             letter-spacing -0.035em -> -0.03em, margin-top 2em -> 1.8em
+
+Measured in the rendered DOM at a 1000px-wide viewport (the clamp floors apply):
+
+  article body   15.5px / 26.35px   (was 17px / 30.6px)
+  h2 "Why are collections trailing sales?"  28px / 33.6px   (was 32px / 36.8px)
+  h3 "What you can do"                       19px / 24.7px   (was 22px / 28.6px)
+  paragraph and list item text              15.5px / 26.35px
+  article column width 583px, max-width 68ch (unchanged, the grid column is the limit)
+
+At a 1920px viewport the clamps resolve to their ceilings instead: body 17px, h2 40px,
+h3 24px (previously 20px / 52px / 32px). Values above 1900px were derived from the clamp
+formula, not measured, because this session cannot resize the browser viewport.
+
+Console: no errors or warnings.
+Screenshot: not captured (the browser pane reports it needs a visible tab).

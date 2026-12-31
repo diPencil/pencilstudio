@@ -1,0 +1,2 @@
+$ npx eslint components/marketplace/marketplace-product-detail.tsx lib/marketplace/marketplace-data.ts
+exit 0

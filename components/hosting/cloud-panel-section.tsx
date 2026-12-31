@@ -287,7 +287,14 @@ export function CloudPanelSection() {
                       </span>
 
                       {/* Main Title: Large, prominent hero typography (clean solid white, zero shadow) */}
-                      <h3 className="text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] font-bold tracking-tight text-white leading-[1.08] max-w-2xl">
+                      <h3
+                        className={cn(
+                          "font-bold tracking-tight text-white leading-[1.08] max-w-2xl",
+                          isRtl
+                            ? "text-3xl sm:text-4xl lg:text-5xl xl:text-6xl"
+                            : "text-4xl sm:text-5xl lg:text-6xl xl:text-[64px]"
+                        )}
+                      >
                         {isRtl ? service.titleAr : service.titleEn}
                       </h3>
 

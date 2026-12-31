@@ -1,0 +1,10 @@
+{
+  width: 1530,
+  frames: 25,
+  elapsed: 6020.900000047684,
+  median: 48.70000000000073,
+  p95: 1110.3999999999978,
+  wallCalls: 0,
+  wallTop: 712,
+  live: true
+}
