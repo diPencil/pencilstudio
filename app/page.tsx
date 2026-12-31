@@ -59,15 +59,15 @@ export default function HomePage() {
       <main className="min-h-screen">
         <Header />
         <HeroSection />
-        <ExplorePencilSection />
         <BrandsSection />
+        <ExplorePencilSection />
         <DynamicCapabilitiesSection />
-        <SectorsStackShowcase />
-        <TechnologyEcosystemSection />
-        <SuperFelizCinematicSection />
         <PortfolioSection />
-        <IdeaToProductSection />
+        <SectorsStackShowcase />
+        <SuperFelizCinematicSection />
         <BusinessFeaturesSection />
+        <IdeaToProductSection />
+        <TechnologyEcosystemSection />
         <TestimonialsSection />
         <NewsletterSection />
         <Footer />
