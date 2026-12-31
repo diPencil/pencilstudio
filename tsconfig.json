@@ -37,6 +37,8 @@
   ],
   "exclude": [
     "node_modules",
+    "docs",
+    ".agents",
     "scratch",
     "ui-ux-pro-max-skill",
     "dynamic-frame-layout"
